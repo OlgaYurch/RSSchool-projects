@@ -1,0 +1,16 @@
+@font-face {
+    font-family: Inter;
+    src: url(assets/fonts/inter400.ttf);
+    font-style: normal;
+}
+@font-face {
+    font-family: Inter;
+    src: url(assets/fonts/inter600.ttf);
+    font-style: normal;
+}
+* {
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
