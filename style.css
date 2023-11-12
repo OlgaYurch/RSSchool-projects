@@ -31,11 +31,15 @@ a {
 /*header start*/
 header {
     max-width: 1440px;
+    height: 60px;
     display: flex;
     justify-content: space-between;
     align-items: center;
     color: #403f3d;
     margin-bottom: 20px;
+}
+.site-logo {
+    height: 60px;
 }
 nav ul {
     display: flex;
