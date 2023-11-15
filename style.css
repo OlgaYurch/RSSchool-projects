@@ -8,6 +8,21 @@
     src: url(assets/fonts/inter600.ttf);
     font-style: normal;
 }
+:root {
+    /*во всех переменных убрать color (возможно), если размеры в переменные не буду добавлять
+    нужно оставить color или size, чтобы в свойствах писать просто background или border
+    
+    пересмотреть свойства, учитывая ввод переменных, возможно, 
+    нужно удалить общие свойства для элементов, которые вводились для уменьшения кода*/
+    --color-text-gray: #403F3D;
+    --color-text-beige: #B0907A;
+    --color-text-light-beige: #E1D4C9;
+    --color-bg-body: #E1D4C9;
+    --color-bg-section: #665F55;
+    --color-bg-backdrop: rgba(64, 63, 61, 0.80);
+    --color-border-light: #C1B6AD;
+    --color-border-dark: #665F55;
+}
 * {
     box-sizing: border-box;
     margin: 0;
@@ -16,13 +31,13 @@ html {
     scroll-behavior: smooth;
 }
 body {
-    background-color: #E1D4C9;
+    background-color: var(--color-bg-body);
     font-family: Inter;
     padding: 20px 40px 40px 40px;
 }
 a {
     text-decoration: none;
-    color: #403f3d;
+    color: var(--color-text-gray);
 }
 .wrapper {
     max-width: 1440px;
@@ -30,12 +45,12 @@ a {
 }
 .text-light {
     font-family: Inter;
-    font-size: 16px;
+    font-size: 16px; /*?? убрать из общей группы???*/
     font-style: normal;
-    font-weight: 400;
-    line-height: 150%;
+    font-weight: 400; /*?? убрать из общей группы???*/
+    line-height: 150%; /*?? убрать из общей группы???*/
     align-self: stretch;
-    color: #E1D4C9;
+    color: var(--color-text-light-beige);
 }
 /*header start*/
 header {
@@ -44,7 +59,7 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    color: #403F3D;
+    color: var(--color-text-gray);
     margin-bottom: 20px;
 }
 .site-logo {
@@ -88,12 +103,12 @@ h1 {
     font-weight: 600;
     line-height: 105%;
     align-self: stretch;
-    color: #E1D4C9;
-    font-feature-settings: 'clig' off, 'liga' off; /*уточнить по этим свойствам*/
+    color: var(--color-text-light-beige);
+    font-feature-settings: 'clig' off, 'liga' off; /*уточнить по этим свойствам  - для чего*/
 }
 .enjoy {
     font-style: italic;
-    color: #B0907A;
+    color: var(--color-text-beige);
 }
 .enjoy-menu-link {
     display: flex;
@@ -103,6 +118,6 @@ h1 {
     align-items: center;
     gap: 8px;
     border-radius: 100px;
-    background: #E1D4C9;
+    background: var(--color-bg-body);
 }
 /*enjoy section end*/
