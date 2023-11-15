@@ -23,7 +23,7 @@
     --color-border-light: #C1B6AD;
     --color-border-dark: #665F55;
 }
-* {
+*, ::before, ::after {  /*::before, ::after можно убрать, если их не будет в стилях; в дискорд обсуждали, что некоторые чатси макета лучше через них делать*/
     box-sizing: border-box;
     margin: 0;
 }
