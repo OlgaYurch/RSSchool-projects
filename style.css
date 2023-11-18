@@ -9,11 +9,6 @@
     font-style: normal;
 }
 :root {
-    /*во всех переменных убрать color (возможно), если размеры в переменные не буду добавлять
-    нужно оставить color или size, чтобы в свойствах писать просто background или border
-    
-    пересмотреть свойства, учитывая ввод переменных, возможно, 
-    нужно удалить общие свойства для элементов, которые вводились для уменьшения кода*/
     --color-text-gray: #403F3D;
     --color-text-beige: #B0907A;
     --color-text-light-beige: #E1D4C9;
@@ -23,7 +18,7 @@
     --color-border-light: #C1B6AD;
     --color-border-dark: #665F55;
 }
-*, ::before, ::after {  /*::before, ::after можно убрать, если их не будет в стилях; в дискорд обсуждали, что некоторые чатси макета лучше через них делать*/
+*, *::before, *::after {  /*::before, ::after можно убрать, если их не будет в стилях*/
     box-sizing: border-box;
     margin: 0;
 }
@@ -44,7 +39,6 @@ a {
     margin: 0 auto 100px;
 }
 .text-light {
-    font-family: Inter;
     font-size: 16px; /*?? убрать из общей группы???*/
     font-style: normal;
     font-weight: 400; /*?? убрать из общей группы???*/
