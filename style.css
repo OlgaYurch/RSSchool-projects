@@ -28,6 +28,7 @@ html {
 body {
     background-color: var(--color-bg-body);
     font-family: Inter;
+    font-feature-settings: 'clig' off, 'liga' off;
     padding: 20px 40px 40px 40px;
 }
 a {
@@ -37,6 +38,25 @@ a {
 .wrapper {
     max-width: 1440px;
     margin: 0 auto 100px;
+}
+h2 {
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 125%;
+    align-self: stretch;
+    color: var(--color-text-gray);
+}
+.accent-text {
+    font-style: italic;
+    color: var(--color-text-beige);
+}
+.button {
+    width: 60px;
+    height: 60px;
+    border-radius: 100px;
+    border: 1px solid var(--color-border-dark);
+    background-color: transparent;
 }
 /*header start*/
 header {
@@ -90,11 +110,6 @@ h1 {
     line-height: 105%;
     align-self: stretch;
     color: var(--color-text-light-beige);
-    font-feature-settings: 'clig' off, 'liga' off;
-}
-.enjoy-accent-text {
-    font-style: italic;
-    color: var(--color-text-beige);
 }
 .enjoy-description {
     font-size: 16px;
@@ -115,3 +130,67 @@ h1 {
     background: var(--color-bg-body);
 }
 /*enjoy section end*/
+
+/*favorite coffee section start*/
+.favorite-coffee {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    text-align: center;
+}
+.slider {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.slider-favorite-coffee {
+    max-width: 480px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.slider-favorite-coffee.hidden {
+    display: none;
+}
+.favorite-coffee-img {
+    width: 100%;
+    margin-bottom: 20px;
+}
+.favorite-coffee-name, .favorite-coffee-price {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 125%;
+    align-self: stretch;
+    color: var(--color-text-gray);
+}
+.favorite-coffee-description {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 150%;
+    align-self: stretch;
+    color: var(--color-text-gray);
+    margin: 16px auto;
+}
+.button.prev {
+    background: url(assets/svg/arrow-left.svg) no-repeat center;
+}
+.button.next {
+    background: url(assets/svg/arrow-right.svg) no-repeat center;
+}
+.slider-controls {
+    display: flex;
+    gap: 12px;
+    align-self: center;
+}
+.control {
+    width: 40px;
+    height: 4px;
+    border-radius: 100px;
+    background: var(--color-border-dark);
+}
+.control.light {
+    background: var(--color-border-light);
+}
+/*favorite coffee section end*/
