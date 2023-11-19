@@ -21,6 +21,7 @@
 *, *::before, *::after {  /*::before, ::after можно убрать, если их не будет в стилях*/
     box-sizing: border-box;
     margin: 0;
+    padding: 0;
 }
 html {
     scroll-behavior: smooth;
@@ -37,7 +38,10 @@ a {
 }
 .wrapper {
     max-width: 1440px;
-    margin: 0 auto 100px;
+    margin: 0 auto;
+}
+.section {
+    margin-bottom: 100px;
 }
 h2 {
     font-size: 60px;
