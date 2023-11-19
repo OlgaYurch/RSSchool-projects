@@ -55,7 +55,6 @@ h2 {
     width: 60px;
     height: 60px;
     border-radius: 100px;
-    border: 1px solid var(--color-border-dark);
     background-color: transparent;
 }
 /*header start*/
@@ -88,7 +87,6 @@ nav li {
     background: url(assets/svg/coffee-cup.svg) no-repeat right;
 }
 /*header end*/
-
 /*enjoy section start*/
 .enjoy-section {
     padding: 100px;
@@ -130,7 +128,6 @@ h1 {
     background: var(--color-bg-body);
 }
 /*enjoy section end*/
-
 /*favorite coffee section start*/
 .favorite-coffee {
     display: flex;
@@ -175,9 +172,11 @@ h1 {
 }
 .button.prev {
     background: url(assets/svg/arrow-left.svg) no-repeat center;
+    border: 1px solid var(--color-border-dark);
 }
 .button.next {
     background: url(assets/svg/arrow-right.svg) no-repeat center;
+    border: 1px solid var(--color-border-dark);
 }
 .slider-controls {
     display: flex;
@@ -290,3 +289,76 @@ h1 {
     line-height: 150%; 
 }
 /*mobile app section end*/
+/*footer start*/
+footer {
+    display: flex;
+    gap: 100px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--color-bg-section);
+    border-radius: 40px;
+    padding: 100px;
+}
+.footer-offer {
+    width: 530px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.footer-description {
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 125%;
+    align-self: stretch;
+    color: var(--color-text-light-beige);
+}
+.socials {
+    display: flex;
+    gap: 12px;
+}
+/**/
+.button.twitter {
+    background: url(assets/svg/twitter.svg) no-repeat center;
+    border: 1px solid (--color-border-light);
+}
+.button.instagram {
+    background: url(assets/svg/instagram.svg) no-repeat center;
+    border: 1px solid (--color-border-light);
+}
+.button.facebook {
+    background: url(assets/svg/facebook.svg) no-repeat center;
+    border: 1px solid (--color-border-light);
+}
+.contacts-info {
+    width: 530px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    color: var(--color-text-light-beige);
+}
+.contacts {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.contacts-text {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 150%;
+    color: var(--color-text-light-beige);
+}
+.location {
+    padding-left: 28px;
+    background: url(assets/svg/pin-alt.svg) no-repeat left;
+}
+.phone {
+    padding-left: 28px;
+    background: url(assets/svg/phone.svg) no-repeat left;
+}
+.time {
+    padding-left: 28px;
+    background: url(assets/svg/clock.svg) no-repeat left;
+}
+/*footer end*/
