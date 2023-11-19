@@ -121,7 +121,7 @@ h1 {
     align-self: stretch;
     color: var(--color-text-light-beige);
 }
-.enjoy-menu-link {
+.enjoy-btn {
     display: flex;
     width: 198px;
     padding: 20px 78px;
@@ -129,7 +129,17 @@ h1 {
     align-items: center;
     gap: 8px;
     border-radius: 100px;
-    background: var(--color-bg-body);
+    background-color: var(--color-bg-body);
+}
+.enjoy-btn::after {
+    content: "";
+    opacity: 0;
+}
+.enjoy-btn:hover::after {
+    content: url(assets/svg/coffee-cup.svg);
+    opacity: 1;
+    transition: 0.5s;
+    height: 20px;
 }
 /*enjoy section end*/
 /*favorite coffee section start*/
