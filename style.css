@@ -320,15 +320,15 @@ footer {
 /**/
 .button.twitter {
     background: url(assets/svg/twitter.svg) no-repeat center;
-    border: 1px solid (--color-border-light);
+    border: 1px solid var(--color-border-light);
 }
 .button.instagram {
     background: url(assets/svg/instagram.svg) no-repeat center;
-    border: 1px solid (--color-border-light);
+    border: 1px solid var(--color-border-light);
 }
 .button.facebook {
     background: url(assets/svg/facebook.svg) no-repeat center;
-    border: 1px solid (--color-border-light);
+    border: 1px solid var(--color-border-light);
 }
 .contacts-info {
     width: 530px;
@@ -336,6 +336,13 @@ footer {
     flex-direction: column;
     gap: 40px;
     color: var(--color-text-light-beige);
+}
+h3 {
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 125%;
+    align-self: stretch;
 }
 .contacts {
     display: flex;
