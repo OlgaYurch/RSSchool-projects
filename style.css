@@ -185,8 +185,15 @@ h1 {
     margin: 16px auto;
 }
 .button.prev {
-    background: url(assets/svg/arrow-left.svg) no-repeat center;
+    /*background: url(assets/svg/arrow-left.svg) no-repeat center;*/
     border: 1px solid var(--color-border-dark);
+}
+.button.prev:hover {
+    background-color: var(--color-bg-section);
+}
+.prev-svg:hover { /*не работает - посмотреть материалы по svg*/
+    stroke: #E1D4C9;
+    fill: #E1D4C9;
 }
 .button.next {
     background: url(assets/svg/arrow-right.svg) no-repeat center;
