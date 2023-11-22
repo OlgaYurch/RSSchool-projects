@@ -47,6 +47,9 @@ a.disabled {
 .section {
     margin-bottom: 100px;
 }
+.hidden {
+    display: none;
+}
 h2 {
     font-size: 60px;
     font-style: normal;
@@ -346,7 +349,6 @@ footer {
     display: flex;
     gap: 12px;
 }
-/**/
 .button.twitter {
     background: url(assets/svg/twitter.svg) no-repeat center;
     border: 1px solid var(--color-border-light);
@@ -398,3 +400,49 @@ h3 {
     background: url(assets/svg/clock.svg) no-repeat left;
 }
 /*footer end*/
+
+/*menu pages*/
+
+/*menu-offer section start*/
+.menu-offer {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.menu-page {  /*разобраться, почему не выравнивает по центру*/
+    max-width: 800px;
+    text-align: center;
+}
+.product-type {
+    display: flex;
+    gap: 16px;
+}
+.product-type-btn {
+    display: flex;
+    padding: 8px 16px 8px 8px;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    border-radius: 100px;
+    border: 1px solid var(--color-border-light);
+}
+.product-type-img {
+    display: flex;
+    width: 30px;
+    height: 30px;
+    padding: 3px 7px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 100px;
+    background: var(--color-border-light);
+}
+.product-type-text {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 150%;
+    color: var(--color-text-gray);
+}
+/*menu-offer section end*/
