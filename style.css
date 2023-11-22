@@ -36,6 +36,10 @@ a {
     text-decoration: none;
     color: var(--color-text-gray);
 }
+a.disabled {
+    pointer-events: none;
+    cursor: default;
+}
 .wrapper {
     max-width: 1440px;
     margin: 0 auto;
@@ -89,6 +93,10 @@ nav li {
 .header-menu-link {
     padding-right: 28px;
     background: url(assets/svg/coffee-cup.svg) no-repeat right;
+}
+.header-menu-link.disabled { /*кружку нужно поднять выше, пэддинг у .header-menu-link не помогает*/
+    border-bottom: 2px solid var(--color-text-gray);
+    padding-bottom: 4px;
 }
 /*header end*/
 /*enjoy section start*/
