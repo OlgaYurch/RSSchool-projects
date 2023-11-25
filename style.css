@@ -416,7 +416,7 @@ h3 {
     align-items: center;
     margin-bottom: 40px;
 }
-.menu-page {  /*разобраться, почему не выравнивает по центру*/
+.menu-page {
     max-width: 800px;
     text-align: center;
 }
@@ -432,9 +432,14 @@ h3 {
     gap: 8px;
     border-radius: 100px;
     border: 1px solid var(--color-border-light);
+    background: transparent;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 150%;
+    color: var(--color-text-gray);
 }
 .product-type-img {
-    display: flex;
     width: 30px;
     height: 30px;
     padding: 3px 7px;
@@ -443,12 +448,27 @@ h3 {
     border-radius: 100px;
     background: var(--color-border-light);
 }
-.product-type-text {
-    font-size: 16px;
-    font-style: normal;
-    font-weight: 600;
-    line-height: 150%;
-    color: var(--color-text-gray);
+.product-type-btn:hover {
+    background: var(--color-bg-section);
+    color: var(--color-text-light-beige);
+}
+.product-type-btn:hover img {
+        background: var(--color-bg-body);
+}
+.product-type-btn:active {
+    background: var(--color-bg-section);
+    color: var(--color-text-light-beige);
+}
+.product-type-btn:active img {
+        background: var(--color-bg-body);
+}
+/*эти записи до конца секции и классы active у кнопки в html удалить после добавления js кода*/
+.product-type-btn.active {
+    background: var(--color-bg-section);
+    color: var(--color-text-light-beige);
+}
+.product-type-img.active {
+        background: var(--color-bg-body);
 }
 /*menu-offer section end*/
 /*product card section start*/
