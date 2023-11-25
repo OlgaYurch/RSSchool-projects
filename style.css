@@ -503,14 +503,7 @@ h3 {
     background: url(assets/img/coffee-8.jpg) no-repeat center;
     background-size: 110%;
 }
-.product-card-img.coffee-1:hover,
-.product-card-img.coffee-2:hover,
-.product-card-img.coffee-3:hover,
-.product-card-img.coffee-4:hover,
-.product-card-img.coffee-5:hover,
-.product-card-img.coffee-6:hover,
-.product-card-img.coffee-7:hover,
-.product-card-img.coffee-8:hover {
+.product-card:hover .product-card-img {
     background-size: 100%;
     transition: 0.5s;
 }
