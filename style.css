@@ -23,6 +23,10 @@
     margin: 0;
     padding: 0;
 }
+*:hover {
+    cursor: pointer;
+    transition: 0.5s;
+}
 html {
     scroll-behavior: smooth;
 }
@@ -453,22 +457,24 @@ h3 {
     color: var(--color-text-light-beige);
 }
 .product-type-btn:hover img {
-        background: var(--color-bg-body);
+    background: var(--color-bg-body);
 }
 .product-type-btn:active {
     background: var(--color-bg-section);
     color: var(--color-text-light-beige);
 }
 .product-type-btn:active img {
-        background: var(--color-bg-body);
+    background: var(--color-bg-body);
 }
 /*эти записи до конца секции и классы active у кнопки в html удалить после добавления js кода*/
 .product-type-btn.active {
     background: var(--color-bg-section);
     color: var(--color-text-light-beige);
+    cursor: default;
 }
 .product-type-img.active {
-        background: var(--color-bg-body);
+    background: var(--color-bg-body);
+    cursor: default;
 }
 /*menu-offer section end*/
 /*product card section start*/
