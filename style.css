@@ -217,7 +217,6 @@ h1 {
 }
 .button.btn-favorite:hover svg path {
     stroke: var(--color-bg-body);
-    background-color: var(--color-bg-section);
     cursor: pointer;
 }
 .slider-controls {
@@ -358,17 +357,21 @@ footer {
     display: flex;
     gap: 12px;
 }
-.button.twitter {
-    background: url(assets/svg/twitter.svg) no-repeat center;
+.twitter,
+.instagram,
+.facebook {
+    line-height: 70px;
+    text-align: center;
     border: 1px solid var(--color-border-light);
+    &:hover {
+        background-color: var(--color-bg-body);
+        cursor: pointer;
+    }
 }
-.button.instagram {
-    background: url(assets/svg/instagram.svg) no-repeat center;
-    border: 1px solid var(--color-border-light);
-}
-.button.facebook {
-    background: url(assets/svg/facebook.svg) no-repeat center;
-    border: 1px solid var(--color-border-light);
+.twitter:hover svg path,
+.instagram:hover svg path,
+.facebook:hover svg path {
+    stroke: var(--color-text-gray);
 }
 .contacts-info {
     width: 530px;
