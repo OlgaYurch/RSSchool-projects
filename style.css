@@ -18,10 +18,13 @@
     --color-border-light: #C1B6AD;
     --color-border-dark: #665F55;
 }
-*, *::before, *::after {  /*::before, ::after можно убрать, если их не будет в стилях*/
+*, *::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
+}
+* {
+    transition: 0.5s;
 }
 html {
     scroll-behavior: smooth;
@@ -67,6 +70,7 @@ h2 {
     height: 60px;
     border-radius: 100px;
     background-color: transparent;
+    border: 1px solid var(--color-border-dark);
 }
 /*header start*/
 header {
@@ -98,7 +102,6 @@ nav li {
 nav li:hover {
     cursor: pointer;
     border-bottom: 2px solid var(--color-text-gray);
-    transition: 0.5s;
 }
 .header-menu-link {
     padding-right: 28px;
@@ -109,7 +112,6 @@ nav li:hover {
 .header-menu-link:hover {
     cursor: pointer;
     border-bottom: 2px solid var(--color-text-gray);
-    transition: 0.5s;
 }
 .header-menu-link.disabled {
     border-bottom: 2px solid var(--color-text-gray);
@@ -209,21 +211,14 @@ h1 {
     color: var(--color-text-gray);
     margin: 16px auto;
 }
-.button.prev {
-    /*background: url(assets/svg/arrow-left.svg) no-repeat center;*/
-    border: 1px solid var(--color-border-dark);
-}
-.button.prev:hover {
+.button.btn-favorite:hover {
     background-color: var(--color-bg-section);
     cursor: pointer;
 }
-.prev-svg:hover { /*не работает - посмотреть материалы по svg*/
-    stroke: #E1D4C9;
-    fill: #E1D4C9;
-}
-.button.next {
-    background: url(assets/svg/arrow-right.svg) no-repeat center;
-    border: 1px solid var(--color-border-dark);
+.button.btn-favorite:hover svg path {
+    stroke: var(--color-bg-body);
+    background-color: var(--color-bg-section);
+    cursor: pointer;
 }
 .slider-controls {
     display: flex;
@@ -286,7 +281,6 @@ h1 {
 .about-img-small.img3:hover,
 .about-img-big.img4:hover {
     background-size: 100%;
-    transition: 0.5s;
 }
 /*about section end*/
 /*mobile app section start*/
@@ -543,7 +537,6 @@ h3 {
 }
 .product-card:hover .product-card-img {
     background-size: 100%;
-    transition: 0.5s;
 }
 .product-card-text {
     padding: 20px;
