@@ -96,8 +96,15 @@ nav li {
 .header-menu-link {
     padding-right: 28px;
     background: url(assets/svg/coffee-cup.svg) no-repeat right;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--color-bg-body);
 }
-.header-menu-link.disabled { /*кружку нужно поднять выше, пэддинг у .header-menu-link не помогает*/
+.header-menu-link:hover {
+    cursor: pointer;
+    border-bottom: 2px solid var(--color-text-gray);
+    transition: 0.5s;
+}
+.header-menu-link.disabled {
     border-bottom: 2px solid var(--color-text-gray);
     padding-bottom: 4px;
 }
