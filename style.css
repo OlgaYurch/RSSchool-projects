@@ -396,17 +396,39 @@ h3 {
     line-height: 150%;
     color: var(--color-text-light-beige);
 }
+.location::before {
+    content: url(assets/svg/pin-alt.svg);
+    padding-right: 8px;
+}
 .location {
-    padding-left: 28px;
-    background: url(assets/svg/pin-alt.svg) no-repeat left;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--color-bg-section);
+    &:hover {
+        cursor: pointer;
+        border-bottom: 2px solid var(--color-text-light-beige);
+    }
+}
+.phone::before {
+    content: url(assets/svg/phone.svg);
+    padding-right: 8px;
 }
 .phone {
-    padding-left: 28px;
-    background: url(assets/svg/phone.svg) no-repeat left;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--color-bg-section);
+    &:hover {
+        cursor: pointer;
+        border-bottom: 2px solid var(--color-text-light-beige);
+    }
+}
+.time::before {
+    content: url(assets/svg/clock.svg);
+    padding-right: 8px;
 }
 .time {
-    padding-left: 28px;
-    background: url(assets/svg/clock.svg) no-repeat left;
+    padding-bottom: 4px;
+    &:hover {
+        cursor: default;
+    }
 }
 /*footer end*/
 
