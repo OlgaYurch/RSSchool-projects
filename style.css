@@ -92,6 +92,13 @@ nav li {
     font-style: normal;
     font-weight: 600;
     line-height: 150%;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--color-bg-body);
+}
+nav li:hover {
+    cursor: pointer;
+    border-bottom: 2px solid var(--color-text-gray);
+    transition: 0.5s;
 }
 .header-menu-link {
     padding-right: 28px;
