@@ -315,6 +315,16 @@ h1 {
     border-radius: 100px;
     border: 1px solid var(--color-border-dark);
     color: var(--color-text-gray);
+    &:hover {
+        background-color: var(--color-bg-section);
+        color: var(--color-text-light-beige);
+        cursor: pointer;
+    }
+}
+.btn-app-store:hover svg path,
+.btn-google-play:hover svg path {
+    fill: var(--color-text-light-beige);
+    cursor: pointer;
 }
 .mobile-app-btn-description  {
     font-size: 10px;
