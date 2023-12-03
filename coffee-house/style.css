@@ -117,6 +117,9 @@ nav li:hover {
     border-bottom: 2px solid var(--color-text-gray);
     padding-bottom: 4px;
 }
+.burger-btn {
+    display: none;
+}
 /*header end*/
 /*enjoy section start*/
 .enjoy-section {
