@@ -695,6 +695,18 @@ h3 {
     h2 {
         font-size: 32px;
     }
+    
+    /*enjoy section start*/
+    .enjoy-section {
+        padding: 60px 16px;
+        /*background: url(assets/img/img-hero.jpg) no-repeat lightgray 50% / cover;*/
+    }
+    h1 {
+        font-size: 42px;
+        line-height: 115%;
+    }
+    /*enjoy section end*/
+
     /*mobile app section start*/
     .mobile-app-btns {
         flex-wrap: wrap;
