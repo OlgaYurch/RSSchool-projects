@@ -635,4 +635,19 @@ h3 {
         padding: 100px 60px;
     }
     /*enjoy section end*/
+
+    /*about section start*/
+    .about-imgs {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+    .about-img-big {
+        width: 688px;
+        height: 590px;
+    }
+    .about-img-small {
+        display: none;
+    }
+    /*about section end*/
 };
