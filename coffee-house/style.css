@@ -699,13 +699,18 @@ h3 {
     /*enjoy section start*/
     .enjoy-section {
         padding: 60px 16px;
-        /*background: url(assets/img/img-hero.jpg) no-repeat lightgray 50% / cover;*/
     }
     h1 {
         font-size: 42px;
         line-height: 115%;
     }
     /*enjoy section end*/
+
+    /*favorite coffee section start*/
+    .button.btn-favorite {
+        display: none;
+    }
+    /*favorite coffee section end*/
 
     /*mobile app section start*/
     .mobile-app-btns {
