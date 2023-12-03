@@ -657,4 +657,17 @@ h3 {
         margin: 0 auto;
     }
     /*mobile app section end*/
+
+    /*footer start*/
+    footer {
+        flex-wrap: wrap;
+        padding: 100px 60px;
+    }
+    .footer-offer {
+        width: 100%;
+    }
+    .contacts-info {
+        width: 100%;
+    }
+    /*footer end*/
 };
