@@ -692,4 +692,10 @@ h3 {
         margin: 0 auto;
     }
     /*product card section end*/
-};
+}
+
+@media screen and (max-width: 380px) {
+    body {
+        padding: 20px 16px 40px 16px;
+    }
+}
