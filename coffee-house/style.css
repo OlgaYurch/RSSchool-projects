@@ -748,4 +748,19 @@ h3 {
         font-size: 32px;
     }
     /*footer end*/
+
+    /*product card section start*/
+    .product-type {
+        gap: 8px;
+    }
+    .product-cards {
+        grid-template-columns: repeat(1, 310px);
+        grid-template-rows: repeat(4, 506px);
+    }
+    .button.refresh {
+        display: block;
+        grid-column: span 1;
+        margin: 0 auto;
+    }
+    /*product card section end*/
 }
