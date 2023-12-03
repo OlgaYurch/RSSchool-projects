@@ -650,4 +650,13 @@ h3 {
         display: none;
     }
     /*about section end*/
+
+    /*mobile app section start*/
+    .mobile-app {
+        flex-wrap: wrap;
+    }
+    .mobile-app-img {
+        margin: 0 auto;
+    }
+    /*mobile app section end*/
 };
