@@ -649,6 +649,7 @@ h3 {
         flex-wrap: wrap;
     }
     .mobile-app-img {
+        max-width: 630px;
         margin: 0 auto;
     }
     /*mobile app section end*/
@@ -691,4 +692,15 @@ h3 {
     body {
         padding: 20px 16px 40px 16px;
     }
+
+    /*mobile app section start*/
+    .mobile-app-btns {
+        flex-wrap: wrap;
+    }
+    .mobile-app-img {
+        width: 100%;
+        margin: 0 auto;
+    }
+    /*mobile app section end*/
+    
 }
