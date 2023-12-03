@@ -251,22 +251,29 @@ h1 {
     gap: 40px;
 }
 .about-img-big {
+    display: flex;
     max-width: 660px;
-    height: 590px;
+    max-height: 590px;
     border-radius: 20px;
     overflow: hidden;
+    align-items: center;
+    justify-content: center;
 }
 .about-img {
-    scale: 1.1;
+    width: 100%;
+    transform: scale(1.1);
 }
 .about-img:hover {
-    scale: 1;
+    transform: scale(1);
 }
 .about-img-small {
+    display: flex;
     max-width: 660px;
-    height: 430px;
+    max-height: 430px;
     border-radius: 20px;
     overflow: hidden;
+    align-items: center;
+    justify-content: center;
 }
 /*about section end*/
 /*mobile app section start*/
@@ -629,7 +636,7 @@ h3 {
         flex-wrap: wrap;
     }
     .about-img-big {
-        width: 688px;
+        max-width: 688px;
         height: 590px;
     }
     .about-img-small {
