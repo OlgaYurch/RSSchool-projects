@@ -712,6 +712,17 @@ h3 {
     }
     /*favorite coffee section end*/
 
+    /*about section start*/
+    .about-img-big {
+        height: 590px;
+        width: 100%;
+    }
+    .about-img {   /*разобраться как обрезать картинки - пока появляется полоса прокрутки*/
+        height: 100%;
+        width: auto;
+    }    
+    /*about section end*/
+
     /*mobile app section start*/
     .mobile-app-btns {
         flex-wrap: wrap;
