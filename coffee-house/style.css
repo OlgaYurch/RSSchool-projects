@@ -1,12 +1,10 @@
 @font-face {
     font-family: Inter;
-    src: url(assets/fonts/inter400.ttf);
-    font-style: normal;
+    src: url(assets/fonts/inter.ttf);
 }
 @font-face {
-    font-family: Inter;
-    src: url(assets/fonts/inter600.ttf);
-    font-style: normal;
+    font-family: InterMediumItalic;
+    src: url(assets/fonts/InterMediumItalic.otf);
 }
 :root {
     --color-text-gray: #403F3D;
@@ -62,7 +60,7 @@ h2 {
     color: var(--color-text-gray);
 }
 .accent-text {
-    font-style: italic;
+    font-family: InterMediumItalic;
     color: var(--color-text-beige);
 }
 .button {
