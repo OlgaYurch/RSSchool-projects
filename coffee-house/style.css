@@ -631,4 +631,10 @@ h3 {
         background: var(--color-text-gray);
     }
     /*header end*/
+
+    /*enjoy section start*/
+    .enjoy-section {
+        padding: 100px 60px;
+    }
+    /*enjoy section end*/
 };
