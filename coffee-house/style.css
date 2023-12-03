@@ -736,4 +736,16 @@ h3 {
     }
     /*mobile app section end*/
     
+    /*footer start*/
+    footer {
+        padding: 60px 16px;
+        gap: 40px;
+    }
+    .footer-offer {
+        width: 100%;
+    }
+    .footer-description {
+        font-size: 32px;
+    }
+    /*footer end*/
 }
