@@ -280,10 +280,11 @@ h1 {
 .mobile-app {
     display: flex;
     gap: 100px;
+    justify-content: space-between;
 }
 .mobile-app-text {
     display: flex;
-    width: 100%;
+    max-width: 620px;
     flex-direction: column;
     gap: 40px;
     justify-content: center;
@@ -644,9 +645,18 @@ h3 {
     }
     /*about section end*/
 
+    /*favorite section start*/
+    .favorite-coffee-img {
+        margin-bottom: 22px;
+    }
+    /*favorite section end*/
+
     /*mobile app section start*/
     .mobile-app {
         flex-wrap: wrap;
+    }
+    .mobile-app-text {
+        max-width: 688px;
     }
     .mobile-app-img {
         max-width: 630px;
