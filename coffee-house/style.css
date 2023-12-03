@@ -692,7 +692,9 @@ h3 {
     body {
         padding: 20px 16px 40px 16px;
     }
-
+    h2 {
+        font-size: 32px;
+    }
     /*mobile app section start*/
     .mobile-app-btns {
         flex-wrap: wrap;
