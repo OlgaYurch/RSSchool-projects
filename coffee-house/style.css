@@ -516,11 +516,10 @@ h3 {
 /*product card section start*/
 .product-cards {
     display: grid;
-    grid-template-columns: repeat(4, 310px);
+    grid-template-columns: repeat(4, 1fr);
     grid-template-rows: repeat(2, 506px);
     column-gap: 40px;
     row-gap: 40px;
-    flex-wrap: wrap;
 }
 .product-card {
     border-radius: 40px;
@@ -529,47 +528,24 @@ h3 {
     cursor: pointer;
 }
 .product-card-img {
-    width: 308px;
-    height: 308px;
+    display: flex;
+    max-width: 308px;
+    max-height: 308px;
     border-radius: 40px;
+    overflow: hidden;
+    align-items: center;
+    justify-content: center;
 }
-.product-card-img.coffee-1 {
-    background: url(assets/img/coffee-1.jpg) no-repeat center;
-    background-size: 110%;
+.coffee-img {
+    width: 100%;
+    transform: scale(1.1);
 }
-.product-card-img.coffee-2 {
-    background: url(assets/img/coffee-2.jpg) no-repeat center;
-    background-size: 110%;
-}
-.product-card-img.coffee-3 {
-    background: url(assets/img/coffee-3.jpg) no-repeat center;
-    background-size: 110%;
-}
-.product-card-img.coffee-4 {
-    background: url(assets/img/coffee-4.jpg) no-repeat center;
-    background-size: 110%;
-}
-.product-card-img.coffee-5 {
-    background: url(assets/img/coffee-5.jpg) no-repeat center;
-    background-size: 110%;
-}
-.product-card-img.coffee-6 {
-    background: url(assets/img/coffee-6.jpg) no-repeat center;
-    background-size: 110%;
-}
-.product-card-img.coffee-7 {
-    background: url(assets/img/coffee-7.jpg) no-repeat center;
-    background-size: 110%;
-}
-.product-card-img.coffee-8 {
-    background: url(assets/img/coffee-8.jpg) no-repeat center;
-    background-size: 110%;
-}
-.product-card:hover .product-card-img {
-    background-size: 100%;
+.product-card:hover .coffee-img {
+    transform: scale(1);
 }
 .product-card-text {
     padding: 20px;
+    max-width: 310px;
 }
 .product-card-name,
 .product-card-price {
