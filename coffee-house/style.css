@@ -251,36 +251,22 @@ h1 {
     gap: 40px;
 }
 .about-img-big {
-    width: 660px;
+    max-width: 660px;
     height: 590px;
     border-radius: 20px;
+    overflow: hidden;
 }
-.about-img-big.img1 {
-    background: url(assets/img/about1.jpg) no-repeat center;
-    background-size: 110%;
+.about-img {
+    scale: 1.1;
 }
-.about-img-big.img4 {
-    background: url(assets/img/about4.jpg) no-repeat center;
-    background-size: 110%;
+.about-img:hover {
+    scale: 1;
 }
 .about-img-small {
-    width: 660px;
+    max-width: 660px;
     height: 430px;
     border-radius: 20px;
-}
-.about-img-small.img2 {
-    background: url(assets/img/about2.jpg) no-repeat center;
-    background-size: 110%;
-}
-.about-img-small.img3 {
-    background: url(assets/img/about3.jpg) no-repeat center;
-    background-size: 110%;
-}
-.about-img-big.img1:hover,
-.about-img-small.img2:hover,
-.about-img-small.img3:hover,
-.about-img-big.img4:hover {
-    background-size: 100%;
+    overflow: hidden;
 }
 /*about section end*/
 /*mobile app section start*/
