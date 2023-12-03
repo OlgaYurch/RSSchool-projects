@@ -596,12 +596,14 @@ h3 {
     font-style: normal;
     font-weight: 400;
     line-height: 150%;
-    letter-spacing: -0.2px;
     color: var(--color-text-gray);
 }
 .product-card-price {
     position: absolute;
     bottom: 20px;
+}
+.button.refresh {
+    display: none;
 }
 /*product card section end*/
 
@@ -670,4 +672,24 @@ h3 {
         width: 100%;
     }
     /*footer end*/
+
+
+    /*menu pages*/
+
+    /*product card section start*/
+    .product-cards {
+        grid-template-columns: repeat(2, 310px);
+    }
+    .product-cards :nth-child(5),
+    .product-cards :nth-child(6),
+    .product-cards :nth-child(7),
+    .product-cards :nth-child(8) {
+        display: none;
+    }
+    .button.refresh {
+        display: block;
+        grid-column: span 2;
+        margin: 0 auto;
+    }
+    /*product card section end*/
 };
