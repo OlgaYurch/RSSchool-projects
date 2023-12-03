@@ -724,6 +724,9 @@ h3 {
     /*about section end*/
 
     /*mobile app section start*/
+    .mobile-app {
+        gap: 40px;
+    }
     .mobile-app-btns {
         flex-wrap: wrap;
     }
