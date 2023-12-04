@@ -577,6 +577,21 @@ h3 {
 }
 /*product card section end*/
 
+@media screen and (max-width: 1200px) {
+    /*mobile app section start*/
+    .mobile-app {
+        flex-wrap: wrap;
+    }
+    .mobile-app-text {
+        max-width: 688px;
+    }
+    .mobile-app-img {
+        max-width: 630px;
+        margin: 0 auto;
+    }
+    /*mobile app section end*/
+}
+
 @media screen and (max-width: 768px) {
     
     /*header start*/
