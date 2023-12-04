@@ -592,6 +592,23 @@ h3 {
     /*mobile app section end*/
 }
 
+@media screen and (max-width: 900px) {
+    /*product card section start*/
+    .product-cards {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    .product-cards :nth-child(7),
+    .product-cards :nth-child(8) {
+        display: none;
+    }
+    .button.refresh {
+        display: grid;
+        grid-column: span 3;
+        margin: 0 auto;
+    }
+    /*product card section end*/
+}
+
 @media screen and (max-width: 768px) {
     
     /*header start*/
