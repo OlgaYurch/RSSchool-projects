@@ -610,7 +610,7 @@ h3 {
 }
 
 @media screen and (max-width: 768px) {
-    
+
     /*header start*/
     nav, 
     .header-menu-link {
@@ -637,6 +637,11 @@ h3 {
     /*enjoy section start*/
     .enjoy-section {
         padding: 100px 60px;
+    }
+    .enjoy-btn::after {
+        content: url(assets/svg/coffee-cup.svg);
+        opacity: 1;
+        height: 20px;
     }
     /*enjoy section end*/
 
