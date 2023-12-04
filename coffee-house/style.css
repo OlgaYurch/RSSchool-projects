@@ -602,7 +602,7 @@ h3 {
         display: none;
     }
     .button.refresh {
-        display: grid;
+        display: block;
         grid-column: span 3;
         margin: 0 auto;
     }
