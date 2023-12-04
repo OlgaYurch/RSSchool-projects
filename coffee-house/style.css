@@ -700,6 +700,9 @@ h3 {
 
 @media screen and (max-width: 695px) {
     /*favorite coffee section start*/
+    .slider {
+        justify-content: center;
+    }
     .button.btn-favorite {
         display: none;
     }
