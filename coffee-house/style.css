@@ -686,7 +686,7 @@ h3 {
         display: none;
     }
     .button.refresh {
-        display: grid;
+        display: block;
         grid-column: span 2;
         margin: 0 auto;
     }
@@ -702,7 +702,7 @@ h3 {
     /*mobile app section end*/
 }
 
-@media screen and (max-width: 380px) {
+@media screen and (max-width: 520px) {
     body {
         padding: 20px 16px 40px 16px;
     }
@@ -729,9 +729,10 @@ h3 {
     /*about section start*/
     .about-img-big {
         height: 590px;
-        width: 100%;
+        max-width: 348px;
+        margin: 0 auto;
     }
-    .about-img {   /*разобраться как обрезать картинки - пока появляется полоса прокрутки*/
+    .about-img {
         height: 100%;
         width: auto;
     }    
