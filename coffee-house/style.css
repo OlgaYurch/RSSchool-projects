@@ -704,9 +704,7 @@ h3 {
         display: none;
     }
     /*favorite coffee section end*/
-}
-
-@media screen and (max-width: 630px) {
+    
     /*mobile app section start*/
     .mobile-app-img {
         width: 100%;
