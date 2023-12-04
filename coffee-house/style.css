@@ -686,11 +686,20 @@ h3 {
         display: none;
     }
     .button.refresh {
-        display: block;
+        display: grid;
         grid-column: span 2;
         margin: 0 auto;
     }
     /*product card section end*/
+}
+
+@media screen and (max-width: 630px) {
+    /*mobile app section start*/
+    .mobile-app-img {
+        width: 100%;
+        margin: 0 auto;
+    }
+    /*mobile app section end*/
 }
 
 @media screen and (max-width: 380px) {
