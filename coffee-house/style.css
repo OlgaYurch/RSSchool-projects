@@ -698,6 +698,14 @@ h3 {
     /*product card section end*/
 }
 
+@media screen and (max-width: 695px) {
+    /*favorite coffee section start*/
+    .button.btn-favorite {
+        display: none;
+    }
+    /*favorite coffee section end*/
+}
+
 @media screen and (max-width: 630px) {
     /*mobile app section start*/
     .mobile-app-img {
@@ -724,12 +732,6 @@ h3 {
         line-height: 115%;
     }
     /*enjoy section end*/
-
-    /*favorite coffee section start*/
-    .button.btn-favorite {
-        display: none;
-    }
-    /*favorite coffee section end*/
 
     /*about section start*/
     .about-img-big {
