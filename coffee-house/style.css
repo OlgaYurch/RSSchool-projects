@@ -38,7 +38,7 @@ a {
     color: var(--color-text-gray);
 }
 a.disabled {
-    pointer-events: none;
+    /*pointer-events: none;*/
     cursor: default;
 }
 .wrapper {
@@ -577,7 +577,7 @@ h3 {
         flex-direction: column;
         align-items: center;
         gap: 100px;
-        width: calc(100vw);
+        width: 100vw;
         background-color: var(--color-bg-body); /*не растягивает на ссылку на всю страницу, только под контент*/
         padding: 60px 40px;
         z-index: 3;
