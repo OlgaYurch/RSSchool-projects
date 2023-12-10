@@ -138,6 +138,10 @@ nav li {
     border-radius: 40px;
     background: url(assets/img/img-hero.jpg) no-repeat lightgray 50% / cover;
 }
+/*.enjoy-video {
+    height: 100%;
+    z-index: 0;
+}*/
 .enjoy-offer {
     max-width: 530px;
     display: flex;
