@@ -124,6 +124,10 @@ nav li {
     border-bottom: 2px solid var(--color-text-gray);
     padding-bottom: 4px;
 }
+.open .header-menu-link.disabled {
+    border-bottom: 2px solid var(--color-text-gray);
+    padding-bottom: 4px;
+}
 .burger-btn {
     display: none;
 }
@@ -565,6 +569,7 @@ h3 {
 
     body {
         position: relative;
+        overflow: hidden;
     }
     /*header start*/
     nav {
@@ -572,14 +577,18 @@ h3 {
         flex-direction: column;
         align-items: center;
         gap: 100px;
-        width: calc(100vw - 80px);
+        width: calc(100vw);
         background-color: var(--color-bg-body); /*не растягивает на ссылку на всю страницу, только под контент*/
         padding: 60px 40px;
         z-index: 3;
         position: absolute;
         top: 100px;
         right: -100%;
-        /*visibility: hidden;*/
+        visibility: hidden;
+    }
+    .open nav {
+        transform: translateX(-100%);
+        visibility: visible;
     }
     nav ul {
         flex-direction: column;
@@ -621,6 +630,12 @@ h3 {
         width: 16px;
         height: 2px;
         background: var(--color-text-gray);
+    }
+    .open .burger-btn span:nth-child(1) {
+        transform: translateY(5px) rotate(45deg);
+    }
+    .open .burger-btn span:nth-child(2) {
+        transform: translateY(-5px) rotate(-45deg);
     }
     /*header end*/
 
