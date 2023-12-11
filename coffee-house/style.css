@@ -38,7 +38,7 @@ a {
     color: var(--color-text-gray);
 }
 a.disabled {
-    pointer-events: none;
+    /*pointer-events: none;*/
     cursor: default;
 }
 .wrapper {
@@ -83,11 +83,18 @@ header {
 .site-logo {
     height: 60px;
 }
+nav {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
 nav ul {
     display: flex;
     flex-direction: row;
     gap: 40px;
     list-style: none;
+    width: 100%;
+    justify-content: center;
 }
 nav li {
     font-size: 16px;
@@ -97,21 +104,27 @@ nav li {
     padding-bottom: 4px;
     border-bottom: 2px solid var(--color-bg-body);
 }
-nav li:hover {
-    cursor: pointer;
-    border-bottom: 2px solid var(--color-text-gray);
-}
 .header-menu-link {
-    padding-right: 28px;
-    background: url(assets/svg/coffee-cup.svg) no-repeat right;
+    display: flex;
+    align-items: start;
+    gap: 8px;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--color-bg-body);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 150%;
     padding-bottom: 4px;
     border-bottom: 2px solid var(--color-bg-body);
 }
-.header-menu-link:hover {
-    cursor: pointer;
-    border-bottom: 2px solid var(--color-text-gray);
+.header-menu-link img {
+    width: 20px;
 }
 .header-menu-link.disabled {
+    border-bottom: 2px solid var(--color-text-gray);
+    padding-bottom: 4px;
+}
+.open .header-menu-link.disabled {
     border-bottom: 2px solid var(--color-text-gray);
     padding-bottom: 4px;
 }
@@ -125,6 +138,10 @@ nav li:hover {
     border-radius: 40px;
     background: url(assets/img/img-hero.jpg) no-repeat lightgray 50% / cover;
 }
+/*.enjoy-video {
+    height: 100%;
+    z-index: 0;
+}*/
 .enjoy-offer {
     max-width: 530px;
     display: flex;
@@ -162,12 +179,6 @@ h1 {
 .enjoy-btn::after {
     content: "";
     opacity: 0;
-}
-.enjoy-btn:hover::after {
-    content: url(assets/svg/coffee-cup.svg);
-    opacity: 1;
-    transition: 0.5s;
-    height: 20px;
 }
 /*enjoy section end*/
 /*favorite coffee section start*/
@@ -212,14 +223,6 @@ h1 {
     color: var(--color-text-gray);
     margin: 16px auto;
 }
-.button.btn-favorite:hover {
-    background-color: var(--color-bg-section);
-    cursor: pointer;
-}
-.button.btn-favorite:hover svg path {
-    stroke: var(--color-bg-body);
-    cursor: pointer;
-}
 .slider-controls {
     display: flex;
     gap: 12px;
@@ -262,9 +265,6 @@ h1 {
 .about-img {
     width: 100%;
     transform: scale(1.1);
-}
-.about-img:hover {
-    transform: scale(1);
 }
 .about-img-small {
     display: flex;
@@ -310,16 +310,6 @@ h1 {
     border-radius: 100px;
     border: 1px solid var(--color-border-dark);
     color: var(--color-text-gray);
-    &:hover {
-        background-color: var(--color-bg-section);
-        color: var(--color-text-light-beige);
-        cursor: pointer;
-    }
-}
-.btn-app-store:hover svg path,
-.btn-google-play:hover svg path {
-    fill: var(--color-text-light-beige);
-    cursor: pointer;
 }
 .mobile-app-btn-description  {
     font-size: 10px;
@@ -368,15 +358,6 @@ footer {
     line-height: 70px;
     text-align: center;
     border: 1px solid var(--color-border-light);
-    &:hover {
-        background-color: var(--color-bg-body);
-        cursor: pointer;
-    }
-}
-.twitter:hover svg path,
-.instagram:hover svg path,
-.facebook:hover svg path {
-    stroke: var(--color-text-gray);
 }
 .contacts-info {
     width: 530px;
@@ -411,10 +392,6 @@ h3 {
 .location {
     padding-bottom: 4px;
     border-bottom: 2px solid var(--color-bg-section);
-    &:hover {
-        cursor: pointer;
-        border-bottom: 2px solid var(--color-text-light-beige);
-    }
 }
 .phone::before {
     content: url(assets/svg/phone.svg);
@@ -423,10 +400,6 @@ h3 {
 .phone {
     padding-bottom: 4px;
     border-bottom: 2px solid var(--color-bg-section);
-    &:hover {
-        cursor: pointer;
-        border-bottom: 2px solid var(--color-text-light-beige);
-    }
 }
 .time::before {
     content: url(assets/svg/clock.svg);
@@ -434,9 +407,6 @@ h3 {
 }
 .time {
     padding-bottom: 4px;
-    &:hover {
-        cursor: default;
-    }
 }
 /*footer end*/
 
@@ -488,18 +458,11 @@ h3 {
     border-radius: 100px;
     background: var(--color-border-light);
 }
-.product-type-btn:hover {
-    background: var(--color-bg-section);
-    color: var(--color-text-light-beige);
-}
-.product-type-btn:hover img {
-    background: var(--color-bg-body);
-}
 .product-type-btn:active {
     background: var(--color-bg-section);
     color: var(--color-text-light-beige);
 }
-.product-type-btn:active img {
+.product-type-btn:active svg {
     background: var(--color-bg-body);
 }
 /*эти записи до конца секции и классы active у кнопки в html удалить после добавления js кода*/
@@ -539,9 +502,6 @@ h3 {
 .coffee-img {
     width: 100%;
     transform: scale(1.1);
-}
-.product-card:hover .coffee-img {
-    transform: scale(1);
 }
 .product-card-text {
     padding: 20px;
@@ -611,10 +571,53 @@ h3 {
 
 @media screen and (max-width: 768px) {
 
+    body {
+        position: relative;
+        overflow: hidden;
+    }
     /*header start*/
-    nav, 
+    nav {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 100px;
+        width: 100vw;
+        background-color: var(--color-bg-body); /*не растягивает на ссылку на всю страницу, только под контент*/
+        padding: 60px 40px;
+        z-index: 3;
+        position: absolute;
+        top: 100px;
+        right: -100%;
+        visibility: hidden;
+    }
+    .open nav {
+        transform: translateX(-100%);
+        visibility: visible;
+    }
+    nav ul {
+        flex-direction: column;
+        gap: 60px;
+        width: 100%;
+        align-items: center;
+    }
+    nav li {
+        font-size: 32px;
+        line-height: 125%;
+        padding-bottom: 0px;
+        border-bottom: none;
+    }
     .header-menu-link {
-        display: none;
+        padding-bottom: 0px;
+        border-bottom: none;
+        font-size: 32px;
+        line-height: 125%;
+        display: flex;
+        align-items: start;
+        gap: 16px;
+    }
+    .header-menu-link img {
+        width: 41px;
+        height: 38px;
     }
     .burger-btn {
         display: flex;
@@ -631,6 +634,12 @@ h3 {
         width: 16px;
         height: 2px;
         background: var(--color-text-gray);
+    }
+    .open .burger-btn span:nth-child(1) {
+        transform: translateY(5px) rotate(45deg);
+    }
+    .open .burger-btn span:nth-child(2) {
+        transform: translateY(-5px) rotate(-45deg);
     }
     /*header end*/
 
@@ -677,7 +686,6 @@ h3 {
     }
     /*footer end*/
 
-
     /*menu pages*/
 
     /*product card section start*/
@@ -723,7 +731,12 @@ h3 {
     h2 {
         font-size: 32px;
     }
-    
+    /*header start*/
+    nav {
+        width: calc(100vw - 32px);
+        padding: 60px 16px;
+    }
+    /*header end*/
     /*enjoy section start*/
     .enjoy-section {
         padding: 60px 16px;
@@ -784,6 +797,93 @@ h3 {
         display: block;
         grid-column: span 1;
         margin: 0 auto;
+    }
+    /*product card section end*/
+}
+
+@media (hover:hover) {
+    /*header start*/
+    nav li:hover {
+        cursor: pointer;
+        border-bottom: 2px solid var(--color-text-gray);
+    }
+    .header-menu-link:hover {
+        cursor: pointer;
+        border-bottom: 2px solid var(--color-text-gray);
+    }
+    /*header end*/
+    /*enjoy section end*/
+    .enjoy-btn:hover::after {
+        content: url(assets/svg/coffee-cup.svg);
+        opacity: 1;
+        transition: 0.5s;
+        height: 20px;
+    }
+    /*enjoy section end*/
+    /*favorite coffee section start*/
+    .button.btn-favorite:hover {
+        background-color: var(--color-bg-section);
+        cursor: pointer;
+    }
+    .button.btn-favorite:hover svg path {
+        stroke: var(--color-bg-body);
+        cursor: pointer;
+    }
+    /*favorite coffee section end*/
+    /*about section start*/
+    .about-img:hover {
+        transform: scale(1);
+    }
+    /*about section end*/
+    /*mobile app section start*/
+    .btn-app-store:hover,
+    .btn-google-play:hover {
+        background-color: var(--color-bg-section);
+        color: var(--color-text-light-beige);
+        cursor: pointer;
+        }
+    .btn-app-store:hover svg path,
+    .btn-google-play:hover svg path {
+        fill: var(--color-text-light-beige);
+        cursor: pointer;
+    }
+    /*mobile app section end*/
+    /*footer start*/
+    .twitter:hover,
+    .instagram:hover,
+    .facebook:hover {
+        background-color: var(--color-bg-body);
+        cursor: pointer;
+    }
+    .twitter:hover svg path,
+    .instagram:hover svg path,
+    .facebook:hover svg path {
+        stroke: var(--color-text-gray);
+    }
+    .location:hover,
+    .phone:hover {
+        cursor: pointer;
+        border-bottom: 2px solid var(--color-text-light-beige);
+    }
+    .time:hover {
+        cursor: default;
+        }
+    /*footer end*/
+
+    /*menu pages*/
+
+    /*menu-offer section start*/
+    .product-type-btn:hover {
+        background: var(--color-bg-section);
+        color: var(--color-text-light-beige);
+    }
+    .product-type-btn:hover svg {
+        background: var(--color-bg-body);
+    }
+    /*menu-offer section end*/
+    /*product card section start*/
+    .product-card:hover .coffee-img {
+        transform: scale(1);
     }
     /*product card section end*/
 }
