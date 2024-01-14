@@ -36,8 +36,8 @@ function addElements() {
 
   let word = document.createElement("div");
   word.className = "word";
-  word.innerHTML = answerArr[Math.floor(Math.random() * questionArr.length)];
-
+  word.innerHTML = String(answerArr[Math.floor(Math.random() * questionArr.length)]).replace(/[a-z]/g, "_");
+  
   let keyboard = document.createElement("div");
   keyboard.className = "keyboard";
 
