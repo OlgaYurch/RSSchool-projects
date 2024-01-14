@@ -40,13 +40,14 @@
 .keyboard {
   display: flex;
   flex-wrap: wrap;
-  gap: 3px;
+  gap: 0.6vh;
   align-items: center;
   justify-content: center;
   width: 90%;
   border: 1px solid #464646;
   padding: 0.3rem;
   margin: 0.5rem auto;
+  background-color: #969696;
 }
 .letters {
   display: flex;
@@ -58,6 +59,7 @@
   text-transform: uppercase;
   align-items: center;
   justify-content: center;
+  background-color: #ffffff;
 }
 .active {
   background-color: #000000;
@@ -73,8 +75,8 @@
     font-size: 3.5vh;
   }
   .letters {
-    width: 5vh;
-    height: 5vh;
+    width: 6vh;
+    height: 6vh;
   }
 }
 @media (max-width: 630px) { 
