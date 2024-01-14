@@ -1,3 +1,20 @@
+let questionArr = [
+  "Two pieces of bread and some filling between them",
+  "Part of a word",
+  "Ecological system in which trees are the main life form",
+  "Girl or woman in relation to other children of her parents",
+  "Legal specialist, legal practitioner",
+  "A puzzle consisting of interlacing rows of cells filled with words according to given values"
+];
+let answerArr = [
+  "sandwich",
+  "letter",
+  "forest",
+  "sister",
+  "lawyer",
+  "crossword"
+];
+
 let body = document.querySelector("body");
 
 function addElements() {
