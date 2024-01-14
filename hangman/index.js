@@ -26,11 +26,16 @@ function addElements() {
   gallows.src = "assets/gallows.png";
   gallows.className = "img";
 
+  let question = document.createElement("p");
+  question.className = "text";
+  question.innerHTML = `Question: ${questionArr[Math.floor(Math.random() * questionArr.length)]}`;
+
   let keyboard = document.createElement("div");
   keyboard.className = "keyboard";
 
   body.appendChild(title);
   body.appendChild(gallows);
+  body.appendChild(question);
   body.appendChild(keyboard);
   
   return body;

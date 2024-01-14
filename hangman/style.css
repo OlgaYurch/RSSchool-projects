@@ -13,6 +13,13 @@
   width: 30%;
   margin: 1.5rem;
 }
+.text {
+  text-align: center;
+  max-width: 90%;
+  padding: 0.3rem;
+  margin: 0.5rem auto;
+  font-weight: bold;
+}
 .keyboard {
   display: flex;
   flex-wrap: wrap;
