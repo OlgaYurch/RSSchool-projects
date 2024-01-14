@@ -31,6 +31,12 @@
   border: 0.5px solid #464646;
   border-radius: 10%;
   font-size: 1.2rem;
+  text-transform: uppercase;
   align-items: center;
   justify-content: center;
+}
+.active {
+  background-color: #000000;
+  font-weight: 600;
+  color: #ffffff;
 }
