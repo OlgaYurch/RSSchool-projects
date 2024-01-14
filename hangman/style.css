@@ -6,7 +6,7 @@
 }
 .title {
   text-align: center;
-  font-size: 1.5rem;
+  font-size: 4vh;
   margin: 0.5rem;
 }
 .img {
@@ -19,6 +19,7 @@
   padding: 0.3rem;
   margin: 0.5rem auto;
   font-weight: bold;
+  font-size: 3vw;
 }
 .keyboard {
   display: flex;
@@ -33,11 +34,11 @@
 }
 .letters {
   display: flex;
-  width: 1.8rem;
-  height: 1.8rem;
+  width: 7vh;
+  height: 7vh;
   border: 0.5px solid #464646;
   border-radius: 10%;
-  font-size: 1.2rem;
+  font-size: 4vh;
   text-transform: uppercase;
   align-items: center;
   justify-content: center;
@@ -46,4 +47,30 @@
   background-color: #000000;
   font-weight: 600;
   color: #ffffff;
+}
+@media (max-width: 960px) { 
+  .text {
+    font-size: 3vh;
+  }
+  .letters {
+    width: 5vh;
+    height: 5vh;
+  }
+}
+@media (max-width: 630px) { 
+  body {
+    display: flex;
+    flex-direction: column;
+  }
+  .img {
+    margin: 1vh auto;
+  }
+  .text {
+    font-size: 3vh;
+    max-width: 90%;
+  }
+  .letters {
+    width: 5vh;
+    height: 5vh;
+  }
 }
