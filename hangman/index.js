@@ -28,11 +28,15 @@ function addElements() {
 
   let question = document.createElement("p");
   question.className = "text";
-  question.innerHTML = `Question: ${questionArr[Math.floor(Math.random() * questionArr.length)]}`;
+  question.innerHTML = questionArr[Math.floor(Math.random() * questionArr.length)];
 
   let errorCount = document.createElement("p");
   errorCount.className = "text-error";
   errorCount.innerHTML = `Incorrect gueses: 0/6`;
+
+  let word = document.createElement("div");
+  word.className = "word";
+  word.innerHTML = answerArr[Math.floor(Math.random() * questionArr.length)];
 
   let keyboard = document.createElement("div");
   keyboard.className = "keyboard";
@@ -41,6 +45,7 @@ function addElements() {
   body.appendChild(gallows);
   body.appendChild(question);
   body.appendChild(errorCount);
+  body.appendChild(word);
   body.appendChild(keyboard);
   
   return body;
