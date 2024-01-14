@@ -30,12 +30,17 @@ function addElements() {
   question.className = "text";
   question.innerHTML = `Question: ${questionArr[Math.floor(Math.random() * questionArr.length)]}`;
 
+  let errorCount = document.createElement("p");
+  errorCount.className = "text-error";
+  errorCount.innerHTML = `Incorrect gueses: 0/6`;
+
   let keyboard = document.createElement("div");
   keyboard.className = "keyboard";
 
   body.appendChild(title);
   body.appendChild(gallows);
   body.appendChild(question);
+  body.appendChild(errorCount);
   body.appendChild(keyboard);
   
   return body;

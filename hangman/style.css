@@ -22,6 +22,14 @@
   font-weight: bold;
   font-size: 3vw;
 }
+.text-error {
+  color: #ff0000;
+  text-align: center;
+  max-width: 90%;
+  padding: 0.3rem;
+  margin: 1.5rem auto 0.5rem auto;
+  font-size: 3vw;
+}
 .keyboard {
   display: flex;
   flex-wrap: wrap;
@@ -50,7 +58,8 @@
   color: #ffffff;
 }
 @media (max-width: 960px) { 
-  .text {
+  .text,
+  .text-error {
     font-size: 3vh;
   }
   .letters {
@@ -66,8 +75,8 @@
   .img {
     margin: 1vh auto;
   }
-  .text {
-    font-size: 3vh;
+  .text,
+  .text-error {
     max-width: 90%;
   }
   .letters {
