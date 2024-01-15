@@ -4,14 +4,18 @@
   box-sizing: border-box;
   font-family: Verdana, Geneva, Tahoma, sans-serif;
 }
+body {
+  width: 90%;
+  margin: 0.2rem auto;
+}
 .title {
   text-align: center;
   font-size: 4vh;
   margin: 0.5rem;
 }
 .img {
-  width: 30%;
-  margin: 1.5rem;
+  width: 35%;
+  margin: 1.5rem 3rem 0.5rem 1rem;
   float: left;
 }
 .text,
@@ -19,7 +23,7 @@
   text-align: center;
   max-width: 90%;
   padding: 0.3rem;
-  margin: 3rem auto 1rem auto;
+  margin: 4rem auto 1rem auto;
   font-weight: bold;
   font-size: 3vw;
 }
@@ -35,7 +39,6 @@
   text-transform: uppercase;
   letter-spacing: 2vw;
   font-size: 4vw;
-
 }
 .keyboard {
   display: flex;
@@ -43,10 +46,10 @@
   gap: 0.6vh;
   align-items: center;
   justify-content: center;
-  width: 90%;
+  max-width: 80%;
   border: 1px solid #464646;
   padding: 0.3rem;
-  margin: 0.5rem auto;
+  margin: 5rem auto 2rem auto;
   background-color: #969696;
 }
 .letters {
@@ -67,12 +70,16 @@
   color: #ffffff;
 }
 @media (max-width: 960px) { 
+  .img {
+    height: auto;
+    width: 35%;
+  }
   .text,
   .text-error {
-    font-size: 3vh;
+    font-size: 3vw;
   }
   .word {
-    font-size: 3.5vh;
+    font-size: 3.5vw;
   }
   .letters {
     width: 6vh;
@@ -89,8 +96,10 @@
   }
   .text,
   .text-error,
-  .word {
+  .word,
+  .keyboard {
     max-width: 90%;
+    margin: 1vh auto;
   }
   .letters {
     width: 5vh;
