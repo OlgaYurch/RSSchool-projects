@@ -26,7 +26,7 @@ html {
 }
 * {
   box-sizing: border-box;
-  margin: 0 auto;
+  margin: 0;
   padding: 0;
   transition: 1s;
 }
@@ -60,4 +60,26 @@ html {
   font-size: 13px;
   letter-spacing: 0.1em;
   color: var(--color-light-xl);
+}
+.nav {
+  display: flex;
+  align-items: center;
+}
+.nav-list {
+  display: flex;
+  gap: 36px;
+  align-items: center;
+}
+.nav-item {
+  list-style: none;
+  font-family: Arial;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 22px;
+  text-align: left;
+  color: var(--color-gray-light);
+}
+.nav-item.active {
+  color: var(--color-light-l);
+  border-bottom: solid 3px var(--color-main);
 }
