@@ -30,3 +30,34 @@ html {
   padding: 0;
   transition: 1s;
 }
+.header {
+  background: var(--color-bg) radial-gradient(var(--color-bg-light), var(--color-bg-dark));
+  padding: 30px 40px 90px 40px;
+}
+.header-wrapper {
+  display: flex;
+  justify-content: space-between;
+  width: 1200px;
+  height: 60px;
+}
+.logo {
+  width: 185px;
+  & :hover {
+    cursor: pointer; /*возможно, исключить, если все logo будет обернуто в тег <a>*/
+  }
+}
+.logo-title {
+  font-family: Georgia;
+  font-weight: 400;
+  font-size: 32px;
+  /*line-height: 110%;*/
+  letter-spacing: 0.05em;
+  color: var(--color-main);
+}
+.logo-subtitle {
+  font-family: Arial;
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  color: var(--color-light-xl);
+}
