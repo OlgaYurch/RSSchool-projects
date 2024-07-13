@@ -21,7 +21,19 @@
   font-family: Georgia, serif;
   src: url(assets/fonts/georgia-regular.ttf);
 }
+html {
+  scroll-behavior: smooth;
+}
 * {
-  margin: 0 auto;
   box-sizing: border-box;
+  margin: 0 auto;
+  padding: 0;
+  transition: 1s;
+}
+.header,
+.section,
+.footer {
+  display: flex;
+  width: 1280px;
+  padding: 30px 40px 0px 40px;
 }
