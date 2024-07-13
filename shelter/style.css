@@ -9,6 +9,9 @@
   --color-light: #f6f6f6;
   --color-light-l: #fafafa;
   --color-light-xl: #ffffff;
+  --color-bg-light: #513D2F;
+  --color-bg-dark: #1A1A1C;
+  --color-bg: #211f20;
 }
 @font-face {
   font-family: Arial, sans-serif;
