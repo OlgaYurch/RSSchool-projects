@@ -30,10 +30,3 @@ html {
   padding: 0;
   transition: 1s;
 }
-.header,
-.section,
-.footer {
-  display: flex;
-  width: 1280px;
-  padding: 30px 40px 0px 40px;
-}
