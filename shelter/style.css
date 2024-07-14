@@ -28,7 +28,7 @@ html {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  transition: 1s;
+  transition: 0.5s;
 }
 .header {
   background: var(--color-bg) radial-gradient(var(--color-bg-light), var(--color-bg-dark));
@@ -82,4 +82,60 @@ html {
 .nav-item.active {
   color: var(--color-light-l);
   border-bottom: solid 3px var(--color-main);
+}
+.section-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1200px;
+}
+.section-start {
+  background: var(--color-bg) radial-gradient(var(--color-bg-light), var(--color-bg-dark));
+  padding: 0px 40px;
+  gap: 42px;
+}
+.section-wrapper-start {
+  gap: 42px;
+}
+.text-block-start-section {
+  display: flex;
+  flex-direction: column;
+  gap: 42px;
+  margin-top: -80px;
+}
+.h2 {
+  font-family: Georgia;
+  font-size: 44px;
+  font-weight: 400;
+  line-height: 57.2px;
+  text-align: left;
+  color: var(--color-light-xl);
+  max-width: 310px;
+}
+.text-block-start-section p {
+  font-family: Arial;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 24px;
+  color: var(--color-gray-light);
+  max-width: 460px;
+}
+.btn-normal-color {
+  width: 207px;
+  height: 52px;
+  border-radius: 100px;
+  background-color: var(--color-main);
+  color: var(--color-dark-xl);
+  font-family: Georgia;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 22.1px;
+  letter-spacing: 0.06em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-normal-color:hover {
+  cursor: pointer;
+  background-color: var(--color-main-light);
 }
