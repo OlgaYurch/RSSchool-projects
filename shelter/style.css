@@ -159,10 +159,12 @@ html {
   font-size: 35px;
   font-weight: 400;
   line-height: 45.5px;
-  text-align: left;
   color: var(--color-dark);
   max-width: 370px;
   letter-spacing: 0.06em;
+}
+.h3-left {
+  text-align: left;
 }
 .text-block-about-section p {
   font-family: Arial;
