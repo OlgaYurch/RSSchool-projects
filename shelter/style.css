@@ -38,7 +38,7 @@ html {
   display: flex;
   justify-content: space-between;
   width: 1200px;
-  height: 60px;
+  margin: 0 auto;
 }
 .logo {
   width: 186px;
@@ -88,6 +88,7 @@ html {
   justify-content: space-between;
   align-items: center;
   width: 1200px;
+  margin: 0 auto;
 }
 .section-start {
   background: var(--color-bg) radial-gradient(var(--color-bg-light), var(--color-bg-dark));
