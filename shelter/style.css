@@ -121,11 +121,10 @@ html {
   color: var(--color-gray-light);
   max-width: 460px;
 }
-.btn-normal-color {
-  width: 207px;
-  height: 52px;
+.btn-primary {
+  padding: 15px 45px;
   border-radius: 100px;
-  background-color: var(--color-main);
+  border: solid 2px var(--color-main);
   color: var(--color-dark-xl);
   font-family: Georgia;
   font-size: 17px;
@@ -135,10 +134,18 @@ html {
   display: flex;
   align-items: center;
   justify-content: center;
+  text-decoration: none;
 }
-.btn-normal-color:hover {
+.btn-primary-color {
+  background-color: var(--color-main);
+}
+.btn-primary-white {
+  background-color: transparent;
+}
+.btn-primary:hover {
   cursor: pointer;
   background-color: var(--color-main-light);
+  border: solid 2px var(--color-main-light);
 }
 .section-white {
   background: var(--color-light-xl);
@@ -166,6 +173,9 @@ html {
 .h3-left {
   text-align: left;
 }
+.h3-center {
+  text-align: center;
+}
 .text-block-about-section p {
   font-family: Arial;
   font-size: 15px;
@@ -173,4 +183,66 @@ html {
   line-height: 24px;
   color: var(--color-dark-l);
   max-width: 430px;
+}
+.section-gray {
+  background: var(--color-light);
+  padding: 80px 40px 100px 40px;
+}
+.section-wrapper-friends {
+  gap: 60px;
+  flex-direction: column;
+}
+.slider-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 53px;
+}
+.slider-arr {
+  width: 52px;
+  height: 52px;
+  border: solid 2px var(--color-main);
+  border-radius: 50%;
+  background-color: transparent;
+  padding: 23px 19px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.slider-arr:hover {
+  cursor: pointer;
+  background-color: var(--color-main-light);
+  border: solid 2px var(--color-main-light);
+}
+.slider-cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 90px;
+}
+.slider-card {
+  height: 435px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 30px;
+  background-color: var(--color-light-l);
+}
+.slider-card:hover {
+  cursor: pointer;
+}
+.slider-card:hover .btn-primary-white {
+  background-color: var(--color-main-light);
+  border: solid 2px var(--color-main-light);
+}
+.slider-cards p {
+  font-family: Georgia;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 23px;
+  letter-spacing: 0.06em;
+  color: var(--color-dark);
 }
