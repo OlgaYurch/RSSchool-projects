@@ -239,7 +239,37 @@ html {
 }
 .slider-cards p {
   font-family: Georgia;
-  font-style: normal;
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 23px;
+  letter-spacing: 0.06em;
+  color: var(--color-dark);
+}
+.section-wrapper-help {
+  display: flex;
+  gap: 60px;
+  flex-direction: column;
+}
+.help-list {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 66px;
+  column-gap: 120px;
+  justify-content: center;
+  max-width: 1030px;
+}
+.help-list-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.help-list-item img {
+  height: 60px;
+}
+.help-list-item p {
+  font-family: Georgia;
   font-weight: 400;
   font-size: 20px;
   line-height: 23px;
