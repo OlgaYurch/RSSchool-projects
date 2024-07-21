@@ -52,7 +52,7 @@ html {
 .logo:hover .logo-title,
 .logo:hover .logo-subtitle {
     cursor: pointer;
-    color: var(--color-light-l);
+    filter: drop-shadow(0px 0px 0.5px var(--color-main));
 }
 .logo-title {
   font-family: Georgia;
@@ -373,6 +373,10 @@ html {
   display: flex;
   align-items: center;
   column-gap: 20px;
+}
+.footer-content:hover {
+  cursor: pointer;
+  filter: drop-shadow(0px 0px 0.5px var(--color-light));
 }
 .footer-block-locations-item {
   display: flex;
