@@ -134,6 +134,7 @@ html {
   align-items: center;
   justify-content: center;
   text-decoration: none;
+  max-width: fit-content;
 }
 .btn-primary-color {
   background-color: var(--color-main);
