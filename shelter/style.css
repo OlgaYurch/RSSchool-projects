@@ -31,7 +31,7 @@ html {
   transition: 0.5s;
 }
 .header {
-  background: var(--color-bg) radial-gradient(var(--color-bg-light), var(--color-bg-dark));
+  background: url(assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
   padding: 30px 40px 90px 40px;
 }
 .header-wrapper {
@@ -90,7 +90,7 @@ html {
   margin: 0 auto;
 }
 .section-start {
-  background: var(--color-bg) radial-gradient(var(--color-bg-light), var(--color-bg-dark));
+  background: url(assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
   padding: 0px 40px;
   gap: 42px;
 }
