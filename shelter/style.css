@@ -51,8 +51,8 @@ html {
 .logo:hover,
 .logo:hover .logo-title,
 .logo:hover .logo-subtitle {
-    cursor: pointer;
-    filter: drop-shadow(0px 0px 0.5px var(--color-main));
+  cursor: pointer;
+  filter: drop-shadow(0px 0px 0.5px var(--color-main));
 }
 .logo-title {
   font-family: Georgia;
