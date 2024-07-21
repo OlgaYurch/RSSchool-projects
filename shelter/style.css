@@ -131,14 +131,13 @@ html {
   max-width: 460px;
 }
 .btn-primary {
-  padding: 15px 45px;
+  padding: 14px 44px;
   border-radius: 100px;
   border: solid 2px var(--color-main);
   color: var(--color-dark-xl);
   font-family: Georgia;
   font-size: 17px;
   font-weight: 400;
-  line-height: 22.1px;
   letter-spacing: 0.06em;
   display: flex;
   align-items: center;
