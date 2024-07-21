@@ -241,9 +241,11 @@ html {
   justify-content: flex-start;
   gap: 30px;
   background-color: var(--color-light-l);
+  border-radius: 9px;
 }
 .slider-card:hover {
   cursor: pointer;
+  background-color: var(--color-light-xl);
 }
 .slider-card:hover .btn-primary-white {
   background-color: var(--color-main-light);
