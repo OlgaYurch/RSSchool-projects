@@ -276,3 +276,42 @@ html {
   letter-spacing: 0.06em;
   color: var(--color-dark);
 }
+.section-wrapper-donation {
+  gap: 30px;
+  justify-content: center;
+}
+.text-block-donation-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 380px;
+}
+.donation-bank-account {
+  font-family: Georgia;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 16.5px;
+  letter-spacing: 0.06em;
+  color: var(--color-dark);
+}
+.donation-credit-card {
+  background: url(assets/icons/credit-card.svg) no-repeat var(--color-main);
+  background-position: left 15px center;
+  font-family: Georgia;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 23px;
+  letter-spacing: 0.06em;
+  color: var(--color-dark);
+  padding: 10px 15px 10px 60px;
+  border-radius: 9px;
+  max-width: 350px;
+}
+.donation-info {
+  font-family: Arial;
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 18px;
+  color: var(--color-gray);
+}
