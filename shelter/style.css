@@ -9,9 +9,8 @@
   --color-light: #f6f6f6;
   --color-light-l: #fafafa;
   --color-light-xl: #ffffff;
-  --color-bg-light: #513D2F;
-  --color-bg-dark: #1A1A1C;
-  --color-bg: #211f20;
+  --color-bg-light: #5B483A;
+  --color-bg-dark: #211f20;
 }
 @font-face {
   font-family: Arial, sans-serif;
@@ -90,7 +89,7 @@ html {
   margin: 0 auto;
 }
 .section-start {
-  background: url(assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
+  background: url(assets/images/noise_transparent@2x.png), radial-gradient(100% 250% at 0% 0%, var(--color-bg-light) 0%, var(--color-bg-dark) 100%);
   padding: 0px 40px;
   gap: 42px;
 }
