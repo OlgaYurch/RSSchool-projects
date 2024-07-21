@@ -86,11 +86,20 @@ html {
   font-size: 15px;
   line-height: 22px;
   text-align: left;
+}
+.nav-item a {
+  text-decoration: none;
+  cursor: default;
   color: var(--color-gray-light);
+}
+.nav-item a:hover {
+  cursor: pointer;
+  color: var(--color-light-l);
 }
 .nav-item.active {
   color: var(--color-light-l);
   border-bottom: solid 3px var(--color-main);
+  cursor: default;
 }
 .section-wrapper {
   display: flex;
