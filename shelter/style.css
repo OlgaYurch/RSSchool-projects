@@ -278,6 +278,11 @@ html {
   border-radius: 9px;
   max-width: 350px;
 }
+.donation-credit-card:hover {
+  cursor: pointer;
+  background-color: var(--color-main-light);
+  color: var(--color-dark-xl);
+}
 .donation-info {
   font-family: Arial;
   font-size: 12px;
