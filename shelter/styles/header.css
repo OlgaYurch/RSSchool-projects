@@ -1,5 +1,5 @@
 .header {
-  background: url(/shelter/assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
+  background: url(assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
   padding: 30px 40px 90px 40px;
 }
 .header-wrapper {

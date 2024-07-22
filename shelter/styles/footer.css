@@ -1,5 +1,5 @@
 .footer {
-  background: url(/shelter/assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
+  background: url(assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
   padding: 40px 40px 0px 40px;
 }
 .footer-wrapper {
