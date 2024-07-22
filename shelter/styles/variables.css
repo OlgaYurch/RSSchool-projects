@@ -1,0 +1,14 @@
+:root {
+  --color-main: #f1cdb3;
+  --color-main-light: #fddcc4;
+  --color-gray: #b2b2b2;
+  --color-gray-light: #cdcdcd;
+  --color-dark: #545454;
+  --color-dark-l: #4c4c4c;
+  --color-dark-xl: #292929;
+  --color-light: #f6f6f6;
+  --color-light-l: #fafafa;
+  --color-light-xl: #ffffff;
+  --color-bg-light: #5B483A;
+  --color-bg-dark: #211f20;
+}
