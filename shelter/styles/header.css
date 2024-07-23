@@ -64,3 +64,55 @@
   border-bottom: solid 3px var(--color-main);
   cursor: default;
 }
+
+/*===Header Pets Page===*/
+.header-pets {
+  background: var(--color-light-xl);
+  padding: 30px 40px;
+}
+.logo-title-pets a {
+  display: flex;
+  flex-direction: column;
+  max-width: 186px;
+  text-decoration: none;
+  font-family: Georgia;
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 110%;
+  letter-spacing: 0.06em;
+  color: var(--color-dark);
+}
+.logo-subtitle-pets {
+  font-family: Arial;
+  font-weight: 400;
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  color: var(--color-dark-xl);
+  text-align: center;
+}
+.logo-title-pets:hover {
+  cursor: pointer;
+  filter: drop-shadow(0px 0px 0.5px var(--color-dark-xl));
+}
+.nav-item-pets {
+  list-style: none;
+  font-family: Arial;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 24px;
+  text-align: left;
+}
+.nav-item-pets a {
+  text-decoration: none;
+  cursor: default;
+  color: var(--color-dark);
+}
+.nav-item-pets a:hover {
+  cursor: pointer;
+  color: var(--color-dark-xl);
+}
+.nav-item-pets.active {
+  color: var(--color-dark);
+  border-bottom: solid 3px var(--color-main);
+  cursor: default;
+}
