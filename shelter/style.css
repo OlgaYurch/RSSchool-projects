@@ -266,6 +266,7 @@ html {
   color: var(--color-dark);
 }
 .donation-credit-card {
+  text-decoration: none;
   background: url(assets/icons/credit-card.svg) no-repeat var(--color-main);
   background-position: left 15px center;
   font-family: Georgia;
