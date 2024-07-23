@@ -8,19 +8,11 @@
   width: 1200px;
   margin: 0 auto;
 }
-.logo {
-  max-width: 186px;
+.logo-title a {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-}
-.logo:hover,
-.logo:hover .logo-title,
-.logo:hover .logo-subtitle {
-  cursor: pointer;
-  filter: drop-shadow(0px 0px 0.5px var(--color-main));
-}
-.logo-title {
+  max-width: 186px;
+  text-decoration: none;
   font-family: Georgia;
   font-weight: 400;
   font-size: 32px;
@@ -36,9 +28,14 @@
   color: var(--color-light-xl);
   text-align: center;
 }
+.logo-title:hover {
+  cursor: pointer;
+  filter: drop-shadow(0px 0px 0.5px var(--color-main));
+}
 .nav {
   display: flex;
   align-items: center;
+
 }
 .nav-list {
   display: flex;
@@ -50,7 +47,7 @@
   font-family: Arial;
   font-weight: 400;
   font-size: 15px;
-  line-height: 22px;
+  line-height: 24px;
   text-align: left;
 }
 .nav-item a {
