@@ -1,6 +1,6 @@
 .header {
   background: url(../assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
-  padding: 30px 40px 90px 40px;
+  padding: 30px 40px 80px 40px;
 }
 .header-wrapper {
   display: flex;
@@ -34,8 +34,8 @@
 }
 .nav {
   display: flex;
-  align-items: center;
-
+  align-items: flex-start;
+  padding-top: 16px;
 }
 .nav-list {
   display: flex;
@@ -47,7 +47,7 @@
   font-family: Arial;
   font-weight: 400;
   font-size: 15px;
-  line-height: 24px;
+  line-height: 22px;
   text-align: left;
 }
 .nav-item a {
