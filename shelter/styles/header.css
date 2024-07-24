@@ -68,7 +68,7 @@
 /*===Header Pets Page===*/
 .header-pets {
   background: var(--color-light-xl);
-  padding: 30px 40px;
+  padding: 30px 40px 20px 40px;
 }
 .logo-title-pets a {
   display: flex;
