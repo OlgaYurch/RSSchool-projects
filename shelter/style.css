@@ -98,6 +98,36 @@ html {
   background-color: var(--color-main-light);
   border: solid 2px var(--color-main-light);
 }
+.btn {
+  width: 52px;
+  height: 52px;
+  border: solid 2px transparent;
+  border-radius: 50%;
+  background-color: transparent;
+  padding: 23px 19px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.btn-normal {
+  border: solid 2px var(--color-main);
+}
+.btn-normal:hover {
+  cursor: pointer;
+  background-color: var(--color-main-light);
+  border: solid 2px var(--color-main-light);
+}
+.btn-active {
+  cursor: default;
+  background-color: var(--color-main);
+  border: solid 2px var(--color-main);
+}
+.btn-disabled {
+  cursor: default;
+  color: var(--color-gray-light);
+  border: solid 2px var(--color-gray-light);
+}
+
 
 /*=====Main Page=====*/
 
@@ -161,22 +191,6 @@ html {
   align-items: center;
   gap: 53px;
 }
-.slider-arr {
-  width: 52px;
-  height: 52px;
-  border: solid 2px var(--color-main);
-  border-radius: 50%;
-  background-color: transparent;
-  padding: 23px 19px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-.slider-arr:hover {
-  cursor: pointer;
-  background-color: var(--color-main-light);
-  border: solid 2px var(--color-main-light);
-}
 .slider-cards {
   display: flex;
   flex-direction: row;
@@ -202,7 +216,7 @@ html {
   background-color: var(--color-main-light);
   border: solid 2px var(--color-main-light);
 }
-.slider-cards p {
+.slider-card p {
   font-family: Georgia;
   font-weight: 400;
   font-size: 20px;
@@ -291,4 +305,16 @@ html {
   font-weight: 400;
   line-height: 18px;
   color: var(--color-gray);
+}
+
+/*=====Pets Page=====*/
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px 40px;
+}
+.navigation-btns {
+  display: flex;
+  gap: 20px;
 }
