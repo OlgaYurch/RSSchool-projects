@@ -47,3 +47,15 @@
     filter: drop-shadow(0px 0px 0.5px var(--color-light));
   }
 }
+
+@media screen and (max-width: 1250px) {
+  .footer {
+    padding: 40px 40px 0px 40px;
+  }
+  .footer-wrapper {
+    gap: 65px;
+  }
+  .img-footer {
+    max-width: 30%;
+  }
+}

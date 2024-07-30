@@ -330,3 +330,22 @@ html {
     color: var(--color-dark-xl);
   }
 }
+
+@media screen and (max-width: 1250px) {
+
+  /*=====Main Page=====*/
+
+  /*Section Start*/
+  .img-start-section {
+    max-width: 55%;
+  }
+
+  /*Section Our Friends*/
+
+  .slider-container {
+    gap: 30px;
+  }
+  .slider-cards {
+    gap: 40px;
+  }
+}
