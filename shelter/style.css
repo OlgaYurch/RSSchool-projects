@@ -351,6 +351,13 @@ html {
 }
 
 @media screen and (max-width: 1090px) {
+  /*Section About*/
+    .section-wrapper-about {
+      gap: 80px;
+    }
+    .img-about {
+      max-width: 30%;
+    }
 
   /*Section Our Friends*/
     .slider-container {
@@ -362,4 +369,9 @@ html {
     .slider-card.disabled {
       display: none;
     }
+
+    /*Section Donation*/
+  .img-donation {
+    max-width: 46%;
+  }
 }
