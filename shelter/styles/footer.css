@@ -66,3 +66,20 @@
     justify-content: center;
   }
 }
+
+@media screen and (max-width: 900px) {
+  .footer {
+    padding: 31px 0px 0px 0px;
+  }
+  .footer-wrapper {
+    column-gap: 40px;
+    row-gap: 57px;
+    justify-content: center;
+  }
+  .footer-block {
+    margin-top: 0px;
+  }
+  .img-footer {
+    max-width: 39%;
+  }
+}
