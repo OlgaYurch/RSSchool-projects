@@ -1,6 +1,6 @@
 .footer {
   background: url(../assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
-  padding: 40px 40px 0px 40px;
+  padding: 40px 0px 0px 0px;
 }
 .footer-wrapper {
   display: flex;

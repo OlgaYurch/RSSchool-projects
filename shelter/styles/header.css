@@ -1,6 +1,6 @@
 .header {
   background: url(../assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
-  padding: 30px 40px 80px 40px;
+  padding: 30px 0px 80px 0px;
 }
 .header-wrapper {
   display: flex;
