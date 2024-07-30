@@ -178,13 +178,15 @@ html {
   align-items: center;
   gap: 53px;
 }
-.slider-cards {
+.slider-cards,
+.slider-card-pets {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   gap: 90px;
 }
-.slider-card {
+.slider-card,
+.slider-card-pets {
   height: 435px;
   display: flex;
   flex-direction: column;
@@ -194,7 +196,8 @@ html {
   background-color: var(--color-light-l);
   border-radius: 9px;
 }
-.slider-card p {
+.slider-card p,
+.slider-card-pets p {
   font-family: Georgia;
   font-weight: 400;
   font-size: 20px;
@@ -312,12 +315,14 @@ html {
 
   /*Section Our Friends*/
 
-  .slider-card:hover {
+  .slider-card:hover,
+  .slider-card-pets:hover {
     cursor: pointer;
     background-color: var(--color-light-xl);
     box-shadow: 0px 2px 35px 14px rgba(13, 13, 13, 0.04);
   }
-  .slider-card:hover .btn-primary-white {
+  .slider-card:hover .btn-primary-white,
+  .slider-card-pets:hover .btn-primary-white {
     background-color: var(--color-main-light);
     border: solid 2px var(--color-main-light);
   }
@@ -373,7 +378,7 @@ html {
   .slider-cards {
     gap: 60px;
   }
-  .slider-card.disabled {
+  .slider-card:nth-child(3) {
     display: none;
   }
 
@@ -450,4 +455,22 @@ html {
   .section-gray-pets {
     padding: 80px 0px 75px 0px;
   }
+  .slider-card-pets:nth-child(7),
+  .slider-card-pets:nth-child(8) {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 720px) {
+
+    /*Section Our Friends*/
+    .slider-container {
+      gap: 45px;
+    }
+    .slider-cards {
+      gap: 60px;
+    }
+    .slider-card:nth-child(2) {
+      display: none;
+    }
 }
