@@ -172,3 +172,17 @@
     background: var(--color-burger-pets);
   }
 }
+
+@media screen and (max-width: 495px) {
+  .header {
+    padding: 30px 20px 0px 20px;
+  }
+  .burger-btn {
+    margin-top: -8px;
+  }
+
+  /*===Header Pets Page===*/
+  .header-pets {
+    padding: 30px 20px 20px 20px;
+  }
+}
