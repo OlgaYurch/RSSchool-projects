@@ -349,3 +349,17 @@ html {
     gap: 40px;
   }
 }
+
+@media screen and (max-width: 1090px) {
+
+  /*Section Our Friends*/
+    .slider-container {
+      gap: 45px;
+    }
+    .slider-cards {
+      gap: 60px;
+    }
+    .slider-card.disabled {
+      display: none;
+    }
+}
