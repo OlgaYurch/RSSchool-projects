@@ -28,10 +28,6 @@
   color: var(--color-light-xl);
   text-align: center;
 }
-.logo-title:hover {
-  cursor: pointer;
-  filter: drop-shadow(0px 0px 0.5px var(--color-main));
-}
 .nav {
   display: flex;
   align-items: flex-start;
@@ -54,10 +50,6 @@
   text-decoration: none;
   cursor: default;
   color: var(--color-gray-light);
-}
-.nav-item a:hover {
-  cursor: pointer;
-  color: var(--color-light-l);
 }
 .nav-item.active {
   color: var(--color-light-l);
@@ -90,10 +82,6 @@
   color: var(--color-dark-xl);
   text-align: center;
 }
-.logo-title-pets:hover {
-  cursor: pointer;
-  filter: drop-shadow(0px 0px 0.5px var(--color-dark-xl));
-}
 .nav-item-pets {
   list-style: none;
   font-family: Arial;
@@ -107,12 +95,32 @@
   cursor: default;
   color: var(--color-dark);
 }
-.nav-item-pets a:hover {
-  cursor: pointer;
-  color: var(--color-dark-xl);
-}
 .nav-item-pets.active {
   color: var(--color-dark);
   border-bottom: solid 3px var(--color-main);
   cursor: default;
+}
+
+@media (hover: hover) {
+
+  /*===Header Main Page===*/
+
+  .logo-title:hover {
+    cursor: pointer;
+    filter: drop-shadow(0px 0px 0.5px var(--color-main));
+  }
+  .nav-item a:hover {
+    cursor: pointer;
+    color: var(--color-light-l);
+  }
+
+  /*===Header Pets Page===*/
+  .logo-title-pets:hover {
+    cursor: pointer;
+    filter: drop-shadow(0px 0px 0.5px var(--color-dark-xl));
+  }
+  .nav-item-pets a:hover {
+    cursor: pointer;
+    color: var(--color-dark-xl);
+  }
 }

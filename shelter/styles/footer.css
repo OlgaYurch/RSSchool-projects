@@ -34,13 +34,16 @@
   align-items: center;
   column-gap: 20px;
 }
-.footer-content:hover {
-  cursor: pointer;
-  filter: drop-shadow(0px 0px 0.5px var(--color-light));
-}
 .footer-block-locations-item {
   display: flex;
   flex-direction: column;
   gap: 22px;
 }
-/*Styles of footer titles add in main.css file*/
+/*Styles of footer titles add in style.css file*/
+
+@media (hover: hover) {
+  .footer-content:hover {
+    cursor: pointer;
+    filter: drop-shadow(0px 0px 0.5px var(--color-light));
+  }
+}
