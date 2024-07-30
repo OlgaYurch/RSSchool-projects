@@ -474,3 +474,65 @@ html {
       display: none;
     }
 }
+
+@media screen and (max-width: 495px) {
+
+  /*Sections - general properties*/
+  .section-wrapper {
+    justify-content: center;
+  }
+  .section-gray,
+  .section-white {
+    padding: 42px 10px;
+  }
+
+  /*Titles*/
+  .h2,
+  .h3 {
+    font-size: 25px;
+    line-height: 32.5px;
+    text-align: center;
+    letter-spacing: 0.07em;
+  }
+
+  /*=====Main Page=====*/
+
+  /*Section Start*/
+  .section-start {
+    display: flex;
+    padding: 50px 10px 0px 10px;
+    justify-content: center;
+    align-items: center;
+  }
+  .section-wrapper-start {
+    gap: 105px;
+  }
+  .text-block-start-section p {
+    text-align: center;
+  }
+  .text-block-start-section a {
+    margin-left: 45px;
+  }
+  .img-start-section {
+    max-width: 260px;
+    margin-left: 29px;
+  }
+
+  /*Section About*/
+  .section-wrapper-about {
+    gap: 42px;
+  }
+  .text-block-about-section {
+    gap: 25px;
+    padding: 0px 15px;
+    align-items: center;
+  }
+  .text-block-about-section p {
+    text-align: justify;
+    margin-bottom: -5px;
+  }
+  .img-about {
+    max-width: 260px;
+    margin-bottom: 5px;
+  }
+}
