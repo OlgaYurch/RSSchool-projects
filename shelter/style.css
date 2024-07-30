@@ -375,3 +375,59 @@ html {
     max-width: 46%;
   }
 }
+
+@media screen and (max-width: 900px) {
+
+  /*=====Main Page=====*/
+
+  /*Section Start*/
+  .section-start {
+    padding: 50px 0px 0px 0px;
+  }
+  .section-wrapper-start {
+    gap: 100px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .text-block-start-section {
+    margin-top: 0px;
+  }
+  .img-start-section {
+    max-width: 74%;
+  }
+
+  /*Section About*/
+  .section-wrapper-about {
+    gap: 80px;
+    flex-wrap: wrap-reverse;
+  }
+  .img-about {
+    max-width: 39%;
+  }
+
+  /*Section Our Friends*/
+  .slider-container {
+    gap: 12px;
+  }
+  .slider-cards {
+    gap: 40px;
+  }
+
+  /*Section Help*/
+  .help-list {
+    column-gap: 60px;
+    max-width: 630px;
+  }
+  .help-list-item {
+    width: 170px;
+  }
+
+  /*Section Donation*/
+  .section-wrapper-donation {
+    gap: 60px;
+    flex-wrap: wrap-reverse;
+  }
+  .img-donation {
+    max-width: 65.5%;
+  }
+}
