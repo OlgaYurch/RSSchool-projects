@@ -83,3 +83,32 @@
     max-width: 39%;
   }
 }
+
+@media screen and (max-width: 495px) {
+  .footer {
+    padding: 30px 10px 0px 10px;
+  }
+  .footer-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 34px;
+  }
+  .footer-block {
+    align-items: center;
+  }
+  .footer-block-contacts {
+    max-width: 278px;
+    gap: 34px;
+  }
+  .footer-block-locations {
+    max-width: 300px;
+    gap: 34px;
+  }
+  .footer-block-locations a:last-child {
+    padding-top: 12px;
+  }
+  .img-footer {
+    max-width: 260px;
+  }
+}
