@@ -466,11 +466,19 @@ html {
     padding: 0px;
   }
   .section-gray-pets {
-    padding: 80px 0px 75px 0px;
+    padding: 80px 5px 75px 5px;
   }
   .slider-card-pets:nth-child(7),
   .slider-card-pets:nth-child(8) {
     display: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+
+  /*=====Pets Page=====*/
+  .section-gray-pets {
+    padding: 80px 0px 75px 0px;
   }
 }
 
