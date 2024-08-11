@@ -515,12 +515,12 @@ html {
   }
   .img-start-section {
     max-width: 260px;
-    margin-left: 29px;
+    margin-left: 35px;
   }
 
   /*Section About*/
   .section-wrapper-about {
-    gap: 42px;
+    gap: 45px;
   }
   .text-block-about-section {
     gap: 25px;
@@ -533,7 +533,7 @@ html {
   }
   .img-about {
     max-width: 260px;
-    margin-bottom: 5px;
+    margin-bottom: 1px;
   }
 
   /*Section Our Friends*/
