@@ -494,6 +494,9 @@ html {
     text-align: center;
     letter-spacing: 0.07em;
   }
+  .h3-footer {
+    max-width: 270px;
+  }
 
   /*=====Main Page=====*/
 
