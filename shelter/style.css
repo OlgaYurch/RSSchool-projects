@@ -576,4 +576,31 @@ html {
     font-size: 15px;
     line-height: 16.5px;
   }
+
+  /*Section Donation*/
+  .section-wrapper-donation {
+    gap: 42px;
+  }
+  .text-block-donation-section {
+    gap: 19px;
+    max-width: 278px;
+  }
+  .donation-bank-account {
+    line-height: 24px;
+    letter-spacing: 0;
+  }
+  .donation-credit-card {
+    background-position: left 13px center;
+    font-size: 15px;
+    line-height: 16.5px;
+    letter-spacing: 0.06em;
+    padding: 15px 10px 15px 57px;
+    width: 281px;
+  }
+  .donation-info {
+    text-align: justify;
+  }
+  .img-donation {
+    max-width: 260px;
+  }
 }
