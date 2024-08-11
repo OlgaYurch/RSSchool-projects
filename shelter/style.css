@@ -404,8 +404,12 @@ html {
   .text-block-start-section {
     margin-top: 0px;
   }
+  .text-block-start-section a {
+    margin: 0 auto;
+  }
   .img-start-section {
     max-width: 74%;
+    margin-left: 18%;
   }
 
   /*Section About*/
@@ -432,12 +436,16 @@ html {
   }
   .help-list-item {
     width: 170px;
+    gap: 29px;
   }
 
   /*Section Donation*/
   .section-wrapper-donation {
     gap: 60px;
     flex-wrap: wrap-reverse;
+  }
+  .text-block-donation-section {
+    gap: 20px;
   }
   .img-donation {
     max-width: 65.5%;
