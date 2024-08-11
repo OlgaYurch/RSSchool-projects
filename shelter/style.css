@@ -437,6 +437,7 @@ html {
   .help-list {
     column-gap: 60px;
     max-width: 630px;
+    padding: 0px;
   }
   .help-list-item {
     width: 170px;
@@ -581,8 +582,7 @@ html {
   }
   .help-list {
     gap: 30px;
-    justify-content: start;
-    padding-left: 5px;
+    justify-content: center;
   }
   .help-list-item {
     gap: 20px;
@@ -636,5 +636,13 @@ html {
   .navigation-btns {
     display: flex;
     gap: 10px;
+  }
+}
+
+@media screen and (max-width: 340px) {
+  /*Section Help*/
+  .help-list {
+    justify-content: start;
+    padding-left: 5px;
   }
 }
