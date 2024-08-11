@@ -79,6 +79,12 @@
   .footer-block {
     margin-top: 0px;
   }
+  .footer-block-contacts {
+    gap: 34px;
+  }
+  .footer-block-locations {
+    gap: 26px;
+  }
   .img-footer {
     max-width: 39%;
   }
