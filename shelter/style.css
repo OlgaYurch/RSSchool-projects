@@ -603,4 +603,19 @@ html {
   .img-donation {
     max-width: 260px;
   }
+
+  /*=====Pets Page=====*/
+  .cards-container {
+    margin-top: 0px;
+    margin-bottom: -1px;
+  }
+  .slider-card-pets:nth-child(4),
+  .slider-card-pets:nth-child(5),
+  .slider-card-pets:nth-child(6) {
+    display: none;
+  }
+  .navigation-btns {
+    display: flex;
+    gap: 10px;
+  }
 }
