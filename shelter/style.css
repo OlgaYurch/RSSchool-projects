@@ -535,12 +535,12 @@ html {
     max-width: 260px;
     margin-bottom: 5px;
   }
+
   /*Section Our Friends*/
   .section-wrapper-friends {
     gap: 42px;
   }
   .slider-container {
-    display: flex;
     flex-direction: row;
     flex-wrap: wrap;
     justify-content: space-evenly;
@@ -554,5 +554,26 @@ html {
   }
   .btn-normal-right {
     order: 3;
+  }
+
+  /*Section Help*/
+  .section-wrapper-help {
+    gap: 42px;
+  }
+  .help-list {
+    gap: 30px;
+    justify-content: start;
+    padding-left: 5px;
+  }
+  .help-list-item {
+    gap: 20px;
+    width: 130px;
+  }
+  .help-list-item img {
+    height: 50px;
+  }
+  .help-list-item p {
+    font-size: 15px;
+    line-height: 16.5px;
   }
 }
