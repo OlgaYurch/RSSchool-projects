@@ -1,11 +1,11 @@
 .header {
   background: url(../assets/images/noise_transparent@2x.png), linear-gradient(to right, var(--color-bg-light), var(--color-bg-dark));
-  padding: 30px 40px 80px 40px;
+  padding: 30px 0px 80px 0px;
 }
 .header-wrapper {
   display: flex;
   justify-content: space-between;
-  width: 1200px;
+  max-width: 1200px;
   margin: 0 auto;
 }
 .logo-title a {
@@ -27,10 +27,6 @@
   letter-spacing: 0.1em;
   color: var(--color-light-xl);
   text-align: center;
-}
-.logo-title:hover {
-  cursor: pointer;
-  filter: drop-shadow(0px 0px 0.5px var(--color-main));
 }
 .nav {
   display: flex;
@@ -55,14 +51,13 @@
   cursor: default;
   color: var(--color-gray-light);
 }
-.nav-item a:hover {
-  cursor: pointer;
-  color: var(--color-light-l);
-}
 .nav-item.active {
   color: var(--color-light-l);
   border-bottom: solid 3px var(--color-main);
   cursor: default;
+}
+.burger-btn {
+  display: none;
 }
 
 /*===Header Pets Page===*/
@@ -90,10 +85,6 @@
   color: var(--color-dark-xl);
   text-align: center;
 }
-.logo-title-pets:hover {
-  cursor: pointer;
-  filter: drop-shadow(0px 0px 0.5px var(--color-dark-xl));
-}
 .nav-item-pets {
   list-style: none;
   font-family: Arial;
@@ -107,12 +98,91 @@
   cursor: default;
   color: var(--color-dark);
 }
-.nav-item-pets a:hover {
-  cursor: pointer;
-  color: var(--color-dark-xl);
-}
 .nav-item-pets.active {
   color: var(--color-dark);
   border-bottom: solid 3px var(--color-main);
   cursor: default;
+}
+
+@media (hover: hover) {
+
+  /*===Header Main Page===*/
+
+  .logo-title:hover {
+    cursor: pointer;
+    filter: drop-shadow(0px 0px 0.5px var(--color-main));
+  }
+  .nav-item a:hover {
+    cursor: pointer;
+    color: var(--color-light-l);
+  }
+
+  /*===Header Pets Page===*/
+  .logo-title-pets:hover {
+    cursor: pointer;
+    filter: drop-shadow(0px 0px 0.5px var(--color-dark-xl));
+  }
+  .nav-item-pets a:hover {
+    cursor: pointer;
+    color: var(--color-dark-xl);
+  }
+}
+
+@media screen and (max-width: 1250px) {
+  .header {
+    padding: 40px 40px 80px 40px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .header {
+    padding: 30px 30px 0px 30px;
+  }
+
+  /*===Header Pets Page===*/
+  .header-pets {
+    padding: 30px 30px 20px 30px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .header-wrapper {
+    justify-content: space-between;
+    align-items: center;
+  }
+  .nav {
+    display: none;
+  }
+  .burger-btn {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 30px;
+    align-items: center;
+    justify-content: center;
+  }
+  .burger-line {
+    width: 30px;
+    height: 2px;
+    background: var(--color-main);
+  }
+  .burger-line-pets {
+    width: 30px;
+    height: 2px;
+    background: var(--color-burger-pets);
+  }
+}
+
+@media screen and (max-width: 495px) {
+  .header {
+    padding: 30px 20px 0px 20px;
+  }
+  .burger-btn {
+    margin-top: -8px;
+  }
+
+  /*===Header Pets Page===*/
+  .header-pets {
+    padding: 30px 20px 20px 20px;
+  }
 }

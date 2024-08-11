@@ -19,25 +19,22 @@ html {
   padding: 0;
   transition: 0.5s;
 }
-*:hover {
-  transition: 0.5s;
-}
 
 /*Sections - general properties*/
 
 .section-wrapper {
   display: flex;
   align-items: center;
-  width: 1200px;
+  max-width: 1200px;
   margin: 0 auto;
 }
 .section-white {
   background: var(--color-light-xl);
-  padding: 80px 40px 100px 40px;
+  padding: 80px 0px 100px 0px;
 }
 .section-gray {
   background: var(--color-light);
-  padding: 80px 40px 100px 40px;
+  padding: 80px 0px 100px 0px;
 }
 
 /*Titles*/
@@ -93,11 +90,6 @@ html {
 .btn-primary-white {
   background-color: transparent;
 }
-.btn-primary:hover {
-  cursor: pointer;
-  background-color: var(--color-main-light);
-  border: solid 2px var(--color-main-light);
-}
 .btn {
   width: 52px;
   height: 52px;
@@ -111,11 +103,6 @@ html {
 }
 .btn-normal {
   border: solid 2px var(--color-main);
-}
-.btn-normal:hover {
-  cursor: pointer;
-  background-color: var(--color-main-light);
-  border: solid 2px var(--color-main-light);
 }
 .btn-active {
   cursor: default;
@@ -191,13 +178,15 @@ html {
   align-items: center;
   gap: 53px;
 }
-.slider-cards {
+.slider-cards,
+.slider-card-pets {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
   gap: 90px;
 }
-.slider-card {
+.slider-card,
+.slider-card-pets {
   height: 435px;
   display: flex;
   flex-direction: column;
@@ -207,16 +196,8 @@ html {
   background-color: var(--color-light-l);
   border-radius: 9px;
 }
-.slider-card:hover {
-  cursor: pointer;
-  background-color: var(--color-light-xl);
-  box-shadow: 0px 2px 35px 14px rgba(13, 13, 13, 0.04);
-}
-.slider-card:hover .btn-primary-white {
-  background-color: var(--color-main-light);
-  border: solid 2px var(--color-main-light);
-}
-.slider-card p {
+.slider-card p,
+.slider-card-pets p {
   font-family: Georgia;
   font-weight: 400;
   font-size: 20px;
@@ -293,11 +274,6 @@ html {
   border-radius: 9px;
   max-width: 350px;
 }
-.donation-credit-card:hover {
-  cursor: pointer;
-  background-color: var(--color-main-light);
-  color: var(--color-dark-xl);
-}
 .donation-info {
   font-family: Arial;
   font-size: 12px;
@@ -317,4 +293,364 @@ html {
 .navigation-btns {
   display: flex;
   gap: 20px;
+}
+
+@media (hover: hover) {
+  *:hover {
+    transition: 0.5s;
+  }
+
+  /*Buttons*/
+
+  .btn-primary:hover {
+    cursor: pointer;
+    background-color: var(--color-main-light);
+    border: solid 2px var(--color-main-light);
+  }
+  .btn-normal:hover {
+    cursor: pointer;
+    background-color: var(--color-main-light);
+    border: solid 2px var(--color-main-light);
+  }
+
+  /*Section Our Friends*/
+
+  .slider-card:hover,
+  .slider-card-pets:hover {
+    cursor: pointer;
+    background-color: var(--color-light-xl);
+    box-shadow: 0px 2px 35px 14px rgba(13, 13, 13, 0.04);
+  }
+  .slider-card:hover .btn-primary-white,
+  .slider-card-pets:hover .btn-primary-white {
+    background-color: var(--color-main-light);
+    border: solid 2px var(--color-main-light);
+  }
+
+  /*Section Donation*/
+
+  .donation-credit-card:hover {
+    cursor: pointer;
+    background-color: var(--color-main-light);
+    color: var(--color-dark-xl);
+  }
+}
+
+@media screen and (max-width: 1250px) {
+
+  /*=====Main Page=====*/
+
+  /*Section Start*/
+  .img-start-section {
+    max-width: 55%;
+  }
+
+  /*Section Our Friends*/
+
+  .slider-container {
+    gap: 30px;
+  }
+  .slider-cards {
+    gap: 40px;
+  }
+
+  /*=====Pets Page=====*/
+  .cards-container {
+    gap: 20px 25px;
+    justify-content: center;
+    padding: 10px;
+  }
+}
+
+@media screen and (max-width: 1090px) {
+  /*Section About*/
+  .section-wrapper-about {
+    gap: 80px;
+  }
+  .img-about {
+    max-width: 30%;
+  }
+
+  /*Section Our Friends*/
+  .slider-container {
+    gap: 45px;
+  }
+  .slider-cards {
+    gap: 60px;
+  }
+  .slider-card:nth-child(3) {
+    display: none;
+  }
+
+  /*Section Help*/
+  .help-list {
+    padding: 0px 10px;
+  }
+  /*Section Donation*/
+  .img-donation {
+    max-width: 46%;
+  }
+}
+
+@media screen and (max-width: 900px) {
+
+  /*=====Main Page=====*/
+
+  /*Section Start*/
+  .section-start {
+    padding: 50px 0px 0px 0px;
+  }
+  .section-wrapper-start {
+    gap: 100px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .text-block-start-section {
+    margin-top: 0px;
+  }
+  .text-block-start-section a {
+    margin: 0 auto;
+  }
+  .img-start-section {
+    max-width: 74%;
+    margin-left: 18%;
+  }
+
+  /*Section About*/
+  .section-wrapper-about {
+    gap: 80px;
+    flex-wrap: wrap-reverse;
+  }
+  .img-about {
+    max-width: 39%;
+  }
+
+  /*Section Our Friends*/
+  .slider-container {
+    gap: 12px;
+  }
+  .slider-cards {
+    gap: 40px;
+  }
+
+  /*Section Help*/
+  .help-list {
+    column-gap: 60px;
+    max-width: 630px;
+    padding: 0px;
+  }
+  .help-list-item {
+    width: 170px;
+    gap: 29px;
+  }
+
+  /*Section Donation*/
+  .section-wrapper-donation {
+    gap: 60px;
+    flex-wrap: wrap-reverse;
+  }
+  .text-block-donation-section {
+    gap: 20px;
+  }
+  .img-donation {
+    max-width: 65.5%;
+  }
+
+
+  /*=====Pets Page=====*/
+  .cards-container {
+    gap: 30px 35px;
+    justify-content: center;
+    margin-top: -30px;
+    margin-bottom: -20px;
+    padding: 0px;
+  }
+  .section-gray-pets {
+    padding: 80px 5px 75px 5px;
+  }
+  .slider-card-pets:nth-child(7),
+  .slider-card-pets:nth-child(8) {
+    display: none;
+  }
+}
+
+@media screen and (max-width: 768px) {
+
+  /*=====Pets Page=====*/
+  .section-gray-pets {
+    padding: 80px 0px 75px 0px;
+  }
+}
+
+@media screen and (max-width: 720px) {
+
+  /*=====Main Page=====*/
+
+  /*Section Start*/
+  .text-block-start-section {
+    align-items: center;
+  }
+
+  /*Section Our Friends*/
+    .slider-container {
+      gap: 45px;
+    }
+    .slider-cards {
+      gap: 60px;
+    }
+    .slider-card:nth-child(2) {
+      display: none;
+    }
+}
+
+@media screen and (max-width: 495px) {
+
+  /*Sections - general properties*/
+  .section-wrapper {
+    justify-content: center;
+  }
+  .section-gray,
+  .section-white {
+    padding: 42px 10px;
+  }
+
+  /*Titles*/
+  .h2,
+  .h3 {
+    font-size: 25px;
+    line-height: 32.5px;
+    text-align: center;
+    letter-spacing: 0.07em;
+  }
+  .h3-footer {
+    max-width: 270px;
+  }
+
+  /*=====Main Page=====*/
+
+  /*Section Start*/
+  .section-start {
+    display: flex;
+    padding: 50px 10px 0px 10px;
+    justify-content: center;
+    align-items: center;
+  }
+  .section-wrapper-start {
+    gap: 105px;
+  }
+  .text-block-start-section p {
+    text-align: center;
+  }
+  .img-start-section {
+    max-width: 260px;
+    margin-left: 35px;
+  }
+
+  /*Section About*/
+  .section-wrapper-about {
+    gap: 45px;
+  }
+  .text-block-about-section {
+    gap: 25px;
+    padding: 0px 15px;
+    align-items: center;
+  }
+  .text-block-about-section p {
+    text-align: justify;
+    margin-bottom: -5px;
+  }
+  .img-about {
+    max-width: 260px;
+    margin-bottom: 1px;
+  }
+
+  /*Section Our Friends*/
+  .section-wrapper-friends {
+    gap: 42px;
+  }
+  .slider-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 20px;
+  }
+  .slider-cards {
+    order: 1;
+  }
+  .btn-normal-left {
+    order: 2;
+  }
+  .btn-normal-right {
+    order: 3;
+  }
+
+  /*Section Help*/
+  .section-wrapper-help {
+    gap: 42px;
+  }
+  .help-list {
+    gap: 30px;
+    justify-content: center;
+  }
+  .help-list-item {
+    gap: 20px;
+    width: 130px;
+  }
+  .help-list-item img {
+    height: 50px;
+  }
+  .help-list-item p {
+    font-size: 15px;
+    line-height: 16.5px;
+  }
+
+  /*Section Donation*/
+  .section-wrapper-donation {
+    gap: 42px;
+  }
+  .text-block-donation-section {
+    gap: 19px;
+    max-width: 278px;
+  }
+  .donation-bank-account {
+    line-height: 24px;
+    letter-spacing: 0;
+  }
+  .donation-credit-card {
+    background-position: left 13px center;
+    font-size: 15px;
+    line-height: 16.5px;
+    letter-spacing: 0.06em;
+    padding: 15px 10px 15px 57px;
+    width: 281px;
+  }
+  .donation-info {
+    text-align: justify;
+  }
+  .img-donation {
+    max-width: 260px;
+  }
+
+  /*=====Pets Page=====*/
+  .cards-container {
+    margin-top: 0px;
+    margin-bottom: -1px;
+  }
+  .slider-card-pets:nth-child(4),
+  .slider-card-pets:nth-child(5),
+  .slider-card-pets:nth-child(6) {
+    display: none;
+  }
+  .navigation-btns {
+    display: flex;
+    gap: 10px;
+  }
+}
+
+@media screen and (max-width: 340px) {
+  /*Section Help*/
+  .help-list {
+    justify-content: start;
+    padding-left: 5px;
+  }
 }
