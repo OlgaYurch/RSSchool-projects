@@ -382,6 +382,10 @@ html {
     display: none;
   }
 
+  /*Section Help*/
+  .help-list {
+    padding: 0px 10px;
+  }
   /*Section Donation*/
   .img-donation {
     max-width: 46%;
@@ -471,7 +475,14 @@ html {
 
 @media screen and (max-width: 720px) {
 
-    /*Section Our Friends*/
+  /*=====Main Page=====*/
+
+  /*Section Start*/
+  .text-block-start-section {
+    align-items: center;
+  }
+
+  /*Section Our Friends*/
     .slider-container {
       gap: 45px;
     }
@@ -520,9 +531,6 @@ html {
   }
   .text-block-start-section p {
     text-align: center;
-  }
-  .text-block-start-section a {
-    margin-left: 45px;
   }
   .img-start-section {
     max-width: 260px;
