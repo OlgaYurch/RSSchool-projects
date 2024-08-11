@@ -535,4 +535,24 @@ html {
     max-width: 260px;
     margin-bottom: 5px;
   }
+  /*Section Our Friends*/
+  .section-wrapper-friends {
+    gap: 42px;
+  }
+  .slider-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 20px;
+  }
+  .slider-cards {
+    order: 1;
+  }
+  .btn-normal-left {
+    order: 2;
+  }
+  .btn-normal-right {
+    order: 3;
+  }
 }
