@@ -151,7 +151,34 @@
     align-items: center;
   }
   .nav {
-    display: none;
+    position: absolute;
+    right: -320px;
+    top: 0px;
+    width: 320px;
+    min-height: 100dvh;
+    visibility: hidden;
+    z-index: 3;
+    transition: .3s;;
+    justify-content: center;
+    padding-top: 232px;
+  }
+  .nav-main {
+    background-color: var(--color-dark-xl);
+  }
+  .nav-pets {
+    background-color: var(--color-gray);
+  }
+  .nav-list {
+    max-width: 243px;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+  .nav-item,
+  .nav-item-pets {
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 51.2px;
   }
   .burger-btn {
     display: flex;
@@ -160,6 +187,7 @@
     width: 30px;
     align-items: center;
     justify-content: center;
+    z-index: 10;
   }
   .burger-line {
     width: 30px;
@@ -170,6 +198,11 @@
     width: 30px;
     height: 2px;
     background: var(--color-burger-pets);
+  }
+  .burger-btn.open,
+  .burger-line-pets.open {
+    transform: translateX(9px) translateY(-5px) rotate(90deg);
+    top: 20px;
   }
 }
 
