@@ -158,9 +158,13 @@
     min-height: 100dvh;
     visibility: hidden;
     z-index: 3;
-    transition: .3s;;
+    transition: .3s;
     justify-content: center;
     padding-top: 232px;
+  }
+  .nav.open {
+    transform: translateX(-100%);
+    visibility: visible;
   }
   .nav-main {
     background-color: var(--color-dark-xl);
@@ -188,6 +192,10 @@
     align-items: center;
     justify-content: center;
     z-index: 10;
+  }
+  .burger-btn:hover {
+    cursor: pointer;
+    scale: 115%;
   }
   .burger-line {
     width: 30px;
