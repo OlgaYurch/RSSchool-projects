@@ -1,21 +1,31 @@
 let textMess = `
-Самооценка Shelter Part 1
+Самооценка Shelter Part 3
 100 из 100 баллов
 
-1. Вёрстка страницы Main соответствует макету при ширине экрана 1280px (+14 - по 2 балла за каждый блок).
-2. Вёрстка страницы Main соответствует макету при ширине экрана 768px (+14 - по 2 балла за каждый блок).
-3. Вёрстка страницы Main соответствует макету при ширине экрана 320px (+14 - по 2 балла за каждый блок).
-4. Вёрстка страницы Pets соответствует макету при ширине экрана 1280px (+6 - по 2 балла за каждый блок).
-5. Вёрстка страницы Pets соответствует макету при ширине экрана 768px (+6 - по 2 балла за каждый блок).
-6. Вёрстка страницы Pets соответствует макету при ширине экрана 320px (+6 - по 2 балла за каждый блок).
-7. Ни на одном из разрешений до 320px включительно не появляется горизонтальная полоса прокрутки, справа от отдельных блоков не появляются белые поля. Весь контент страницы при этом сохраняется: не обрезается и не удаляется (+20):
-  -нет полосы прокрутки при ширине страницы Main от 1280рх до 768рх (+5);
-  -нет полосы прокрутки при ширине страницы Main от 768рх до 320рх (+5);
-  -нет полосы прокрутки при ширине страницы Pets от 1280рх до 768рх (+5);
-  -нет полосы прокрутки при ширине страницы Pets от 768рх до 320рх (+5).
-8. Верстка резиновая (+8 - по 4 балла за каждую страницу).
-9. При ширине экрана меньше 768px на обеих страницах меню в хедере скрывается, появляется иконка бургер-меню (+4).
-10. Верстка обеих страниц валидная (+8).
+1. .
+2. .
+7. :
+  -нет ;
+  -нет ;
 `;
-
 console.log(textMess);
+
+// Burger Menu
+document.querySelector('#burger-btn').addEventListener('click', function () {
+  document.querySelector('.nav').classList.toggle('open');
+  document.querySelector('.burger-btn').classList.toggle('open');
+});
+document.querySelector('#nav, #nav-list').addEventListener('click', function () {
+  document.querySelector('.nav').classList.toggle('open');
+  document.querySelector('.burger-btn').classList.toggle('open');
+});
+
+/* с body не работает ничего + разобраться + решить вопрос со скролом горизонтальным (когда не open)
+document.querySelector('.nav').addEventListener('click', event => {
+  event._isClickWithInMenu = true;
+});*/
+/*document.body.addEventListener('click', event => {
+  if (event._isClickWithInMenu) return;
+  document.querySelector('.nav').classList.toggle('open');
+  document.querySelector('.burger-btn').classList.toggle('open');
+});*/
