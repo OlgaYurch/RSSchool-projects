@@ -1,13 +1,14 @@
+// Console Text Messenge
 let textMess = `
-Самооценка Shelter Part 3
-100 из 100 баллов
+  Самооценка Shelter Part 3
+  100 из 100 баллов
 
-1. .
-2. .
-7. :
-  -нет ;
-  -нет ;
-`;
+  1. .
+  2. .
+  7. :
+    -нет ;
+    -нет ;
+  `;
 console.log(textMess);
 
 // Burger Menu
