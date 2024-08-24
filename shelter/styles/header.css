@@ -160,7 +160,7 @@
     z-index: 3;
     transition: .3s;
     justify-content: center;
-    padding-top: 232px;
+    align-items: center;
   }
   .nav.open {
     transform: translateX(-100%);
