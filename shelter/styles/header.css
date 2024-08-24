@@ -195,7 +195,6 @@
   }
   .burger-btn:hover {
     cursor: pointer;
-    scale: 115%;
   }
   .burger-line {
     width: 30px;
