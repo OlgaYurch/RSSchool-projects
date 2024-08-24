@@ -46,7 +46,7 @@
   margin-right: 50px;
 }
 .modal-img {
-  min-height: 500px;
+  height: 500px;
   border-radius: 9px;
 }
 .modal-content {
@@ -98,5 +98,79 @@
     cursor: pointer;
     border: solid 2px var(--color-main-light);
     background-color: var(--color-main-light);
+  }
+}
+
+@media screen and (max-width: 1040px) {
+  .modal-wrapper {
+    width: 85%;
+  }
+  .modal-card {
+    width: 94%;
+    padding-right: 15px;
+    gap: 15px;
+  }
+  .modal-img {
+    height: 400px;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .modal-img {
+    height: 350px;
+  }
+  .modal-content {
+    gap: 20px;
+  }
+  .modal-text {
+    font-size: 13px;
+    line-height: 14.3px;
+  }
+  .modal-list {
+    gap: 5px;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  .modal-card {
+    padding: 10px;
+  }
+  .modal-img {
+    height: 100%;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .modal-card {
+    padding: 8px;
+  }
+  .modal-img {
+    height: auto;
+    width: 50%;
+  }
+}
+
+@media screen and (max-width: 495px) {
+  .modal-wrapper {
+    max-width: 272px;
+    margin-left: 30px;
+  }
+  .modal-card {
+    max-width: 240px;
+  }
+  .modal-headline {
+    text-align: center;
+  }
+  .modal-img {
+    display: none;
+  }
+  .modal-text {
+    text-align: justify;
+  }
+  .modal-list {
+    gap: 6px;
+  }
+  .modal-btn {
+    right: 3px;
   }
 }
