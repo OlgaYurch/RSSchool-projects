@@ -16,7 +16,7 @@ document.querySelector('#burger-btn').addEventListener('click', function () {
   document.querySelector('.nav').classList.toggle('open');
   document.querySelector('.burger-btn').classList.toggle('open');
 });
-document.querySelector('#nav, #nav-list').addEventListener('click', function () {
+document.querySelector('.nav-item').addEventListener('click', function () {
   document.querySelector('.nav').classList.toggle('open');
   document.querySelector('.burger-btn').classList.toggle('open');
 });
