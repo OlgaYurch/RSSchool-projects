@@ -577,6 +577,8 @@ html {
   }
   .slider-cards {
     order: 1;
+    width: 100%;
+    justify-content: center;
   }
   .btn-normal-left {
     order: 2;
