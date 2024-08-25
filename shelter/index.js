@@ -38,3 +38,23 @@ document.addEventListener('click', (event) => {
     document.querySelector('.burger-btn').classList.toggle('open');
   }
 });*/
+
+//Modal Window - Main
+document.querySelectorAll('.slider-card').forEach((element) => {
+  element.addEventListener('click', function () {
+    document.querySelector('.modal-window').classList.toggle('open');
+  });
+});
+document.querySelector('.modal-btn').addEventListener('click', function () {
+  document.querySelector('.modal-window').classList.toggle('open');
+});
+
+//Modal Window - Pets
+/*document.querySelectorAll('.slider-card-pets').forEach((element) => {
+  element.addEventListener('click', function () {
+    document.querySelector('.modal-window').classList.toggle('open');
+  });
+});
+document.querySelector('.modal-btn').addEventListener('click', function () {
+  document.querySelector('.modal-window').classList.toggle('open');
+});*/
