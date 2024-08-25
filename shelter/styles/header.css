@@ -206,8 +206,7 @@
     height: 2px;
     background: var(--color-burger-pets);
   }
-  .burger-btn.open,
-  .burger-line-pets.open {
+  .burger-btn.open {
     transform: translateX(9px) translateY(-5px) rotate(90deg);
     top: 20px;
   }
