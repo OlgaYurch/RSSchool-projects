@@ -179,8 +179,7 @@ html {
   align-items: center;
   gap: 53px;
 }
-.slider-cards,
-.slider-card-pets {
+.slider-cards {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
