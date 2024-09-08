@@ -16,8 +16,16 @@ document.querySelectorAll('.nav-item-pets').forEach((element) => {
 document.querySelectorAll('.slider-card-pets').forEach((element) => {
   element.addEventListener('click', function () {
     document.querySelector('.modal-window').classList.toggle('open');
+    document.body.style.overflowY = 'hidden';
   });
 });
 document.querySelector('.modal-btn').addEventListener('click', function () {
   document.querySelector('.modal-window').classList.toggle('open');
+  document.body.style.overflowY = 'scroll';
+});
+window.addEventListener('click', function(event) {
+  if (event.target === document.querySelector('.modal-window')) {
+    document.querySelector('.modal-window').classList.toggle('open');
+    document.body.style.overflowY = 'scroll';
+  };
 });
