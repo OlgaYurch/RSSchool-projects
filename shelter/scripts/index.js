@@ -4,20 +4,22 @@ import ourPets from "./petslist.js";
 document.querySelector('#burger-btn').addEventListener('click', function () {
   document.querySelector('.nav').classList.toggle('open');
   document.querySelector('.burger-btn').classList.toggle('open');
+  document.body.style.overflowY = 'hidden';
 });
 document.querySelectorAll('.nav-item').forEach((element) => {
   element.addEventListener('click', function () {
     document.querySelector('.nav').classList.toggle('open');
     document.querySelector('.burger-btn').classList.toggle('open');
+    document.body.style.overflowY = 'scroll';
   });
 });
-/* такой код не работает - includes is not a function
-document.addEventListener('click', (event) => {
-  const block = document.querySelector('#nav');
-  if (!event.includes(block)) {
-    document.querySelector('.nav').classList.remove('open');
+/*код не срабатывает, как нужно - закрывает при клике на любом месте меню и не закрывает меню при клике вне его
+window.addEventListener('click', function(event) {
+  if (event.target === document.querySelector('.main')) {
+    document.querySelector('.nav').classList.toggle('open');
     document.querySelector('.burger-btn').classList.toggle('open');
-  }
+    document.body.style.overflowY = 'scroll';
+  };
 });*/
 
 //Modal Window
