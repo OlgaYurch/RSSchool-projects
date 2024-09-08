@@ -482,6 +482,12 @@ html {
   }
 }
 
+@media screen and (max-width: 767px) {
+  body {
+    overflow: hidden;
+  }
+}
+
 @media screen and (max-width: 720px) {
 
   /*=====Main Page=====*/
