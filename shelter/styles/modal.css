@@ -91,9 +91,6 @@
   font-weight: 400;
   line-height: 16.5px;
 }
-.modal-item span {
-  font-weight: 700;
-}
 
 @media (hover: hover) {
   .modal-btn:hover {
