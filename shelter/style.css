@@ -1,6 +1,7 @@
 @import url(styles/variables.css);
 @import url(styles/header.css);
 @import url(styles/footer.css);
+@import url(styles/modal.css);
 
 @font-face {
   font-family: Arial, sans-serif;
@@ -178,8 +179,7 @@ html {
   align-items: center;
   gap: 53px;
 }
-.slider-cards,
-.slider-card-pets {
+.slider-cards {
   display: flex;
   flex-direction: row;
   justify-content: space-between;
@@ -482,6 +482,12 @@ html {
   }
 }
 
+@media screen and (max-width: 767px) {
+  body {
+    overflow-x: hidden;
+  }
+}
+
 @media screen and (max-width: 720px) {
 
   /*=====Main Page=====*/
@@ -576,6 +582,8 @@ html {
   }
   .slider-cards {
     order: 1;
+    width: 100%;
+    justify-content: center;
   }
   .btn-normal-left {
     order: 2;

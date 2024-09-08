@@ -15,15 +15,15 @@
           <span class="logo-subtitle">Shelter for pets in Boston</span>
         </a>
       </h1>
-      <nav class="nav">
-        <ul class="nav-list">
+      <nav class="nav nav-main" id="nav">
+        <ul class="nav-list" id="nav-list">
           <li class="nav-item active">About the shelter</li>
           <li class="nav-item"><a href="pets.html">Our pets</a></li>
           <li class="nav-item"><a href="#help">Help the shelter</a></li>
           <li class="nav-item"><a href="#contacts">Contacts</a></li>
         </ul>
       </nav>
-      <div class="burger-btn">
+      <div class="burger-btn" id="burger-btn">
         <span class="burger-line"></span>
         <span class="burger-line"></span>
         <span class="burger-line"></span>
@@ -61,17 +61,17 @@
             </svg>
           </button>
           <div class="slider-cards">
-            <div class="slider-card">
+            <div class="slider-card" id="4">
               <img src="assets/images/pets-katrine.png" alt="Cat Katrine" class="slider-img">
               <p class="slider-text">Katrine</p>
               <button class="btn-primary btn-primary-white">Learn more</button>
             </div>
-            <div class="slider-card">
+            <div class="slider-card" id="0">
               <img src="assets/images/pets-jennifer.png" alt="Puppy Jennifer" class="slider-img">
               <p class="slider-text">Jennifer</p>
               <button class="btn-primary btn-primary-white">Learn more</button>
             </div>
-            <div class="slider-card">
+            <div class="slider-card" id="2">
               <img src="assets/images/pets-woody.png" alt="Dog Woody" class="slider-img">
               <p class="slider-text">Woody</p>
               <button class="btn-primary btn-primary-white">Learn more</button>
@@ -170,6 +170,31 @@
       <img src="assets/images/footer-puppy.png" alt="Red Puppy" class="img-footer">
     </div>
   </footer>
-  <script src="index.js"></script>
+
+  <!--modal-window-->
+  <div class="modal-window">
+    <div class="modal-wrapper">
+      <button class="modal-btn"><img src="assets/icons/close.png" alt="Close button"></button>
+      <div class="modal-card">
+        <img src="assets/images/pets-jennifer.png" alt="Dog Jennifer" class="modal-img">
+        <div class="modal-content">
+          <div class="modal-headline">
+            <h4 class="modal-title">Jennifer</h4>
+            <h5 class="modal-subtitle">Dog - Labrador</h5>
+          </div>
+          <p class="modal-text">Jennifer is a sweet 2 months old Labrador that is patiently waiting to find a new forever home. This girl really enjoys being able to go outside to run and play, but won't hesitate to play up a storm in the house if she has all of her favorite toys.</p>
+          <ul class="modal-list">
+            <li class="modal-item"><b>Age: </b><span id="age">2 months</span></li>
+            <li class="modal-item"><b>Inoculations: </b><span id="inoculations">none</span></li>
+            <li class="modal-item"><b>Diseases: </b><span id="diseases">none</span></li>
+            <li class="modal-item"><b>Parasites: </b><span id="parasites">none</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script defer type="module" src="scripts/index.js"></script>
+  <script async src="scripts/message.js"></script>
 </body>
 </html>
