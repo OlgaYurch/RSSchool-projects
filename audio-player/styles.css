@@ -1,0 +1,44 @@
+@font-face {
+  font-family: Josefin;
+  src: url(fonts/JosefinSans.ttf);
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  background-color: #005748;
+}
+.wrapper {
+  margin: 0 auto;
+  max-width: 500px;
+  background: #00362d;
+  padding: 5px;
+  border-radius: 10px;
+}
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.header-img {
+  height: 30px;
+}
+.h1 {
+  font-family: Josefin;
+  font-size: 28px;
+  color: #f5f5dc;
+}
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer-logo {
+  height: 50px;
+}
+.footer-text {
+  font-family: Josefin;
+  font-size: 22px;
+  color: #f5f5dc;
+}
