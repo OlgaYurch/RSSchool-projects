@@ -12,7 +12,7 @@ body {
   margin: 0 auto;
   max-width: 500px;
   background: #00362d;
-  padding: 5px;
+  padding: 3px;
   border-radius: 10px;
 }
 .header {
@@ -22,11 +22,12 @@ body {
   gap: 15px;
 }
 .header-img {
-  height: 30px;
+  height: 20px;
 }
 .h1 {
   font-family: Josefin;
-  font-size: 28px;
+  font-size: 22px;
+  letter-spacing: 0.06rem;
   color: #f5f5dc;
 }
 .footer {
