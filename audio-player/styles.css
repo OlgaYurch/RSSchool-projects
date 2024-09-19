@@ -1,6 +1,6 @@
 @font-face {
   font-family: Josefin;
-  src: url(fonts/JosefinSans.ttf);
+  src: url(assets/fonts/JosefinSans.ttf);
 }
 * {
   box-sizing: border-box;
