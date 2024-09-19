@@ -152,25 +152,28 @@ body {
   }
   .text-content {
     text-align: center;
-    gap: 1rem;
+    gap: 16px;
   }
   .singer {
-    font-size: 1.7rem;
+    font-size: 26px;
   }
   .song {
-    font-size: 1.5rem;
+    font-size: 22px;
+  }
+  .buttons {
+    gap: 4vw;
+    width: 100%;
+  }
+  .buttons audio {
+    width: 100%;
   }
 }
 
 @media screen and (max-width: 590px) {
   .cover-container {
-    height: 200px;
+    height: 250px;
   }
   .text-and-buttons {
-    width: 100%;
-  }
-  .buttons {
-    gap: 4vw;
     width: 100%;
   }
 }
