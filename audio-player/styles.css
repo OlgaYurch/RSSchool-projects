@@ -4,12 +4,14 @@
 }
 * {
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 body {
   background: center / cover no-repeat url("./assets/images/lemonade.png");
 }
 .wrapper {
-  margin: 0 auto;
+  margin: 10px auto;
   max-width: 70%;
   background: #00201b;
   box-shadow: 0 0 2vw 1vw rgba(248, 248, 248, 0.295);
@@ -20,13 +22,14 @@ body {
   justify-content: center;
   align-items: center;
   gap: 2vw;
+  padding: 15px;
 }
 .header-img {
-  height: 1.2rem;
+  height: 18px;
 }
 .h1 {
   font-family: Josefin;
-  font-size: 1.2rem;
+  font-size: 18px;
   letter-spacing: 0.06rem;
   color: #f5f5dc;
 }
@@ -44,26 +47,26 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 4vh;
+  gap: 30px;
   margin: 0 auto;
   width: 80%;
-  padding: 1vh;
+  padding: 20px;
 }
 .text-content {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 15px;
 }
 .singer {
   font-family: Josefin;
-  font-size: 2rem;
+  font-size: 28px;
   font-weight: 700;
   letter-spacing: 0.15rem;
   color: #fda828;
 }
 .song {
   font-family: Josefin;
-  font-size: 1.5rem;
+  font-size: 24px;
   font-weight: 500;
   letter-spacing: 0.15rem;
   color: #fbb448;
@@ -93,23 +96,24 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  margin-top: 1vh;
+  padding: 5px;
 }
 .footer-logo {
-  height: 2.5rem;
+  height: 30px;
 }
 .footer-text {
   font-family: Josefin;
-  font-size: 1.2rem;
+  font-size: 18px;
   color: #f5f5dc;
 }
 
 @media screen and (max-width: 1075px) {
-  .text-and-buttons {
-    gap: 2.5vh;
+  .cover-container {
+    width: 50%;
   }
   .buttons {
     flex-wrap: wrap;
+    gap: 3vw;
   }
   .buttons audio {
     order: 1;
@@ -128,13 +132,13 @@ body {
     width: 60%;
   }
   .text-and-buttons {
-    gap: 1.5rem;
+    gap: 20px;
   }
   .singer {
-    font-size: 1.5rem;
+    font-size: 24px;
   }
   .song {
-    font-size: 1.2rem;
+    font-size: 20px;
   }
 }
 
