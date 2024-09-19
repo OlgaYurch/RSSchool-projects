@@ -35,8 +35,9 @@ body {
   gap: 1vw;
   background: #2d413d;
 }
-.cover {
+.cover-container {
   width: 40%;
+  background: center / cover no-repeat url("assets/images/lemonade.png");
 }
 .text-and-buttons {
   display: flex;
@@ -46,6 +47,7 @@ body {
   gap: 4vh;
   margin: 0 auto;
   width: 80%;
+  padding: 1vh;
 }
 .text-content {
   gap: 2rem;
@@ -103,7 +105,6 @@ body {
 @media screen and (max-width: 1075px) {
   .text-and-buttons {
     gap: 2.5vh;
-    padding-bottom: 1vh;
   }
   .buttons {
     flex-wrap: wrap;
@@ -117,5 +118,20 @@ body {
   }
   .next-btn {
     order: 3;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  .cover-container {
+    width: 60%;
+  }
+  .text-and-buttons {
+    gap: 1.5rem;
+  }
+  .singer {
+    font-size: 1.5rem;
+  }
+  .song {
+    font-size: 1.2rem;
   }
 }
