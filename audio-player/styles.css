@@ -42,8 +42,10 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  align-items: center;
   gap: 4vh;
   margin: 0 auto;
+  width: 80%;
 }
 .text-content {
   gap: 2rem;
@@ -67,6 +69,7 @@ body {
   justify-content: center;
   align-items: center;
   gap: 2vw;
+  width: 80%;
 }
 .prev-btn,
 .next-btn {
@@ -95,4 +98,24 @@ body {
   font-family: Josefin;
   font-size: 1.2rem;
   color: #f5f5dc;
+}
+
+@media screen and (max-width: 1075px) {
+  .text-and-buttons {
+    gap: 2.5vh;
+    padding-bottom: 1vh;
+  }
+  .buttons {
+    flex-wrap: wrap;
+  }
+  .buttons audio {
+    order: 1;
+    max-width: 100%;
+  }
+  .prev-btn {
+    order: 2;
+  }
+  .next-btn {
+    order: 3;
+  }
 }
