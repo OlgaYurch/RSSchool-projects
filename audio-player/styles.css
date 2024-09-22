@@ -8,7 +8,10 @@
   padding: 0;
 }
 body {
-  background: center / cover no-repeat url("./assets/images/lemonade.png");
+  background-image: url(assets/images/lemonade.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 .wrapper {
   margin: 10px auto;
@@ -40,7 +43,10 @@ body {
 }
 .cover-container {
   width: 40%;
-  background: center / cover no-repeat url("assets/images/lemonade.png");
+  background-image: url(assets/images/lemonade.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 .text-and-buttons {
   display: flex;
