@@ -88,6 +88,7 @@ body {
 .next-btn {
   background: transparent;
   border: none;
+  transition: 0.3s;
 }
 .prev-btn > img,
 .next-btn > img {
@@ -106,6 +107,7 @@ body {
 }
 .footer-logo {
   height: 30px;
+  transition: 0.3s;
 }
 .footer-text {
   font-family: Josefin;
@@ -181,5 +183,19 @@ body {
   }
   .text-and-buttons {
     width: 100%;
+  }
+}
+
+@media (hover:hover) {
+  .prev-btn:hover,
+  .next-btn:hover {
+    cursor: pointer;
+    transform: scale(110%);
+    transition: 0.3s;
+  }
+  .footer-logo:hover {
+    cursor: pointer;
+    transform: scale(110%);
+    transition: 0.3s;
   }
 }
