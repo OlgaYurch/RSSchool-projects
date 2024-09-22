@@ -29,14 +29,34 @@ const coverImg = document.querySelector('.cover-container');
 
 function findIndexByObject(key, value) {
   return playList.findIndex(object => object[key] === value);
-}
-const playListIndex = findIndexByObject('song', songName.textContent);
-if (playListIndex !== -1) {
+};
+
+let playListIndex = findIndexByObject('song', songName.textContent);
+
+forward.addEventListener('click', function () {
+  playListIndex ++;
+  if (playListIndex > (playList.length - 1)) {
+    playListIndex = 0;
+  }
   audioTrack.src = `${playList[playListIndex].track}`;
   singerName.textContent = `${playList[playListIndex].singer}`;
   songName.innerHTML = `${playList[playListIndex].song}`;
   coverImg.style.backgroundImage = `url('${playList[playListIndex].cover}')`;
   document.body.style.backgroundImage = `url('${playList[playListIndex].cover}')`;
-} else {
-  alert('К сожалению, такой песни нет в плейлисте');
-};
+
+  audioTrack.play();
+});
+
+backward.addEventListener('click', function () {
+  playListIndex --;
+  if (playListIndex < 0) {
+    playListIndex = playList.length - 1;
+  }
+  audioTrack.src = `${playList[playListIndex].track}`;
+  singerName.textContent = `${playList[playListIndex].singer}`;
+  songName.innerHTML = `${playList[playListIndex].song}`;
+  coverImg.style.backgroundImage = `url('${playList[playListIndex].cover}')`;
+  document.body.style.backgroundImage = `url('${playList[playListIndex].cover}')`;
+
+  audioTrack.play();
+});
