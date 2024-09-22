@@ -18,3 +18,10 @@ const playList = [
     track: "./assets/audio/shapeofmyheart.mp3",
   }
 ];
+
+const forward = document.querySelector('.next-btn');
+const backward = document.querySelector('.prev-btn');
+const singerName = document.querySelector('.singer');
+const audioTrack = document.querySelector('.audio');
+const songName = document.querySelector('.song');
+const coverImg = document.querySelector('.cover-container');
