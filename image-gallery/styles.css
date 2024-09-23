@@ -1,5 +1,88 @@
+@font-face {
+  font-family: YoungSerif;
+  src: url(assets/fonts/YoungSerif-Regular.ttf);
+}
 * {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
+}
+body {
+  margin: 0 auto;
+  background-color: #00130e;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border-bottom: 2px solid #ffb749;
+  padding: 10px 5px;
+  position: sticky;
+  left: 0;
+  top: 0;
+  background-color: #00130e;
+}
+.api-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.api-icon {
+  max-width: 30px;
+}
+.api-name {
+  font-family: YoungSerif;
+  color: #ffb749;
+  font-size: 600;
+  letter-spacing: 0.15rem;
+}
+.search-block {
+  display: flex;
+  gap: 5px;
+  border: 1px solid #ffffff;
+  border-radius: 2%;
+  background: #ffb749;
+}
+.search-input {
+  max-width: 350px;
+  min-height: 22px;
+}
+.search-img {
+  max-width: 30px;
+}
+.main {
+  width: 100%;
+  padding: 5px;
+}
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  border-top: 2px solid #ffb749;
+  padding: 5px;
+  position: fixed;
+  left: 0;
+  bottom: 0;
+  background-color: #00130e;
+}
+.footer-logo {
+  max-width: 40px;
+}
+.footer-text {
+  font-family: YoungSerif;
+  color: #ffb749;
+  font-size: 500;
+}
+
+@media (hover:hover) {
+  .search-img:hover {
+    cursor: pointer;
+    scale: 110%;
+  }
+  .footer-logo:hover {
+    cursor: pointer;
+    scale: 110%;
+  }
 }
