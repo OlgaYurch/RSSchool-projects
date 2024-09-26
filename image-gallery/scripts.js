@@ -1,7 +1,8 @@
 const imagesGallery = document.querySelector('.images-gallery');
+let apiUrl = 'https://api.unsplash.com/search/photos?query=kitten&per_page=20&client_id=5hT83RG11FRW_7QqZx07yQng-vmYdpZUI5IZERF-i8M';
 
 async function getImages() {
-  const response = await fetch('https://api.unsplash.com/search/photos?query=kitten&per_page=20&client_id=5hT83RG11FRW_7QqZx07yQng-vmYdpZUI5IZERF-i8M');
+  const response = await fetch(apiUrl);
   const images = await response.json();
   for (let i = 0; i < images.results.length; i = i + 1) {
     let link = images.results[i].urls.regular;
@@ -12,7 +13,19 @@ async function getImages() {
     image.alt = `${description}`;
     imagesGallery.append(image);
     };
-
-  console.log(images);
 };
 getImages();
+
+const searchInput = document.querySelector('.search-input');
+
+searchInput.addEventListener('keydown', event => {
+  if (event.key === 'Enter') {
+    if (searchInput.value.trim() !== '') {
+      imagesGallery.replaceChildren();
+      apiUrl = `https://api.unsplash.com/search/photos?query=${searchInput.value}&per_page=20&client_id=5hT83RG11FRW_7QqZx07yQng-vmYdpZUI5IZERF-i8M`;
+      getImages();
+    } else {
+      alert('Enter your search query');
+    };
+  };
+});
