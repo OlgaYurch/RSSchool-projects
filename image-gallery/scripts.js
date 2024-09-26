@@ -1,5 +1,7 @@
 const imagesGallery = document.querySelector('.images-gallery');
-let apiUrl = 'https://api.unsplash.com/search/photos?query=kitten&per_page=20&client_id=5hT83RG11FRW_7QqZx07yQng-vmYdpZUI5IZERF-i8M';
+const startImages = ['kitten', 'car', 'winter', 'petty', 'sunset'];
+
+let apiUrl = `https://api.unsplash.com/search/photos?query=${startImages[Math.floor(Math.random() * startImages.length)]}&per_page=20&client_id=5hT83RG11FRW_7QqZx07yQng-vmYdpZUI5IZERF-i8M`;
 
 async function getImages() {
   const response = await fetch(apiUrl);
