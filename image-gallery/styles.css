@@ -48,6 +48,7 @@ body {
 .search-input {
   max-width: 350px;
   min-height: 22px;
+  font-family: YoungSerif;
 }
 .search-img {
   max-width: 30px;
