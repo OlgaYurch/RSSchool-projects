@@ -25,7 +25,19 @@ searchInput.addEventListener('keydown', event => {
       apiUrl = `https://api.unsplash.com/search/photos?query=${searchInput.value}&per_page=20&client_id=5hT83RG11FRW_7QqZx07yQng-vmYdpZUI5IZERF-i8M`;
       getImages();
     } else {
-      alert('Enter your search query');
+      alert('Please, enter your search query');
     };
+  };
+});
+
+const searchImg = document.querySelector('.search-img');
+
+searchImg.addEventListener('click', () => {
+  if (searchInput.value.trim() !== '') {
+    imagesGallery.replaceChildren();
+    apiUrl = `https://api.unsplash.com/search/photos?query=${searchInput.value}&per_page=20&client_id=5hT83RG11FRW_7QqZx07yQng-vmYdpZUI5IZERF-i8M`;
+    getImages();
+  } else {
+    alert('Please, enter your search query');
   };
 });
