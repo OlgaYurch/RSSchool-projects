@@ -22,6 +22,7 @@ body {
   left: 0;
   top: 0;
   background-color: #00130e;
+  z-index: 20;
 }
 .api-title {
   display: flex;
@@ -98,5 +99,9 @@ body {
   .footer-logo:hover {
     cursor: pointer;
     scale: 110%;
+  }
+  .img-item:hover {
+    border-radius: 0;
+    border: 1px solid #ffb749;
   }
 }
