@@ -89,7 +89,8 @@ body {
 .footer-text {
   font-family: YoungSerif;
   color: #ffb749;
-  font-size: 500;
+  font-size: 18px;
+  font-weight: 300;
 }
 
 @media (hover:hover) {
@@ -104,5 +105,61 @@ body {
   .img-item:hover {
     border-radius: 0;
     border: 1px solid #ffb749;
+  }
+}
+@media screen and (max-width: 900px) {
+  .images-gallery {
+    padding: 5px 5px 50px;
+  }
+  .footer-logo {
+    max-width: 30px;
+  }
+  .footer-text {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .images-gallery {
+    gap: 10px;
+  }
+  .img-item {
+    height: 25vw;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .images-gallery {
+    gap: 7px;
+  }
+  .img-item {
+    height: 30vw;
+  }
+  .footer-logo {
+    max-width: 25px;
+  }
+  .footer-text {
+    font-size: 14px;
+  }
+
+}
+
+@media screen and (max-width: 450px) {
+  .header {
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+  }
+  .images-gallery {
+    gap: 5px;
+  }
+  .img-item {
+    height: 90px;
+  }
+  .footer-logo {
+    max-width: 20px;
+  }
+  .footer-text {
+    font-size: 12px;
   }
 }
