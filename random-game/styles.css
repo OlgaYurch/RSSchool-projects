@@ -33,7 +33,7 @@
   justify-content: center;
 }
 .game-field {
-  max-width: 50%;
+  width: 50%;
 }
 .table {
   border-radius: 5px;
@@ -64,11 +64,6 @@ td {
   border: 1px solid #000000;
   border-radius: 5px;
   height: 40px;
-  &:hover {
-    font-size: 20px;
-    cursor: pointer;
-    scale: 105%;
-  }
 }
 .game-info-text {
   font-size: 18px;
@@ -81,10 +76,6 @@ td {
 .play-pause {
   width: 30px;
   height: 30px;
-  &:hover {
-    cursor: pointer;
-    scale: 125%;
-  }
 }
 .footer {
   display: flex;
@@ -102,4 +93,55 @@ td {
 }
 .footer-text {
   font-size: 1.2rem;
+}
+
+@media (hover:hover) {
+  .play:hover {
+    font-size: 20px;
+    cursor: pointer;
+    scale: 105%;
+  }
+  .play-pause:hover {
+    cursor: pointer;
+    scale: 125%;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  td {
+    width: 60px;
+    height: 60px;
+  }
+  .game-info {
+    gap: 3vw;
+  }
+  .buttons {
+    justify-content: start;
+    gap: 5vw;
+  }
+  .game-info-text {
+    font-size: 16px;
+  }
+  .game-info-value {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .main {
+    flex-direction: column;
+    width: 80%;
+  }
+  .game-field {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+  td {
+    width: 65px;
+    height: 65px;
+  }
+  .game-info {
+    gap: 2vw;
+  }
 }
