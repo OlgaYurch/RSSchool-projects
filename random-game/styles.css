@@ -48,6 +48,30 @@ td {
   vertical-align: middle;
   background: rgb(255, 255, 255, 0.8);
 }
+.game-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5vh;
+}
+.play {
+  font-size: 18px;
+  border: 1px solid #000000;
+  border-radius: 5px;
+  height: 40px;
+  &:hover {
+    font-size: 20px;
+    cursor: pointer;
+    scale: 105%;
+  }
+}
+.game-info-text {
+  font-size: 18px;
+}
+.game-info-value {
+  font-size: 20px;
+  font-weight: 600;
+  letter-spacing: 0.08rem;
+}
 .footer {
   display: flex;
   width: 100%;
