@@ -1,5 +1,40 @@
+@font-face {
+  font-family: YoungSerif;
+  src: url(assets/fonts/YoungSerif-Regular.ttf);
+}
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: YoungSerif;
+}
+.wrapper-body {
+  background: center / cover no-repeat url(assets/images/sakura.jpg);
+  height: 100vh;
+}
+.header {
+  background-color: rgb(255, 255, 255, 0.7);
+  padding: 1vh 2vh;
+  text-align: center;
+}
+.title {
+  font-size: 1.5rem;
+  letter-spacing: 0.6rem;
+}
+.footer {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(255, 255, 255, 0.7);
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  padding: 1vh 2vh;
+}
+.footer-logo {
+  max-width: 40px;
+}
+.footer-text {
+  font-size: 1.2rem;
 }
