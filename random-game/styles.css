@@ -21,6 +21,33 @@
   font-size: 1.5rem;
   letter-spacing: 0.6rem;
 }
+.main {
+  display: flex;
+  gap: 5vw;
+  width: 60%;
+  background: rgb(255, 255, 255, 0.7);
+  border-radius: 5px;
+  margin: 3vh auto;
+  padding: 1vw;
+  align-items: center;
+  justify-content: center;
+}
+.game-field {
+  max-width: 50%;
+}
+.table {
+  border-radius: 5px;
+  border: 2px solid #000000;
+}
+td {
+  border: 1px solid grey;
+  width: 80px;
+  height: 80px;
+  font-size: 2rem;
+  text-align: center;
+  vertical-align: middle;
+  background: rgb(255, 255, 255, 0.8);
+}
 .footer {
   display: flex;
   width: 100%;
