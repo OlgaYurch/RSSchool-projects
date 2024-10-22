@@ -1,14 +1,14 @@
-@import url(styles/variables.css);
-@import url(styles/header.css);
-@import url(styles/footer.css);
+@import url(variables.css);
+@import url(header.css);
+@import url(footer.css);
 
 @font-face {
   font-family: Montserrat;
-  src: url(assets\fonts\Montserrat.ttf);
+  src: url(../assets/fonts/Montserrat.ttf);
 }
 @font-face {
   font-family: Allura;
-  src: url(assets\fonts\Allura.ttf);
+  src: url(../assets/fonts/Allura.ttf);
 }
 
 * {
@@ -18,4 +18,9 @@
 }
 html {
   scroll-behavior: smooth;
+}
+.body-wrapper {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
 }
