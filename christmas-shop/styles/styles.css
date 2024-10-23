@@ -1,5 +1,6 @@
 @import url(variables.css);
 @import url(typography.css);
+@import url(buttons.css);
 @import url(header.css);
 @import url(footer.css);
 
@@ -28,7 +29,6 @@ html {
 
 /*Hero Section*/
 .hero {
-  height: 524px;
   background: center / cover url(../assets/images/bg-ball.png) var(--color-primary);
   display: flex;
   align-items: center;
@@ -42,4 +42,11 @@ html {
   width: 426px;
   padding: 60px 0;
   text-align: center;
+  align-items: center;
+}
+
+@media (hover: hover) {
+  *:hover {
+    transition: 0.5s;
+  }
 }
