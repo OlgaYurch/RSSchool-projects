@@ -1,4 +1,5 @@
 @import url(variables.css);
+@import url(typography.css);
 @import url(header.css);
 @import url(footer.css);
 
@@ -23,4 +24,22 @@ html {
   width: 100%;
   max-width: 1440px;
   margin: 0 auto;
+}
+
+/*Hero Section*/
+.hero {
+  height: 524px;
+  background: center / cover url(../assets/images/bg-ball.png) var(--color-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 0;
+}
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 426px;
+  padding: 60px 0;
+  text-align: center;
 }
