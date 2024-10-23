@@ -19,3 +19,11 @@
 .hero-caption {
   color: var(--color-static-white);
 }
+.action-small {
+  font-family: Montserrat;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 130%;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
