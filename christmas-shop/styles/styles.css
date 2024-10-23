@@ -27,7 +27,7 @@ html {
   margin: 0 auto;
 }
 
-/*Hero Section*/
+/*Hero Section - Home Page*/
 .hero {
   background-image: url(../assets/images/bg-ball.png), url(../assets/images/bg-snow.png);
   background-color: var(--color-primary);
@@ -47,6 +47,38 @@ html {
   padding: 60px 0;
   text-align: center;
   align-items: center;
+}
+
+/*About Section - Home Page*/
+.about {
+  background-image: url(../assets/images/bg-snow.png);
+  background-color: var(--color-primary);
+  background-position: center;
+  background-size: cover;
+  padding: 60px 82px;
+}
+.about-content {
+  display: flex;
+  justify-content: space-between;
+  border-radius: 20px;
+  background-color: var(--color-static-white);
+}
+.about-text {
+  display: flex;
+  flex-direction: column;
+  width: 426px;
+  padding: 60px 0;
+  margin: 100px auto 100px 60px;
+  gap: 20px;
+}
+.about-img {
+  width: 50%;
+  height: 528px;
+  border-radius: 20px;
+  border: none;
+  background-image: url(../assets/images/santa.png);
+  background-size: cover;
+  background-position: center;
 }
 
 @media (hover: hover) {
