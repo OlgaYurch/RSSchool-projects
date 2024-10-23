@@ -1,0 +1,17 @@
+.button-main {
+  border-radius: 20px;
+  background: var(--color-dark);
+  border: none;
+  padding: 20px 32px;
+  max-width: fit-content;
+  color: var(--color-static-white);
+  transition: 0.5s;
+}
+
+@media (hover:hover) {
+  .button-main:hover {
+    cursor: pointer;
+    background: var(--color-static-white);
+    color: var(--color-dark);
+  }
+}
