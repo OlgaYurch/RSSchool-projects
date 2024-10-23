@@ -20,6 +20,7 @@
   background-repeat: no-repeat;
   background-size: auto;
   padding: 16px 20px 16px 32px;
+  transition: 0.5s;
 }
 .nav-list {
   display: flex;
@@ -37,6 +38,7 @@
   list-style: none;
   padding: 12px 20px;
   border-radius: 12px;
+  transition: 0.5s;
 }
 
 @media (hover:hover) {
