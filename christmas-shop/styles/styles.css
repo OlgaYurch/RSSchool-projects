@@ -29,11 +29,15 @@ html {
 
 /*Hero Section*/
 .hero {
-  background: center / cover url(../assets/images/bg-ball.png) var(--color-primary);
+  background-image: url(../assets/images/bg-ball.png), url(../assets/images/bg-snow.png);
+  background-color: var(--color-primary);
+  background-position: center;
+  background-size: cover;
   display: flex;
   align-items: center;
   justify-content: center;
   padding: 60px 0;
+  border-radius: 20px 20px 0 0;
 }
 .hero-content {
   display: flex;
