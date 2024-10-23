@@ -16,7 +16,7 @@
   line-height: 100%;
   letter-spacing: 0.05em;
 }
-.hero-caption {
+.caption-white {
   color: var(--color-static-white);
 }
 .action-small {
