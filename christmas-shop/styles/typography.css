@@ -9,6 +9,12 @@
   letter-spacing: 0.174em;
   color: var(--color-static-white);
 }
+.h2 {
+  font-size: 24px;
+  line-height: 152%;
+  letter-spacing: 0.16em;
+  color: var(--color-dark);
+}
 .caption {
   font-family: Allura;
   font-size: 24px;
@@ -18,6 +24,15 @@
 }
 .caption-white {
   color: var(--color-static-white);
+}
+.caption-red {
+  color: var(--color-primary);
+}
+.paragraph {
+  font-family: Montserrat;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 148%;
 }
 .action-small {
   font-family: Montserrat;
