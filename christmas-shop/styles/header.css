@@ -36,6 +36,7 @@
   color: var(--color-dark);
   list-style: none;
   padding: 12px 20px;
+  border-radius: 12px;
 }
 
 @media (hover:hover) {
@@ -44,5 +45,7 @@
   }
   .nav-item:hover {
     cursor: pointer;
+    color: var(--color-primary);
+    background-color: var(--color-primary-10);
   }
 }
