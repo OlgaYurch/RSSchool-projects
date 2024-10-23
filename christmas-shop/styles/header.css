@@ -19,7 +19,7 @@
   background-position: left;
   background-repeat: no-repeat;
   background-size: auto;
-  padding: 12px 20px 12px 52px;
+  padding: 16px 20px 16px 32px;
 }
 .nav-list {
   display: flex;
@@ -36,4 +36,13 @@
   color: var(--color-dark);
   list-style: none;
   padding: 12px 20px;
+}
+
+@media (hover:hover) {
+  .logo:hover {
+    cursor: pointer;
+  }
+  .nav-item:hover {
+    cursor: pointer;
+  }
 }
