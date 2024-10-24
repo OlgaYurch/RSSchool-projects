@@ -81,6 +81,42 @@ html {
   background-position: center;
 }
 
+/*Slider Section - Home Page*/
+.slider {
+  background-image: url(../assets/images/bg-snow.png);
+  background-color: var(--color-primary);
+  background-position: center;
+  background-size: cover;
+  padding: 60px 82px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.slider-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.slider-container {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  overflow: hidden;
+  margin-right: -82px;
+}
+.slider-img {
+  width: 200px;
+  height: 200px;
+  border-radius: 20px;
+}
+.slider-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: end;
+}
+
+
 @media (hover: hover) {
   *:hover {
     transition: 0.5s;
