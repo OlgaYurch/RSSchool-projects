@@ -9,11 +9,17 @@
   letter-spacing: 0.174em;
   color: var(--color-static-white);
 }
-.h2 {
+.h2-dark {
   font-size: 24px;
   line-height: 152%;
   letter-spacing: 0.16em;
   color: var(--color-dark);
+}
+.h2-white {
+  font-size: 24px;
+  line-height: 152%;
+  letter-spacing: 0.16em;
+  color: var(--color-static-white);
 }
 .caption {
   font-family: Allura;
@@ -41,4 +47,11 @@
   line-height: 130%;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+}
+.slider-text {
+  font-family: Montserrat;
+  font-size: 80px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: var(--color-static-white);
 }
