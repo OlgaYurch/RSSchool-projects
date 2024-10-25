@@ -142,20 +142,29 @@ html {
 .gifts-card {
   width: 310px;
   height: 342px;
-  background: var(--color-static-white);
+  background: var(--color-content-bg);
   border-radius: 20px;
 }
 .gifts-card-img {
   width: 310px;
   height: 230px;
-  background: var(--color-content-bg);
-  border-radius: 20px;
+  border-radius: 20px 20px 0 0;
 }
 .gifts-card-text {
   display: flex;
   flex-direction: column;
   padding: 20px;
   gap: 8px;
+  border-radius: 20px;
+  background: var(--color-static-white);
+}
+.gifts-text {
+  display: block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: block;
+  height: 48.64px;
+  line-height: 24.32px;
 }
 
 /*CTA Section - Home Page*/
@@ -168,6 +177,7 @@ html {
   align-items: center;
   justify-content: center;
   padding: 60px 82px;
+  border-radius: 0 0 20px 20px;
 }
 .cta-content {
   display: flex;
