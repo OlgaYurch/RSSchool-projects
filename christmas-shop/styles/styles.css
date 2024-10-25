@@ -158,6 +158,49 @@ html {
   gap: 8px;
 }
 
+/*CTA Section - Home Page*/
+.cta {
+  background-image: url(../assets/images/bg-forest.png), url(../assets/images/bg-snow.png);
+  background-color: var(--color-primary);
+  background-position: top;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 82px;
+}
+.cta-content {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 426px;
+  padding: 120px 0;
+  text-align: center;
+  align-items: center;
+}
+.cta-text {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+.cta-timer {
+  display: flex;
+  align-items: center;
+  background: var(--color-static-white-40);
+  border-radius: 20px;
+  padding: 0 12px;
+}
+.timer-block {
+  width: 80px;
+  padding: 8px 0 12px 0;
+}
+.timer-separate {
+  display: block;
+  height: 20px;
+  width: 1px;
+  background: var(--color-static-white-40);
+}
 
 
 @media (hover: hover) {
