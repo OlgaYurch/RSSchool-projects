@@ -21,6 +21,26 @@
   letter-spacing: 0.16em;
   color: var(--color-static-white);
 }
+.h3 {
+  font-size: 16px;
+  line-height: 152%;
+  letter-spacing: 0.08em;
+  color: var(--color-dark);
+}
+.h4 {
+  font-size: 12px;
+  line-height: 132%;
+  letter-spacing: 0.05em;
+}
+.h4-purple {
+  color: var(--color-tag-purple);
+}
+.h4-green {
+  color: var(--color-tag-green);
+}
+.h4-pink {
+  color: var(--color-tag-pink);
+}
 .caption {
   font-family: Allura;
   font-size: 24px;
