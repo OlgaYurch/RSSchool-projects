@@ -41,6 +41,9 @@
 .h4-pink {
   color: var(--color-tag-pink);
 }
+.h4-white {
+  color: var(--color-static-white);
+}
 .caption {
   font-family: Allura;
   font-size: 24px;
