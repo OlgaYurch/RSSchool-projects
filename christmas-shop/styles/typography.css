@@ -78,6 +78,7 @@
   line-height: 130%;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+  color: var(--color-static-white);
 }
 .slider-text {
   font-family: Montserrat;
