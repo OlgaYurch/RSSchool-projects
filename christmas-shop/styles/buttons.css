@@ -5,6 +5,7 @@
   padding: 20px 32px;
   max-width: fit-content;
   color: var(--color-static-white);
+  text-decoration: none;
 }
 .slider-btn {
   width: 56px;
