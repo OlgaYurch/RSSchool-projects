@@ -144,11 +144,13 @@ html {
   height: 342px;
   background: var(--color-content-bg);
   border-radius: 20px;
+  border: none;
 }
 .gifts-card-img {
   width: 310px;
   height: 230px;
   border-radius: 20px 20px 0 0;
+  border: none;
 }
 .gifts-card-text {
   display: flex;
@@ -156,6 +158,7 @@ html {
   padding: 20px;
   gap: 8px;
   border-radius: 20px;
+  border: none;
   background: var(--color-static-white);
 }
 .gifts-text {
@@ -212,6 +215,21 @@ html {
   background: var(--color-static-white-40);
 }
 
+/*Gifts Section - Gifts Page*/
+.gifts-page {
+  border-radius: 20px;
+  background-image: url(../assets/images/bg-garland.png);
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-position: top;
+}
+.gifts-page-h1 {
+  width: 426px;
+  text-align: center;
+}
+.gifts-page-cards {
+  flex-wrap: wrap;
+}
 
 @media (hover: hover) {
   *:hover {
