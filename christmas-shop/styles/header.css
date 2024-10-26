@@ -26,7 +26,8 @@
   display: flex;
   gap: 8px;
 }
-.nav-item {
+.nav-item,
+.nav-item-desabled {
   font-family: Montserrat;
   text-transform: uppercase;
   font-size: 12px;
@@ -41,6 +42,11 @@
 }
 .nav-item-link {
   all: unset;
+}
+.nav-item-desabled {
+  cursor: default;
+  color: var(--color-primary);
+  background-color: var(--color-primary-10);
 }
 
 @media (hover:hover) {
