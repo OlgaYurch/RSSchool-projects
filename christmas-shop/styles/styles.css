@@ -17,7 +17,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  transition: 0.5s;
+  transition: 0.3s;
 }
 html {
   scroll-behavior: smooth;
@@ -215,13 +215,13 @@ html {
 
 @media (hover: hover) {
   *:hover {
-    transition: 0.5s;
+    transition: 0.3s;
   }
   .gifts-card:hover {
     cursor: pointer;
   }
   .gifts-card:hover .h3 {
     color: var(--color-primary);
-    transition: 0.5s;
+    transition: 0.3s;
   }
 }
