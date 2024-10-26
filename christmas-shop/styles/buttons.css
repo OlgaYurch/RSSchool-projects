@@ -6,23 +6,26 @@
   max-width: fit-content;
   color: var(--color-static-white);
 }
-.slider-btn-left {
+.slider-btn {
   width: 56px;
   height: 56px;
-  border: 1px solid var(--color-static-white-40);
   border-radius: 20px;
   background: transparent;
+}
+.slider-btn-left {
+  border: 1px solid var(--color-static-white-40);
 }
 .slider-btn-right {
-  width: 56px;
-  height: 56px;
   border: 1px solid var(--color-static-white);
-  border-radius: 20px;
-  background: transparent;
 }
-.arr-left {
+.slider-btn-right svg path {
+  stroke: var(--color-static-white);
+}
+.slider-btn-left svg path {
+  stroke: var(--color-static-white-40);
+}
+.slider-btn-left svg {
   rotate: 180deg;
-  filter: opacity(40%);
 }
 
 @media (hover:hover) {
@@ -35,7 +38,7 @@
     cursor: pointer;
     background: var(--color-static-white);
   }
-  .slider-btn-right:hover .arr-right {
-    filter: color(red); /*не работает, скорее всего нужно добавить стрелку как svg и менять ее через свойства svg*/
+  .slider-btn-right:hover svg path {
+    stroke: var(--color-primary);
   }
 }
