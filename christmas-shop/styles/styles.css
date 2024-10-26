@@ -227,6 +227,25 @@ html {
   width: 426px;
   text-align: center;
 }
+.switch-group {
+  display: flex;
+  gap: 8px;
+}
+.switch-item {
+  display: block;
+}
+.switch-group input[type="radio"] {
+  display: none;
+}
+.switch-group label {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+}
+.switch-group input[type=radio]:checked + label {
+	background: var(--color-static-white-20);
+  cursor: default;
+}
 .gifts-page-cards {
   flex-wrap: wrap;
 }
@@ -241,5 +260,9 @@ html {
   .gifts-card:hover .h3 {
     color: var(--color-primary);
     transition: 0.3s;
+  }
+  .switch-group label:hover {
+    cursor: pointer;
+    background: var(--color-static-white-20);
   }
 }
