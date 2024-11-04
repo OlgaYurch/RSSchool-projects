@@ -155,7 +155,7 @@ html {
 .gifts-card-text {
   display: flex;
   flex-direction: column;
-  padding: 20px;
+  padding: 18px;
   gap: 8px;
   border-radius: 20px;
   border: none;
@@ -187,7 +187,7 @@ html {
   flex-direction: column;
   gap: 20px;
   width: 426px;
-  padding: 120px 0;
+  padding: 119px 0;
   text-align: center;
   align-items: center;
 }
