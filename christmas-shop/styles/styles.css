@@ -260,7 +260,6 @@ html {
   }
   .gifts-card:hover .h3 {
     color: var(--color-primary);
-    transition: 0.3s;
   }
   .switch-group label:hover {
     cursor: pointer;
