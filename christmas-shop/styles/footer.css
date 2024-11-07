@@ -58,8 +58,8 @@
 @media (hover:hover) {
   .contacts-card:hover {
     cursor: pointer;
+    color: var(--color-primary);
   }
-  .contacts-card:hover .action-large,
   .contacts-card:hover .h3 {
     color: var(--color-primary);
   }
