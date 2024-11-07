@@ -26,6 +26,7 @@
   line-height: 152%;
   letter-spacing: 0.08em;
   color: var(--color-dark);
+  transition: 0.6s;
 }
 .h4 {
   font-size: 12px;
