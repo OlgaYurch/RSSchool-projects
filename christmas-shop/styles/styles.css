@@ -274,3 +274,37 @@ html {
     gap: 11px;
   }
 }
+
+@media screen and (max-width: 380px) {
+  /*About Section - Home Page*/
+  .about-content {
+    flex-wrap: wrap;
+  }
+  .about-text {
+    width: 324px;
+    padding: 20px 0;
+  }
+  .about-img {
+    width: 100%;
+    background-size: 175% 114%;
+  }
+
+  /*CTA Section - Home Page*/
+  .cta-content {
+    gap: 18px;
+  }
+  .timer-block {
+    padding: 11px 0;
+  }
+
+  /*Gifts Section - Gifts Page*/
+  .gifts-page-h1 {
+    width: 100%;
+  }
+  .switch-group {
+    gap: 0;
+  }
+  .switch-item label {
+    padding: 12px 8px;
+  }
+}
