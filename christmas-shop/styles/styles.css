@@ -27,17 +27,18 @@ html {
   max-width: 1440px;
   margin: 0 auto;
 }
+.section {
+  display: flex;
+  background-color: var(--color-primary);
+  background-size: cover;
+  background-position: center;
+  padding: 60px 82px;
+  justify-content: center;
+}
 
 /*Hero Section - Home Page*/
 .hero {
   background-image: url(../assets/images/bg-ball.png), url(../assets/images/bg-snow.png);
-  background-color: var(--color-primary);
-  background-position: center;
-  background-size: cover;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 60px 0;
   border-radius: 20px 20px 0 0;
 }
 .hero-content {
@@ -53,13 +54,10 @@ html {
 /*About Section - Home Page*/
 .about {
   background-image: url(../assets/images/bg-snow.png);
-  background-color: var(--color-primary);
-  background-position: center;
-  background-size: cover;
-  padding: 60px 82px;
 }
 .about-content {
   display: flex;
+  width: 100%;
   justify-content: space-between;
   border-radius: 20px;
   background-color: var(--color-static-white);
@@ -85,11 +83,6 @@ html {
 /*Slider Section - Home Page*/
 .slider {
   background-image: url(../assets/images/bg-snow.png);
-  background-color: var(--color-primary);
-  background-position: center;
-  background-size: cover;
-  padding: 60px 82px;
-  display: flex;
   flex-direction: column;
   gap: 20px;
 }
@@ -120,13 +113,7 @@ html {
 /*Best Gifts Section - Home Page*/
 .gifts {
   background-image: url(../assets/images/bg-snow.png);
-  background-color: var(--color-primary);
-  background-position: center;
-  background-size: cover;
-  padding: 60px 82px;
-  display: flex;
   flex-direction: column;
-  align-items: center;
   gap: 20px;
 }
 .gifts-content {
@@ -173,13 +160,6 @@ html {
 /*CTA Section - Home Page*/
 .cta {
   background-image: url(../assets/images/bg-forest.png), url(../assets/images/bg-snow.png);
-  background-color: var(--color-primary);
-  background-position: top;
-  background-size: cover;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 60px 82px;
   border-radius: 0 0 20px 20px;
 }
 .cta-content {
@@ -222,6 +202,7 @@ html {
   background-size: 100%;
   background-repeat: no-repeat;
   background-position: top;
+  align-items: center;
 }
 .gifts-page-h1 {
   width: 426px;
