@@ -58,7 +58,6 @@ html {
 .about-content {
   display: flex;
   width: 100%;
-  justify-content: space-between;
   border-radius: 20px;
   background-color: var(--color-static-white);
 }
@@ -245,5 +244,33 @@ html {
   .switch-group label:hover {
     cursor: pointer;
     background: var(--color-static-white-20);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .section {
+    padding: 60px 8px;
+  }
+
+  /*About Section - Home Page*/
+  .about-text {
+    width: 256px;
+    padding: 65px 0;
+    margin: 40px auto;
+  }
+  .about-img {
+    background-size: 170% 115%;
+  }
+
+  /*Best Gifts Section - Home Page*/
+  .gifts-cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .gifts-card-img {
+    height: 226px;
+  }
+  .gifts-card-text {
+    gap: 11px;
   }
 }
