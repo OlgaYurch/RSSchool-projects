@@ -70,3 +70,15 @@
     color: var(--color-primary);
   }
 }
+
+@media screen and (max-width: 768px) {
+  .footer {
+    padding: 60px 8px;
+  }
+  .contacts-block {
+    flex-wrap: wrap;
+  }
+  .contacts-card {
+    width: 100%;
+  }
+}
