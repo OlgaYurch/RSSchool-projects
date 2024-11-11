@@ -303,7 +303,20 @@ html {
   }
 }
 
-@media screen and (max-width: 380px) {
+@media screen and (max-width: 494px) {
+  /*Gifts Section - Gifts Page*/
+  .gifts-page-h1 {
+    width: 100%;
+  }
+  .switch-group {
+    gap: 4;
+  }
+  .switch-item label {
+    padding: 12px 8px;
+  }
+}
+
+@media screen and (max-width: 394px) {
   /*About Section - Home Page*/
   .about-content {
     flex-wrap: wrap;
@@ -326,13 +339,7 @@ html {
   }
 
   /*Gifts Section - Gifts Page*/
-  .gifts-page-h1 {
-    width: 100%;
-  }
   .switch-group {
     gap: 0;
-  }
-  .switch-item label {
-    padding: 12px 8px;
   }
 }
