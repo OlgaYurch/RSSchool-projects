@@ -10,6 +10,7 @@ function createCards(giftsList) {
     const giftsCardImg = document.createElement('img');
     giftsCardImg.className = 'gifts-card-img';
     giftsCardImg.src = item.img;
+    giftsCardImg.alt = 'Category Icon';
 
     const giftsContent = document.createElement('div');
     giftsContent.className = 'gifts-card-text';
