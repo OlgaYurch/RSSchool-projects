@@ -126,6 +126,7 @@ html {
 .gifts-cards {
   display: flex;
   gap: 12px;
+  justify-content: center;
 }
 .gifts-card {
   width: 310px;
@@ -246,6 +247,26 @@ html {
   .switch-group label:hover {
     cursor: pointer;
     background: var(--color-static-white-20);
+  }
+}
+
+@media screen and (max-width: 1298px) {
+  .section {
+    padding: 60px 40px;
+  }
+  /*Best Gifts Section - Home Page*/
+  .gifts-cards {
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (max-width: 1104px) {
+  /*About Section - Home Page*/
+  .about-text {
+    width: 50%;
+  }
+  .about-img {
+    height: auto;
   }
 }
 

@@ -72,14 +72,29 @@
   }
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 1298px) {
   .footer {
-    padding: 60px 8px;
+    padding: 60px 40px;
   }
+  .contacts-block {
+    width: 100%;
+  }
+  .contacts-card {
+    width: calc(100%/3);
+  }
+}
+
+@media screen and (max-width: 1104px) {
   .contacts-block {
     flex-wrap: wrap;
   }
   .contacts-card {
     width: 100%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .footer {
+    padding: 60px 8px;
   }
 }
