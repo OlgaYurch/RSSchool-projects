@@ -40,7 +40,7 @@ html {
 
 /*Hero Section - Home Page*/
 .hero {
-  background-image: url(../assets/images/bg-ball.png), url(../assets/images/bg-snow.png);
+  background-image: url(../assets/images/bg-ball.webp), url(../assets/images/bg-snow.webp);
   border-radius: 20px 20px 0 0;
 }
 .hero-content {
@@ -55,7 +55,7 @@ html {
 
 /*About Section - Home Page*/
 .about {
-  background-image: url(../assets/images/bg-snow.png);
+  background-image: url(../assets/images/bg-snow.webp);
 }
 .about-content {
   display: flex;
@@ -76,14 +76,14 @@ html {
   height: 528px;
   border-radius: 20px;
   border: none;
-  background-image: url(../assets/images/santa.png);
+  background-image: url(../assets/images/santa.webp);
   background-size: cover;
   background-position: center;
 }
 
 /*Slider Section - Home Page*/
 .slider {
-  background-image: url(../assets/images/bg-snow.png);
+  background-image: url(../assets/images/bg-snow.webp);
   flex-direction: column;
   gap: 20px;
 }
@@ -113,7 +113,7 @@ html {
 
 /*Best Gifts Section - Home Page*/
 .gifts {
-  background-image: url(../assets/images/bg-snow.png);
+  background-image: url(../assets/images/bg-snow.webp);
   flex-direction: column;
   gap: 20px;
 }
@@ -160,7 +160,7 @@ html {
 
 /*CTA Section - Home Page*/
 .cta {
-  background-image: url(../assets/images/bg-forest.png), url(../assets/images/bg-snow.png);
+  background-image: url(../assets/images/bg-forest.webp), url(../assets/images/bg-snow.webp);
   border-radius: 0 0 20px 20px;
 }
 .cta-content {
@@ -199,7 +199,7 @@ html {
 /*Gifts Section - Gifts Page*/
 .gifts-page {
   border-radius: 20px;
-  background-image: url(../assets/images/bg-garland.png);
+  background-image: url(../assets/images/bg-garland.webp);
   background-size: 100%;
   background-repeat: no-repeat;
   background-position: top;
