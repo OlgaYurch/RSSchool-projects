@@ -264,6 +264,11 @@ html {
     background-size: 170% 115%;
   }
 
+  /*Slider Section - Home Page*/
+  .slider-container {
+    margin-right: -8px;
+  }
+
   /*Best Gifts Section - Home Page*/
   .gifts-cards {
     flex-wrap: wrap;
