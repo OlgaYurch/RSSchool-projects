@@ -258,6 +258,11 @@ html {
   .gifts-cards {
     flex-wrap: wrap;
   }
+
+  /*Slider Section - Home Page*/
+  .slider-container {
+    margin-right: -40px;
+  }
 }
 
 @media screen and (max-width: 1104px) {
