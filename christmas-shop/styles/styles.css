@@ -8,13 +8,13 @@
   font-family: Montserrat;
   src: url(../assets/fonts/Montserrat.woff2) format('woff2'),
       url(../assets/fonts/Montserrat.woff) format('woff');
-  font-display: swap;
+  font-display: auto;
 }
 @font-face {
   font-family: Allura;
   src: url(../assets/fonts/Allura.woff2) format('woff2'),
       url(../assets/fonts/Allura.woff) format('woff');
-  font-display: swap;
+  font-display: auto;
 }
 
 * {
