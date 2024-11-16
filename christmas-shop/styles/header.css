@@ -98,11 +98,6 @@
   }
   .nav {
     display: none;
-  }
-  .burger-btn {
-    display: flex;
-  }
-  .nav {
     width: 0vw;
     height: calc(100dvh - 64px);
     background: var(--color-static-white);
@@ -119,7 +114,8 @@
     align-items: center;
     justify-content: center;
   }
-  .nav-item {
+  .nav-item,
+  .nav-item-desabled {
     font-size: 24px;
     line-height: 152%;
     letter-spacing: 0.16em;
@@ -128,5 +124,8 @@
     width: 100vw;
     transform: translateX(-100%);
     transition: 0.5s;
+  }
+  .burger-btn {
+    display: flex;
   }
 }
