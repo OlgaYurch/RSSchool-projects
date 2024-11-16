@@ -1,5 +1,4 @@
 .header {
-  /*max-width: 1276px;*/
   display: flex;
   gap: 12px;
   align-items: center;
@@ -62,6 +61,15 @@
   width: 20px;
   height: 1px;
   background: var(--color-dark);
+  transition: 0.5s;
+}
+.header.open .burger-btn .burger-line:nth-child(1) {
+  transform: rotate(45deg) translateY(6px);
+  transition: 0.5s;
+}
+.header.open .burger-btn .burger-line:nth-child(2) {
+  transform: rotate(-45deg) translateY(-6px);
+  transition: 0.5s;
 }
 
 @media (hover:hover) {
@@ -93,5 +101,32 @@
   }
   .burger-btn {
     display: flex;
+  }
+  .nav {
+    width: 0vw;
+    height: calc(100dvh - 64px);
+    background: var(--color-static-white);
+    display: flex;
+    z-index: 5;
+    position: absolute;
+    top: 64px;
+    right: -100vw;
+    overflow: hidden;
+    transition: 0.5s;
+  }
+  .nav-list {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .nav-item {
+    font-size: 24px;
+    line-height: 152%;
+    letter-spacing: 0.16em;
+  }
+  .header.open .nav {
+    width: 100vw;
+    transform: translateX(-100%);
+    transition: 0.5s;
   }
 }
