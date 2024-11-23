@@ -1,10 +1,10 @@
 .header {
-  width: 1276px;
+  /*max-width: 1276px;*/
   display: flex;
   gap: 12px;
   align-items: center;
   justify-content: space-between;
-  padding: 12px 0;
+  padding: 12px 82px;
   margin: 0 auto;
 }
 .logo {
@@ -16,7 +16,7 @@
   letter-spacing: 0.05em;
   text-decoration: none;
   color: var(--color-dark);
-  background-image: url(../assets/icons/snowflake.png);
+  background-image: url(../assets/icons/snowflake.webp);
   background-position: 20px center;
   background-repeat: no-repeat;
   background-size: auto;
@@ -25,6 +25,7 @@
 .nav-list {
   display: flex;
   gap: 8px;
+  flex-grow: 1;
 }
 .nav-item,
 .nav-item-desabled {
@@ -54,6 +55,20 @@
   content: '';
   inset: 0;
 }
+.burger-btn {
+  flex-wrap: wrap;
+  gap: 7px;
+  width: 40px;
+  height: 40px;
+  padding: 16px 10px;
+  display: none;
+}
+.burger-line {
+  display: flex;
+  width: 20px;
+  height: 1px;
+  background: var(--color-dark);
+}
 
 @media (hover:hover) {
   .logo:hover {
@@ -63,5 +78,26 @@
     cursor: pointer;
     color: var(--color-primary);
     background-color: var(--color-primary-10);
+  }
+  .burger-btn:hover {
+    cursor: pointer;
+  }
+}
+
+@media screen and (max-width: 1298px) {
+  .header {
+    padding: 12px 40px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .header {
+    padding: 12px 8px;
+  }
+  .nav {
+    display: none;
+  }
+  .burger-btn {
+    display: flex;
   }
 }

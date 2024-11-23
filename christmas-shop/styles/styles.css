@@ -6,11 +6,15 @@
 
 @font-face {
   font-family: Montserrat;
-  src: url(../assets/fonts/Montserrat.ttf);
+  src: url(../assets/fonts/Montserrat.woff2) format('woff2'),
+      url(../assets/fonts/Montserrat.woff) format('woff');
+  font-display: auto;
 }
 @font-face {
   font-family: Allura;
-  src: url(../assets/fonts/Allura.ttf);
+  src: url(../assets/fonts/Allura.woff2) format('woff2'),
+      url(../assets/fonts/Allura.woff) format('woff');
+  font-display: auto;
 }
 
 * {
@@ -27,17 +31,18 @@ html {
   max-width: 1440px;
   margin: 0 auto;
 }
+.section {
+  display: flex;
+  background-color: var(--color-primary);
+  background-size: cover;
+  background-position: center;
+  padding: 60px 82px;
+  justify-content: center;
+}
 
 /*Hero Section - Home Page*/
 .hero {
-  background-image: url(../assets/images/bg-ball.png), url(../assets/images/bg-snow.png);
-  background-color: var(--color-primary);
-  background-position: center;
-  background-size: cover;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 60px 0;
+  background-image: url(../assets/images/bg-ball.webp), url(../assets/images/bg-snow.webp);
   border-radius: 20px 20px 0 0;
 }
 .hero-content {
@@ -52,15 +57,11 @@ html {
 
 /*About Section - Home Page*/
 .about {
-  background-image: url(../assets/images/bg-snow.png);
-  background-color: var(--color-primary);
-  background-position: center;
-  background-size: cover;
-  padding: 60px 82px;
+  background-image: url(../assets/images/bg-snow.webp);
 }
 .about-content {
   display: flex;
-  justify-content: space-between;
+  width: 100%;
   border-radius: 20px;
   background-color: var(--color-static-white);
 }
@@ -77,19 +78,14 @@ html {
   height: 528px;
   border-radius: 20px;
   border: none;
-  background-image: url(../assets/images/santa.png);
+  background-image: url(../assets/images/santa.webp);
   background-size: cover;
   background-position: center;
 }
 
 /*Slider Section - Home Page*/
 .slider {
-  background-image: url(../assets/images/bg-snow.png);
-  background-color: var(--color-primary);
-  background-position: center;
-  background-size: cover;
-  padding: 60px 82px;
-  display: flex;
+  background-image: url(../assets/images/bg-snow.webp);
   flex-direction: column;
   gap: 20px;
 }
@@ -119,14 +115,8 @@ html {
 
 /*Best Gifts Section - Home Page*/
 .gifts {
-  background-image: url(../assets/images/bg-snow.png);
-  background-color: var(--color-primary);
-  background-position: center;
-  background-size: cover;
-  padding: 60px 82px;
-  display: flex;
+  background-image: url(../assets/images/bg-snow.webp);
   flex-direction: column;
-  align-items: center;
   gap: 20px;
 }
 .gifts-content {
@@ -138,6 +128,7 @@ html {
 .gifts-cards {
   display: flex;
   gap: 12px;
+  justify-content: center;
 }
 .gifts-card {
   width: 310px;
@@ -172,14 +163,7 @@ html {
 
 /*CTA Section - Home Page*/
 .cta {
-  background-image: url(../assets/images/bg-forest.png), url(../assets/images/bg-snow.png);
-  background-color: var(--color-primary);
-  background-position: top;
-  background-size: cover;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 60px 82px;
+  background-image: url(../assets/images/bg-forest.webp), url(../assets/images/bg-snow.webp);
   border-radius: 0 0 20px 20px;
 }
 .cta-content {
@@ -218,10 +202,11 @@ html {
 /*Gifts Section - Gifts Page*/
 .gifts-page {
   border-radius: 20px;
-  background-image: url(../assets/images/bg-garland.png);
+  background-image: url(../assets/images/bg-garland.webp);
   background-size: 100%;
   background-repeat: no-repeat;
   background-position: top;
+  align-items: center;
 }
 .gifts-page-h1 {
   width: 426px;
@@ -264,5 +249,126 @@ html {
   .switch-group label:hover {
     cursor: pointer;
     background: var(--color-static-white-20);
+  }
+}
+
+@media screen and (max-width: 1298px) {
+  .section {
+    padding: 60px 40px;
+  }
+  /*Best Gifts Section - Home Page*/
+  .gifts-cards {
+    flex-wrap: wrap;
+  }
+
+  /*Slider Section - Home Page*/
+  .slider-container {
+    margin-right: -40px;
+  }
+}
+
+@media screen and (max-width: 1104px) {
+  /*About Section - Home Page*/
+  .about-img {
+    width: 50%;
+    height: auto;
+  }
+}
+
+@media screen and (max-width: 860px) {
+  /*About Section - Home Page*/
+  .about-text {
+    width: calc(100%/2);
+  }
+  .about-img {
+    width: calc(100%/2);
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .section {
+    padding: 60px 8px;
+  }
+
+  /*About Section - Home Page*/
+  .about-content {
+    flex-wrap: wrap;
+  }
+  .about-text {
+    padding: 65px 60px;
+    margin: 40px auto;
+  }
+  .about-img {
+    background-size: 170% 115%;
+  }
+
+  /*Slider Section - Home Page*/
+  .slider-container {
+    margin-right: -8px;
+  }
+
+  /*Best Gifts Section - Home Page*/
+  .gifts-cards {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .gifts-card-img {
+    height: 226px;
+  }
+  .gifts-card-text {
+    gap: 11px;
+  }
+}
+
+@media screen and (max-width: 688px) {
+  /*About Section - Home Page*/
+  .about-text {
+    padding: 65px 20px;
+    width: 80%;
+  }
+  .about-img {
+    width: 100%;
+    height: 528px;
+    background-size: cover;
+  }
+}
+
+@media screen and (max-width: 494px) {
+  /*Gifts Section - Gifts Page*/
+  .gifts-page-h1 {
+    width: 100%;
+  }
+  .switch-group {
+    gap: 4;
+  }
+  .switch-item label {
+    padding: 12px 8px;
+  }
+}
+
+@media screen and (max-width: 394px) {
+  /*About Section - Home Page*/
+  .about-content {
+    flex-wrap: wrap;
+  }
+  .about-text {
+    width: 324px;
+    padding: 20px 0;
+  }
+  .about-img {
+    background-size: 175% 114%;
+  }
+
+  /*CTA Section - Home Page*/
+  .cta-content {
+    gap: 18px;
+  }
+  .timer-block {
+    padding: 11px 0;
+  }
+
+  /*Gifts Section - Gifts Page*/
+  .switch-group {
+    gap: 0;
   }
 }
