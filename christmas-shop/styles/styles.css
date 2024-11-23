@@ -3,6 +3,7 @@
 @import url(buttons.css);
 @import url(header.css);
 @import url(footer.css);
+@import url(modal.css);
 
 @font-face {
   font-family: Montserrat;
