@@ -20,23 +20,22 @@ function newElement(tag, className, attributes={}, textContent = '') {
 newElement();
 
 
-function rightCardsOrder(giftsList, orderCards) {
+function shuffleGiftCards(giftsList) {
   const cardsNewOrder = [];
 
-  orderCards.forEach(index => {
-    if (index < giftsList.length) {
-      cardsNewOrder.push(giftsList[index]);
-    }
+  giftsList.forEach(item => {
+    let randomIndex = Math.floor(Math.random() * cardsNewOrder.length);
+    cardsNewOrder.splice(randomIndex, 0, item);
   });
   return cardsNewOrder;
 };
 
 
-function createCards(giftsList, orderCards) {
+function createCards(giftsList, count) {
   const cardsContainer = document.querySelector('.gifts-cards');
-  const cardsRightOrder = rightCardsOrder(giftsList, orderCards);
+  const cardsRandomOrder = shuffleGiftCards(giftsList).slice(0, count);
 
-  cardsRightOrder.forEach(item => {
+  cardsRandomOrder.forEach(item => {
     const giftsCard = newElement('div', 'gifts-card', {});
 
     const giftsCardImg = newElement('img', 'gifts-card-img', {src: `${item.img}`, alt: 'Categoty Icon'});
