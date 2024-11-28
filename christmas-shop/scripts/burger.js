@@ -14,9 +14,11 @@ function burger() {
     });
   });
 
-  navLinkDesabled.addEventListener('click', function() {
-    header.classList.remove('open');
-  });
+  if (window.location.pathname === '/gifts.html') {
+    navLinkDesabled.addEventListener('click', function() {
+      header.classList.remove('open');
+    });
+  }
 };
 
 export { burger };
