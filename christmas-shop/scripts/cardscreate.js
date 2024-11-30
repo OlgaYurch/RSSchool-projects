@@ -62,3 +62,4 @@ function createCards(giftsList, count) {
 };
 
 export {createCards};
+export {newElement};
