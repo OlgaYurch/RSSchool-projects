@@ -14,11 +14,11 @@ function burger() {
     });
   });
 
-  if (window.location.pathname === '/gifts.html') {
+  if (window.location.pathname === '/christmas-shop/gifts.html') {
     navLinkDesabled.addEventListener('click', function() {
       header.classList.remove('open');
     });
-  }
+  };
 };
 
 export { burger };
