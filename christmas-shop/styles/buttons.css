@@ -27,6 +27,22 @@
 .slider-btn-left svg {
   rotate: 180deg;
 }
+.btn-up {
+  position: fixed;
+  right: 8px;
+  bottom: 8px;
+  opacity: 0;
+  z-index: 10;
+  background: var(--color-static-white);
+  border: 1px solid var(--color-primary);
+  border-radius: 100px;
+}
+.btn-up svg {
+  rotate: -90deg;
+}
+.btn-up svg path {
+  stroke: var(--color-primary);
+}
 
 @media (hover:hover) {
   .button-main:hover {
@@ -40,5 +56,14 @@
   }
   .slider-btn-right:hover svg path {
     stroke: var(--color-primary);
+  }
+  .btn-up:hover {
+    cursor: pointer;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .btn-up {
+    opacity: 1;
   }
 }
