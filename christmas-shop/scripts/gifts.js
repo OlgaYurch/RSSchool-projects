@@ -3,9 +3,11 @@ import { createCards } from './cardscreate.js';
 import { burger } from "./burger.js";
 import { modal } from "./modal.js";
 import { scrollPage } from "./scrollup.js";
+import { selectCards } from "./selectcards.js";
 
+createCards(giftsList, 36);
 
-createCards(giftsList, 12);
+selectCards('All');
 
 burger();
 
