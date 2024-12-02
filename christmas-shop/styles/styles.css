@@ -3,6 +3,7 @@
 @import url(buttons.css);
 @import url(header.css);
 @import url(footer.css);
+@import url(modal.css);
 
 @font-face {
   font-family: Montserrat;
@@ -25,6 +26,9 @@
 }
 html {
   scroll-behavior: smooth;
+}
+.hidden {
+  display: none;
 }
 .body-wrapper {
   width: 100%;
@@ -129,6 +133,7 @@ html {
   display: flex;
   gap: 12px;
   justify-content: center;
+  flex-wrap: wrap;
 }
 .gifts-card {
   width: 310px;
@@ -232,9 +237,6 @@ html {
 	background: var(--color-static-white-20);
   cursor: default;
 }
-.gifts-page-cards {
-  flex-wrap: wrap;
-}
 
 @media (hover: hover) {
   *:hover {
@@ -255,10 +257,6 @@ html {
 @media screen and (max-width: 1298px) {
   .section {
     padding: 60px 40px;
-  }
-  /*Best Gifts Section - Home Page*/
-  .gifts-cards {
-    flex-wrap: wrap;
   }
 
   /*Slider Section - Home Page*/
