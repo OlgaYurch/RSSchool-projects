@@ -11,18 +11,10 @@
   height: 56px;
   border-radius: 20px;
   background: transparent;
-}
-.btn-left {
-  border: 1px solid var(--color-static-white-40);
-}
-.btn-right {
   border: 1px solid var(--color-static-white);
 }
-.btn-right svg path {
+.btn svg path {
   stroke: var(--color-static-white);
-}
-.btn-left svg path {
-  stroke: var(--color-static-white-40);
 }
 .btn-left svg {
   rotate: 180deg;
@@ -48,11 +40,15 @@
     background: var(--color-static-white);
     color: var(--color-dark);
   }
-  .btn-right:hover {
+  .btn-right:hover,
+  .btn-left:hover {
     cursor: pointer;
     background: var(--color-static-white);
   }
   .btn-right:hover svg path {
+    stroke: var(--color-primary);
+  }
+  .btn-left:hover svg path {
     stroke: var(--color-primary);
   }
   .btn-up:hover {
