@@ -1,0 +1,22 @@
+@font-face {
+  font-family: Montserrat;
+  src: url(assets/fonts/Montserrat.woff2) format('woff2'),
+      url(assets/fonts/Montserrat.woff) format('woff');
+  font-display: auto;
+}
+@font-face {
+  font-family: RubikVinyl;
+  src: url(assets/fonts/RubikVinyl.woff2) format('woff2'),
+      url(assets/fonts/RubikVinyl.woff) format('woff');
+  font-display: auto;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: 0.3s;
+}
+html {
+  scroll-behavior: smooth;
+}
