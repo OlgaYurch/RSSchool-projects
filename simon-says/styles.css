@@ -16,7 +16,106 @@
   padding: 0;
   box-sizing: border-box;
   transition: 0.3s;
+  font-family: RubikVinyl;
+  color: #003b12;
 }
 html {
   scroll-behavior: smooth;
+}
+body {
+  margin: 0 auto;
+  padding: 2%;
+  justify-content: center;
+}
+.header {
+  font-size: 24px;
+  text-align: center;
+  padding: 0 2% 2% 2%;
+  text-decoration: underline;
+}
+.text {
+  font-family: Montserrat;
+  font-size: 16px;
+}
+.text-bold {
+  font-weight: bold;
+}
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  padding: 2%;
+  gap: 15px;
+}
+.btns-container {
+  display: flex;
+  padding: 2%;
+  gap: 15px;
+  justify-content: center;
+}
+.button {
+  border: 1px solid black;
+  border-radius: 10px;
+  padding: 3px 10px;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  background: #003b12;
+  color: #ffffff;
+}
+.game-info {
+  display: flex;
+  justify-content: center;
+  padding: 2%;
+  gap: 30px;
+}
+.current-game-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.current-difficult,
+.current-round {
+  display: flex;
+  gap: 5px;
+}
+.user-input {
+  font-size: 24px;
+  max-width: 50%;
+  border-color: #003b12;
+}
+.virtual-keyboard {
+  display: flex;
+  gap: 5px;
+  justify-content: center;
+  padding: 3%;
+}
+.key {
+  width: 40px;
+  height: 40px;
+  padding: 1%;
+  font-size: 24px;
+}
+.feedback-message {
+  max-width: 80%;
+}
+
+@media (hover:hover) {
+  * {
+    transition: 0.3s;
+  }
+  .button:hover {
+    cursor: pointer;
+    background: #3b0024;
+    color: #f1c915;
+    scale: 105%;
+  }
+  .key:hover {
+    cursor: pointer;
+    background: #3b0024;
+    color: #f1c915;
+  }
+  select:hover {
+    cursor: pointer;
+  }
 }
