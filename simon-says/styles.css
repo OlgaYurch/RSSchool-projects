@@ -97,7 +97,8 @@ body {
   font-size: 24px;
 }
 .feedback-message {
-  max-width: 80%;
+  max-width: 40%;
+  text-align: center;
 }
 
 @media (hover:hover) {
