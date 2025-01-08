@@ -34,15 +34,19 @@ const currentDifficult = newElement('div', 'current-difficult', {});
 const currentDifficultName = newElement('p', 'text text-bold', {}, 'Current Difficult:');
 const currentDifficultValue = newElement('p', 'text', {}, 'Easy');
 const currentRound = newElement('div', 'current-round', {});
+currentRound.style.display = 'none';
 const currentRoundName = newElement('p', 'text text-bold', {}, 'Current Round:');
 const currentRoundValue = newElement('p', 'text', {}, 'Счетчик добавить');
 
 const buttonsContainer = newElement('div', 'btns-container', {});
 const startButton = newElement('button', 'button', {}, 'Start');
 const repeatButton = newElement('button', 'button', {}, 'Repeat the sequence');
+repeatButton.style.display = 'none';
 const newGameButton = newElement('button', 'button', {}, 'New Game');
+newGameButton.style.display = 'none';
 
 const userInputField = newElement('input', 'user-input text', {readOnly: true, placeholder: 'Enter your letters here...'});
+userInputField.style.display = 'none';
 
 const virtualKeyboard = newElement('div', 'virtual-keyboard', {});
 for (let i = 0; i <= 9; i += 1) {
@@ -50,7 +54,7 @@ for (let i = 0; i <= 9; i += 1) {
   virtualKeyboard.append(key);
 };
 
-const feedbackMessage = newElement('div', 'feedback-message text', {}, 'Here will be feedback message for user if it needs');
+const feedbackMessage = newElement('div', 'feedback-message text', {}, 'You can choose the difficulty level. Press "Start" to start playing on the current difficulty.');
 
 document.body.append(gameContainer);
 gameContainer.append(header, gameInfo, buttonsContainer, userInputField, virtualKeyboard, feedbackMessage);
