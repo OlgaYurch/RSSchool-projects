@@ -1,13 +1,11 @@
 @font-face {
   font-family: Montserrat;
-  src: url(assets/fonts/Montserrat.woff2) format('woff2'),
-      url(assets/fonts/Montserrat.woff) format('woff');
+  src: url(assets/fonts/Montserrat.woff) format('woff');
   font-display: auto;
 }
 @font-face {
   font-family: RubikVinyl;
-  src: url(assets/fonts/RubikVinyl.woff2) format('woff2'),
-      url(assets/fonts/RubikVinyl.woff) format('woff');
+  src: url(assets/fonts/RubikVinyl.woff) format('woff');
   font-display: auto;
 }
 
@@ -86,9 +84,11 @@ body {
 }
 .virtual-keyboard {
   display: flex;
+  flex-wrap: wrap;
   gap: 5px;
   justify-content: center;
   padding: 3%;
+  max-width: 50%;
 }
 .key {
   width: 40px;
