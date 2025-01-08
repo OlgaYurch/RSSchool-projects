@@ -35,8 +35,10 @@ const currentDifficultName = newElement('p', 'text text-bold', {}, 'Current Diff
 const currentDifficultValue = newElement('p', 'text', {}, 'Easy');
 const currentRound = newElement('div', 'current-round', {});
 currentRound.style.display = 'none';
+let curentCountRound = 1;
+const totalCountRound = 5;
 const currentRoundName = newElement('p', 'text text-bold', {}, 'Current Round:');
-const currentRoundValue = newElement('p', 'text', {}, 'Счетчик добавить');
+const currentRoundValue = newElement('p', 'text', {}, `${curentCountRound} / ${totalCountRound}`);
 
 const buttonsContainer = newElement('div', 'btns-container', {});
 const startButton = newElement('button', 'button', {}, 'Start');
@@ -124,4 +126,17 @@ difficultySelector.addEventListener('change', (event) => {
   currentDifficultValue.textContent = valueOfDifficulty.charAt(0).toUpperCase() + valueOfDifficulty.slice(1);
   updateKeyboard(valueOfDifficulty);
   userInputField.value = '';
+});
+
+
+startButton.addEventListener('click', () => {
+  difficultySelector.disabled = true;
+  currentRound.style.display = 'flex';
+  startButton.style.display = 'none';
+  repeatButton.style.display = 'block';
+  newGameButton.style.display = 'block';
+  userInputField.style.display = 'block';
+  feedbackMessage.textContent = 'Memorise and repeat the symbols that will be highlighted. Go through five rounds to win. You can repeat the sequence only once per round.';
+  // добавить функцию (написать ее отдельно) по показу случайных символов в зависимости от уровня сложности и раунда
+  // ограничить длину input 2-мя символами (написать отдельную функцию)
 });
