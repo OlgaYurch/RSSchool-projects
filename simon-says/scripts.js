@@ -86,8 +86,38 @@ function updateKeyboard(difficulty) {
 };
 
 
+virtualKeyboard.addEventListener('click', (event) => {
+  if (event.target.classList.contains('key')) {
+    const value = event.target.value;
+    userInputField.value += value;
+  };
+});
+
+document.addEventListener('keydown', (event) => {
+  const key = event.key;
+  const difficultyLevel = difficultySelector.value;
+  if (key === ' ') {
+    event.preventDefault();
+  };
+  if (difficultyLevel === 'easy') {
+    if (key >= '0' && key <= '9') {
+      userInputField.value += key;
+    };
+  } else if (difficultyLevel === 'medium') {
+    if (key.match(/[a-zA-Z]/)) {
+      userInputField.value += key;
+    };
+  } else if (difficultyLevel === 'hard') {
+    if (key >= '0' && key <= '9' || key.match(/[a-zA-Z]/)) {
+      userInputField.value += key;
+    };
+  };
+});
+
+
 difficultySelector.addEventListener('change', (event) => {
   const valueOfDifficulty = event.target.value;
   currentDifficultValue.textContent = valueOfDifficulty.charAt(0).toUpperCase() + valueOfDifficulty.slice(1);
   updateKeyboard(valueOfDifficulty);
+  userInputField.value = '';
 });
