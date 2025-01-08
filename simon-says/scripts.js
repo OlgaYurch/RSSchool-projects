@@ -137,6 +137,42 @@ startButton.addEventListener('click', () => {
   newGameButton.style.display = 'block';
   userInputField.style.display = 'block';
   feedbackMessage.textContent = 'Memorise and repeat the symbols that will be highlighted. Go through five rounds to win. You can repeat the sequence only once per round.';
-  // добавить функцию (написать ее отдельно) по показу случайных символов в зависимости от уровня сложности и раунда
+
+  const difficultyLevel = difficultySelector.value;
+  createSymbolsSequence(difficultyLevel);
+  // добавить функцию (написать ее отдельно) по подсветке символов
   // ограничить длину input 2-мя символами (написать отдельную функцию)
+  // возможно, часть функций объединить с уже созданными
 });
+
+function createSymbolsSequence(difficulty) {
+  let symbols = [];
+  let sequence = [];
+
+  if (difficulty === 'easy') {
+    for (let i = 0; i <= 9; i += 1) {
+      symbols.push(i);
+    };
+  } else if (difficulty === 'medium') {
+    for (let i = 65; i <= 90; i += 1) {
+      symbols.push(String.fromCharCode(i).toLowerCase());
+      symbols.push(String.fromCharCode(i).toUpperCase());
+    };
+  } else if (difficulty === 'hard') {
+    for (let i = 0; i <= 9; i += 1) {
+      symbols.push(i);
+    };
+    for (let i = 65; i <= 90; i += 1) {
+      symbols.push(String.fromCharCode(i).toLowerCase());
+      symbols.push(String.fromCharCode(i).toUpperCase());
+    };
+  };
+
+  const lengthOfSequence = curentCountRound * 2;
+  for (let i = 0; i < lengthOfSequence; i += 1) {
+    const randomIndex = Math.floor(Math.random() * symbols.length);
+    sequence.push(symbols[randomIndex]);
+  };
+  console.log(sequence); //удалить, когда допишу функцию подсветки клавиш; пока для проверки через консоль
+  return sequence;
+};
