@@ -33,7 +33,7 @@ function createGameFild() {
   const currentGameInfo = newElement('div', 'current-game-info', {});
   const currentDifficult = newElement('div', 'current-difficult', {});
   const currentDifficultName = newElement('p', 'text text-bold', {}, 'Current Difficult:');
-  const currentDifficultValue = newElement('p', 'text', {}, 'Зависит от выбранного option');
+  const currentDifficultValue = newElement('p', 'text', {}, 'Easy');
   const currentRound = newElement('div', 'current-round', {});
   const currentRoundName = newElement('p', 'text text-bold', {}, 'Current Round:');
   const currentRoundValue = newElement('p', 'text', {}, 'Счетчик добавить');
@@ -60,6 +60,39 @@ function createGameFild() {
   currentDifficult.append(currentDifficultName, currentDifficultValue);
   currentRound.append(currentRoundName, currentRoundValue);
   buttonsContainer.append(startButton, repeatButton,newGameButton);
+
+
+  function updateKeyboard(difficulty) {
+    virtualKeyboard.innerHTML = '';
+    if (difficulty === 'easy') {
+      for (let i = 0; i <= 9; i += 1) {
+        const key = newElement('button', 'key', {value: `${i}`}, `${i}`);
+        virtualKeyboard.append(key);
+      };
+    } else if (difficulty === 'medium') {
+      for (let i = 65; i <= 90; i += 1) {
+        const key = newElement('button', 'key', {value: String.fromCharCode(i)}, String.fromCharCode(i));
+        virtualKeyboard.append(key);
+      };
+    } else if (difficulty === 'hard') {
+      for (let i = 0; i <= 9; i += 1) {
+        const key = newElement('button', 'key', {value: `${i}`}, `${i}`);
+        virtualKeyboard.append(key);
+      };
+      for (let i = 65; i <= 90; i += 1) {
+        const key = newElement('button', 'key', {value: String.fromCharCode(i)}, String.fromCharCode(i));
+        virtualKeyboard.append(key);
+      };
+    };
+  };
+
+
+  difficultySelector.addEventListener('change', (event) => {
+    const valueOfDifficulty = event.target.value;
+    currentDifficultValue.textContent = valueOfDifficulty.charAt(0).toUpperCase() + valueOfDifficulty.slice(1);
+    updateKeyboard(valueOfDifficulty);
+  });
+
 };
 
 export {createGameFild};
