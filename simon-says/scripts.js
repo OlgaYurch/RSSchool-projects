@@ -47,7 +47,7 @@ repeatButton.style.display = 'none';
 const newGameButton = newElement('button', 'button', {}, 'New Game');
 newGameButton.style.display = 'none';
 
-const userInputField = newElement('input', 'user-input text', {readOnly: true, placeholder: 'Enter your letters here...'});
+const userInputField = newElement('input', 'user-input text', {type: 'text', placeholder: 'Enter your letters here...'});
 userInputField.style.display = 'none';
 
 const virtualKeyboard = newElement('div', 'virtual-keyboard', {});
@@ -139,10 +139,9 @@ startButton.addEventListener('click', () => {
   feedbackMessage.textContent = 'Memorise and repeat the symbols that will be highlighted. Go through five rounds to win. You can repeat the sequence only once per round.';
 
   const difficultyLevel = difficultySelector.value;
-  createSymbolsSequence(difficultyLevel);
-  // добавить функцию (написать ее отдельно) по подсветке символов
-  // ограничить длину input 2-мя символами (написать отдельную функцию)
-  // возможно, часть функций объединить с уже созданными
+  const currentSequence = createSymbolsSequence(difficultyLevel);
+  showSymbolsSequence(currentSequence);
+  userInputField.setAttribute('maxlength', currentSequence.length); //разобраться, не работает ограничение (можно ввести больше символов)
 });
 
 function createSymbolsSequence(difficulty) {
@@ -175,4 +174,20 @@ function createSymbolsSequence(difficulty) {
   };
   console.log(sequence); //удалить, когда допишу функцию подсветки клавиш; пока для проверки через консоль
   return sequence;
+};
+
+function showSymbolsSequence(sequence) {
+  let index = 0;
+  let interval = setInterval(() => {
+    if (index < sequence.length) {
+      const keyToHighlight = virtualKeyboard.querySelector(`.key[value='${sequence[index]}']`);
+      keyToHighlight.classList.add('highlight');
+      setTimeout(() => {
+        keyToHighlight.classList.remove('highlight');
+      }, 500);
+      index += 1;
+    } else {
+      clearInterval(interval);
+    }
+  }, 1000);
 };

@@ -100,6 +100,11 @@ body {
   max-width: 40%;
   text-align: center;
 }
+.highlight {
+  background: #3b0024;
+  color: #f1c915;
+  scale: 120%;
+}
 
 @media (hover:hover) {
   * {
