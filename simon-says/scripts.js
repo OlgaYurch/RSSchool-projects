@@ -59,14 +59,18 @@ for (let i = 0; i <= 9; i += 1) {
 };
 
 const feedbackMessage = newElement('div', 'feedback-message text', {}, 'You can choose the difficulty level. Press "Start" to start playing on the current difficulty.');
+const modalForFeedback = newElement('dialog', 'dialog text', {});
+const modalMessage = newElement('p', 'modal-message text', {}, '');
+const modalButton = newElement('button', 'button', {}, 'OK');
 
 document.body.append(gameContainer);
-gameContainer.append(header, gameInfo, buttonsContainer, userInputField, virtualKeyboard, feedbackMessage);
+gameContainer.append(header, gameInfo, buttonsContainer, userInputField, virtualKeyboard, feedbackMessage, modalForFeedback);
 gameInfo.append(difficultySelector, currentGameInfo);
 currentGameInfo.append(currentDifficult, currentRound);
 currentDifficult.append(currentDifficultName, currentDifficultValue);
 currentRound.append(currentRoundName, currentRoundValue);
 buttonsContainer.append(startButton, repeatButton, nextButton, newGameButton);
+modalForFeedback.append(modalMessage, modalButton);
 
 
 function updateKeyboard(difficulty) {
@@ -133,6 +137,7 @@ difficultySelector.addEventListener('change', (event) => {
 
 startButton.addEventListener('click', () => {
   difficultySelector.disabled = true;
+  difficultySelector.style.cursor = 'not-allowed';
   currentRound.style.display = 'flex';
   startButton.style.display = 'none';
   repeatButton.style.display = 'block';
@@ -210,3 +215,6 @@ function nextRound() {
 
 nextButton.addEventListener('click', nextRound);
 
+modalButton.addEventListener('click', () => {
+  modalForFeedback.close();
+});

@@ -100,6 +100,24 @@ body {
   max-width: 40%;
   text-align: center;
 }
+.dialog {
+  width: 60%;
+  border: none;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 2%;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+.dialog::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+.modal-message {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
 .highlight {
   background: #3b0024;
   color: #f1c915;
