@@ -35,15 +35,17 @@ const currentDifficultName = newElement('p', 'text text-bold', {}, 'Current Diff
 const currentDifficultValue = newElement('p', 'text', {}, 'Easy');
 const currentRound = newElement('div', 'current-round', {});
 currentRound.style.display = 'none';
-let curentCountRound = 1;
+let currentCountRound = 1;
 const totalCountRound = 5;
 const currentRoundName = newElement('p', 'text text-bold', {}, 'Current Round:');
-const currentRoundValue = newElement('p', 'text', {}, `${curentCountRound} / ${totalCountRound}`);
+const currentRoundValue = newElement('p', 'text', {}, `${currentCountRound} / ${totalCountRound}`);
 
 const buttonsContainer = newElement('div', 'btns-container', {});
 const startButton = newElement('button', 'button', {}, 'Start');
 const repeatButton = newElement('button', 'button', {}, 'Repeat the sequence');
 repeatButton.style.display = 'none';
+const nextButton = newElement('button', 'button', {}, 'Next round');
+nextButton.style.display = 'none';
 const newGameButton = newElement('button', 'button', {}, 'New Game');
 newGameButton.style.display = 'none';
 
@@ -64,7 +66,7 @@ gameInfo.append(difficultySelector, currentGameInfo);
 currentGameInfo.append(currentDifficult, currentRound);
 currentDifficult.append(currentDifficultName, currentDifficultValue);
 currentRound.append(currentRoundName, currentRoundValue);
-buttonsContainer.append(startButton, repeatButton,newGameButton);
+buttonsContainer.append(startButton, repeatButton, nextButton, newGameButton);
 
 
 function updateKeyboard(difficulty) {
@@ -167,7 +169,7 @@ function createSymbolsSequence(difficulty) {
     };
   };
 
-  const lengthOfSequence = curentCountRound * 2;
+  const lengthOfSequence = currentCountRound * 2;
   for (let i = 0; i < lengthOfSequence; i += 1) {
     const randomIndex = Math.floor(Math.random() * symbols.length);
     sequence.push(symbols[randomIndex]);
@@ -191,3 +193,20 @@ function showSymbolsSequence(sequence) {
     }
   }, 1000);
 };
+
+
+function nextRound() {
+  if (currentCountRound < totalCountRound) {
+    currentCountRound += 1;
+    currentRoundValue.textContent = `${currentCountRound} / ${totalCountRound}`;
+    const difficultyLevel = difficultySelector.value;
+    const currentSequence = createSymbolsSequence(difficultyLevel);
+    showSymbolsSequence(currentSequence);
+    userInputField.setAttribute('maxlength', currentSequence.length);
+  } else {
+    console.log("Game over! Press 'New game'."); // сделать переход на следующий уровень сложности
+  };
+};
+
+nextButton.addEventListener('click', nextRound);
+
