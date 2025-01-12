@@ -72,6 +72,7 @@ currentRound.append(currentRoundName, currentRoundValue);
 buttonsContainer.append(startButton, repeatButton, nextButton, newGameButton);
 modalForFeedback.append(modalMessage, modalButton);
 
+isReset = false;
 
 function updateKeyboard(difficulty) {
   virtualKeyboard.innerHTML = '';
@@ -143,6 +144,7 @@ startButton.addEventListener('click', () => {
   repeatButton.style.display = 'block';
   newGameButton.style.display = 'block';
   userInputField.style.display = 'block';
+  userInputField.value = '';
   feedbackMessage.textContent = 'Memorise and repeat the symbols that will be highlighted. Go through five rounds to win. You can repeat the sequence only once per round.';
 
   const difficultyLevel = difficultySelector.value;
@@ -184,8 +186,14 @@ function createSymbolsSequence(difficulty) {
 };
 
 function showSymbolsSequence(sequence) {
+  if (isReset) {
+    return;
+  };
   let index = 0;
   let interval = setInterval(() => {
+    if (isReset) {
+      clearInterval(interval);
+    }
     if (index < sequence.length) {
       const keyToHighlight = virtualKeyboard.querySelector(`.key[value='${sequence[index]}']`);
       keyToHighlight.classList.add('highlight');
@@ -218,3 +226,21 @@ nextButton.addEventListener('click', nextRound);
 modalButton.addEventListener('click', () => {
   modalForFeedback.close();
 });
+
+newGameButton.addEventListener('click', resetGame);
+
+function resetGame() {
+  isReset = true;
+  difficultySelector.disabled = false;
+  difficultySelector.style.cursor = 'pointer';
+  currentRound.style.display = 'none';
+  startButton.style.display = 'block';
+  repeatButton.style.display = 'none';
+  nextButton.style.display = 'none';
+  newGameButton.style.display = 'none';
+  userInputField.style.display = 'none';
+  const valueOfDifficulty = `${difficultySelector.value}`;
+  currentDifficultValue.textContent = valueOfDifficulty.charAt(0).toUpperCase() + valueOfDifficulty.slice(1);
+  updateKeyboard(valueOfDifficulty);
+  feedbackMessage.textContent = 'Press "Start" to start a new game at the same difficulty level. But you can choose a different difficulty level. ';
+};
