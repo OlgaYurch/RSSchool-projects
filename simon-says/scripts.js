@@ -73,6 +73,7 @@ buttonsContainer.append(startButton, repeatButton, nextButton, newGameButton);
 modalForFeedback.append(modalMessage, modalButton);
 
 isReset = false;
+let currentSequence = [];
 
 function updateKeyboard(difficulty) {
   virtualKeyboard.innerHTML = '';
@@ -142,13 +143,14 @@ startButton.addEventListener('click', () => {
   currentRound.style.display = 'flex';
   startButton.style.display = 'none';
   repeatButton.style.display = 'block';
+  repeatButton.disabled = false;
   newGameButton.style.display = 'block';
   userInputField.style.display = 'block';
   userInputField.value = '';
   feedbackMessage.textContent = 'Memorise and repeat the symbols that will be highlighted. Go through five rounds to win. You can repeat the sequence only once per round.';
 
   const difficultyLevel = difficultySelector.value;
-  const currentSequence = createSymbolsSequence(difficultyLevel);
+  currentSequence = createSymbolsSequence(difficultyLevel);
   showSymbolsSequence(currentSequence);
   userInputField.setAttribute('maxlength', currentSequence.length); //разобраться, не работает ограничение (можно ввести больше символов)
 });
@@ -213,11 +215,12 @@ function nextRound() {
     currentCountRound += 1;
     currentRoundValue.textContent = `${currentCountRound} / ${totalCountRound}`;
     const difficultyLevel = difficultySelector.value;
-    const currentSequence = createSymbolsSequence(difficultyLevel);
+    currentSequence = createSymbolsSequence(difficultyLevel);
     showSymbolsSequence(currentSequence);
     userInputField.setAttribute('maxlength', currentSequence.length);
   } else {
-    console.log("Game over! Press 'New game'."); // сделать переход на следующий уровень сложности
+    showModalMessage('You win! Click "New Game" to start the game again', false); // сделать переход на следующий уровень сложности
+    nextButton.style.display = 'none';
   };
 };
 
@@ -244,3 +247,23 @@ function resetGame() {
   updateKeyboard(valueOfDifficulty);
   feedbackMessage.textContent = 'Press "Start" to start a new game at the same difficulty level. But you can choose a different difficulty level. ';
 };
+
+
+function showModalMessage(message, isError) {
+  modalForFeedback.showModal();
+  modalMessage.textContent = message;
+  if (isError) {
+    repeatButton.style.display = 'block';
+    nextButton.style.display = 'none';
+  } else {
+    repeatButton.style.display = 'none';
+    nextButton.style.display = 'block';
+  };
+};
+repeatButton.addEventListener('click', () => {
+  userInputField.value = '';
+  const difficultyLevel = difficultySelector.value;
+  currentSequence = createSymbolsSequence(difficultyLevel);
+  showSymbolsSequence(currentSequence);
+  repeatButton.disabled = true;
+});
