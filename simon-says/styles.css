@@ -101,7 +101,7 @@ body {
   text-align: center;
 }
 .dialog {
-  width: 60%;
+  max-width: 60%;
   border: none;
   box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
   padding: 2%;
@@ -141,5 +141,38 @@ body {
   }
   select:hover {
     cursor: pointer;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .user-input,
+  .dialog {
+    max-width: 80%;
+  }
+  .virtual-keyboard,
+  .feedback-message {
+    max-width: 90%;
+  }
+}
+
+@media screen and (max-width: 467px) {
+  .btns-container {
+    flex-direction: column;
+  }
+  .user-input::placeholder {
+    font-size: 18px;
+  }
+  .text {
+    font-size: 14px;
+  }
+  .header,
+  .button,
+  .user-input {
+    font-size: 18px;
+  }
+  .key {
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
   }
 }
