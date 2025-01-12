@@ -123,6 +123,10 @@ body {
   color: #f1c915;
   scale: 120%;
 }
+button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
 
 @media (hover:hover) {
   * {
@@ -133,6 +137,12 @@ body {
     background: #3b0024;
     color: #f1c915;
     scale: 105%;
+  }
+  button:disabled:hover {
+    background: gray;
+    cursor: not-allowed;
+    color: #ffffff;
+    scale: 100%;
   }
   .key:hover {
     cursor: pointer;
