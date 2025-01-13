@@ -59,6 +59,7 @@ for (let i = 0; i <= 9; i += 1) {
 };
 
 const feedbackMessage = newElement('div', 'feedback-message text', {}, 'You can choose the difficulty level. Press "Start" to start playing on the current difficulty.');
+feedbackMessage.style.display = 'none';
 const modalForFeedback = newElement('dialog', 'dialog text', {});
 const modalMessage = newElement('p', 'modal-message text', {}, '');
 const modalButton = newElement('button', 'button', {}, 'OK');
@@ -184,7 +185,7 @@ function createSymbolsSequence(difficulty) {
     const randomIndex = Math.floor(Math.random() * symbols.length);
     sequence.push(symbols[randomIndex]);
   };
-  console.log(sequence); //удалить, когда допишу функцию подсветки клавиш; пока для проверки через консоль
+  console.log(sequence); //оставить для удобства проверки работы
   return sequence;
 };
 
@@ -212,7 +213,7 @@ function showSymbolsSequence(sequence) {
   }, 1000);
 };
 
-
+//функция не учитывает переход по уровням; доделать после того, как разберусь с работой поля для ввода текста
 function nextRound() {
   if (currentCountRound < totalCountRound) {
     currentCountRound += 1;
@@ -263,6 +264,24 @@ function showModalMessage(message, isError) {
     nextButton.style.display = 'block';
   };
 };
+
+// //не работает, не смогла проверить; возможно, нужно userInput сделать массивом
+// userInputField.addEventListener('input', () => {
+//   console.log('Input event triggered');
+//   console.log(userInputField.value);
+
+//   for (let i = 0; i < userInput.length; i += 1) {
+//     if (userInput[i] !== currentSequence[i]) {
+//       showModalMessage('Error! Must be a different value. You can repeat the sequence (button "Repeat the Sequence") or start a new game (button "New Game")', true);
+//       return;
+//     };
+//   };
+//   if (userInput.length === currentSequence.length) {
+//     showModalMessage('You have passed the round! Click "Next" to start the next round or "New Game" to start a new game', false);
+//   };
+// });
+
+
 repeatButton.addEventListener('click', () => {
   userInputField.value = '';
   const difficultyLevel = difficultySelector.value;
