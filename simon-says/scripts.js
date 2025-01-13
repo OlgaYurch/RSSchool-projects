@@ -110,7 +110,7 @@ virtualKeyboard.addEventListener('click', (event) => {
 document.addEventListener('keydown', (event) => {
   const key = event.key;
   const difficultyLevel = difficultySelector.value;
-  if (key === ' ') {
+  if (key === ' ' || key === 'Enter') {
     event.preventDefault();
   };
   if (difficultyLevel === 'easy') {
@@ -138,6 +138,7 @@ difficultySelector.addEventListener('change', (event) => {
 
 
 startButton.addEventListener('click', () => {
+  isReset = false;
   difficultySelector.disabled = true;
   difficultySelector.style.cursor = 'not-allowed';
   currentRound.style.display = 'flex';
@@ -198,10 +199,12 @@ function showSymbolsSequence(sequence) {
     }
     if (index < sequence.length) {
       const keyToHighlight = virtualKeyboard.querySelector(`.key[value='${sequence[index]}']`);
-      keyToHighlight.classList.add('highlight');
-      setTimeout(() => {
-        keyToHighlight.classList.remove('highlight');
-      }, 500);
+      if (keyToHighlight) {
+        keyToHighlight.classList.add('highlight');
+        setTimeout(() => {
+          keyToHighlight.classList.remove('highlight');
+        }, 500);
+      }
       index += 1;
     } else {
       clearInterval(interval);
