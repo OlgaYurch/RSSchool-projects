@@ -1,8 +1,18 @@
+@font-face {
+  font-family: GaijinShodo;
+  src: url(assets/fonts/GaijinShodo.woff) format("woff");
+}
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: GaijinShodo;
 }
 html {
   scroll-behavior: smooth;
+}
+body {
+  background-image: url(assets/images/sakura2.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
 }
