@@ -15,4 +15,34 @@ body {
   background-image: url(assets/images/sakura2.jpg);
   background-repeat: no-repeat;
   background-size: cover;
+  padding: 2%;
+}
+.game-container {
+  margin: 0 auto;
+  padding: 1%;
+  background: rgba(253, 253, 253, 0.8);
+  width: 95%;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.game-title {
+  font-size: 32px;
+  color: #000000;
+}
+.btns-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+}
+.btn {
+  padding: 5px;
+  background: #808080;
+  color: #000000;
+  font-size: 18px;
+  border-radius: 10px;
+  min-width: 140px;
 }
