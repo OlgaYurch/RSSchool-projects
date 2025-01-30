@@ -6,7 +6,7 @@ function newElement(tag, className, attributes = {}, textContent = '') {
   if (attributes && Object.keys(attributes).length > 0) {
     for(const key in attributes) {
       if(attributes.hasOwnProperty(key)) {
-        element.setAttribute(key, attributes(key));
+        element.setAttribute(key, attributes[key]);
       };
     };
   };
