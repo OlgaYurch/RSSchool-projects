@@ -1,8 +1,32 @@
 import { newElement } from "./new-element.js";
 
+function createGameField(rows, columns) {
+  const gameField = newElement('div', 'game-field');
+  for (let i = 0; i < rows; i += 1) {
+    const row = newElement('div', 'row');
+    for (let j = 0; j < columns; j += 1) {
+      const cell = newElement('div', 'cell', {'data-row': i, 'data-column': j});
+      row.append(cell);
+    };
+    gameField.append(row);
+  };
+  return gameField;
+};
+
 function createElements() {
   const gameContainer = newElement('div', 'game-container');
-  const gameTitle = newElement('h1', 'game-title', {}, 'Nonograms');
+  const gameTitle = newElement('h1', 'game-title', {}, 'NONOGRAMS');
+
+  const difficultySelector = newElement('select', 'text', {id: 'difficulty'});
+  const difficulties = ['Easy', 'Medium', 'Hard'];
+  difficulties.forEach((dufficulty) => {
+    const difficultiesOption = newElement('option', 'text', {value: `${dufficulty}`.toLowerCase()}, `${dufficulty}`);
+    difficultySelector.append(difficultiesOption);
+  });
+
+  const gameFieldAndBtns = newElement('div', 'game-field-and-btns');
+  const currentGameField = createGameField(5, 5); //переписать в зависимости от выбранной сложности
+
   const btnsContainer = newElement('div', 'btns-container');
   const randomGameBtn = newElement('button', 'btn', {}, 'Random Game');
   const saveGameBtn = newElement('button', 'btn', {}, 'Save Game');
@@ -11,7 +35,8 @@ function createElements() {
   const solutionBtn = newElement('button', 'btn', {}, 'Solution');
 
   document.body.append(gameContainer);
-  gameContainer.append(gameTitle, btnsContainer);
+  gameContainer.append(gameTitle, difficultySelector, gameFieldAndBtns);
+  gameFieldAndBtns.append(currentGameField, btnsContainer);
   btnsContainer.append(randomGameBtn, saveGameBtn, continueGameBtn, resetGameBtn, solutionBtn);
 };
 
