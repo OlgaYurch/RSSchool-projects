@@ -35,6 +35,10 @@ body {
 .text {
   font-size: 22px;
 }
+.sound-img {
+  width: 25px;
+  height: 25px;
+}
 .selects {
   display: flex;
   gap: 30px;
@@ -88,6 +92,14 @@ body {
 }
 
 @media (hover:hover) {
+  .sound-img:hover {
+    cursor: pointer;
+    scale: 115%;
+  }
+  .sound-img:active {
+    cursor: pointer;
+    scale: 100%;
+  }
   .select:hover {
     cursor: pointer;
   }

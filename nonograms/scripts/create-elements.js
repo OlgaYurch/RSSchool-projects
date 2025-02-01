@@ -19,6 +19,8 @@ function createElements() {
 
   const selects = newElement('div', 'selects');
 
+  const sounds = newElement('img', 'sound-img', {src: 'assets/images/sound-off3.png', alt: 'Sound On/Off'});
+
   const difficultySelector = newElement('select', 'select text', {id: 'difficulty'});
   const difficulties = ['Easy', 'Medium', 'Hard'];
   difficulties.forEach((difficulty) => {
@@ -76,7 +78,7 @@ function createElements() {
 
   document.body.append(gameContainer);
   gameContainer.append(gameTitle, selects, gameFieldAndBtns);
-  selects.append(difficultySelector, templatesSelector);
+  selects.append(sounds, difficultySelector, templatesSelector);
   gameFieldAndBtns.append(currentGameField, btnsContainer);
   btnsContainer.append(randomGameBtn, saveGameBtn, continueGameBtn, resetGameBtn, solutionBtn);
 };
