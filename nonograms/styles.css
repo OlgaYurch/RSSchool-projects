@@ -78,3 +78,21 @@ body {
   border-radius: 10px;
   min-width: 180px;
 }
+
+@media (hover:hover) {
+  select:hover {
+    cursor: pointer;
+  }
+  .btn:hover {
+    background: #ffffff;
+    scale: 105%;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  .btn:active {
+    background: #000000;
+    color: #ffffff;
+    scale: 105%;
+    cursor: pointer;
+  }
+}
