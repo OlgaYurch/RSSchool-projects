@@ -35,6 +35,14 @@ body {
 .text {
   font-size: 22px;
 }
+.selects {
+  display: flex;
+  gap: 30px;
+}
+.select {
+  min-width: 140px;
+  text-align: center;
+}
 .game-field-and-btns {
   display: flex;
   width: 70%;
@@ -80,7 +88,7 @@ body {
 }
 
 @media (hover:hover) {
-  select:hover {
+  .select:hover {
     cursor: pointer;
   }
   .btn:hover {
