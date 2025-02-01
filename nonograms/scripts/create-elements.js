@@ -17,12 +17,30 @@ function createElements() {
   const gameContainer = newElement('div', 'game-container');
   const gameTitle = newElement('h1', 'game-title', {}, 'NONOGRAMS');
 
-  const difficultySelector = newElement('select', 'text', {id: 'difficulty'});
+  const selects = newElement('div', 'selects');
+
+  const difficultySelector = newElement('select', 'select text', {id: 'difficulty'});
   const difficulties = ['Easy', 'Medium', 'Hard'];
   difficulties.forEach((difficulty) => {
     const difficultiesOption = newElement('option', 'text', {value: `${difficulty}`.toLowerCase()}, `${difficulty}`);
     difficultySelector.append(difficultiesOption);
   });
+
+  const templatesSelector = newElement('select', 'select text', {id: 'templates'});
+
+  const templatesByDifficulty = {
+    easy: ['Cat', 'Cross', 'Heart', 'Square', 'Ship'],
+    medium: ['Tree', 'Smile', 'Hause', 'Key', 'Hammer'],
+    hard: ['Cake', 'Barbell', 'Envelope', 'Fly agaric', 'Snake']
+  };
+  const updateTemplates = (difficulty) => {
+    templatesSelector.innerHTML = '';
+    const templates = templatesByDifficulty[difficulty];
+    templates.forEach((template) => {
+      const templatesOption = newElement('option', 'text', {value: `${template}`.toLowerCase()}, `${template}`);
+      templatesSelector.append(templatesOption);
+    });
+  };
 
   const gameFieldAndBtns = newElement('div', 'game-field-and-btns');
 
@@ -32,7 +50,10 @@ function createElements() {
     hard: {rows: 15, columns: 15}
   };
   const currentGameField = createGameField(5, 5);
-  difficultySelector.addEventListener('change', () => {
+  updateTemplates('easy');
+
+  difficultySelector.addEventListener('change', (event) => {
+    updateTemplates(event.target.value);
     const {rows, columns} = gameFieldSizes[difficultySelector.value];
     const existingGameField = document.querySelector('.game-field');
     if (existingGameField) {
@@ -50,7 +71,8 @@ function createElements() {
   const solutionBtn = newElement('button', 'btn', {}, 'Solution');
 
   document.body.append(gameContainer);
-  gameContainer.append(gameTitle, difficultySelector, gameFieldAndBtns);
+  gameContainer.append(gameTitle, selects, gameFieldAndBtns);
+  selects.append(difficultySelector, templatesSelector);
   gameFieldAndBtns.append(currentGameField, btnsContainer);
   btnsContainer.append(randomGameBtn, saveGameBtn, continueGameBtn, resetGameBtn, solutionBtn);
 };
