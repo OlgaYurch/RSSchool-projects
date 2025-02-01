@@ -49,11 +49,7 @@ function createElements() {
     medium: {rows: 10, columns: 10},
     hard: {rows: 15, columns: 15}
   };
-  const currentGameField = createGameField(5, 5);
-  updateTemplates('easy');
-
-  difficultySelector.addEventListener('change', (event) => {
-    updateTemplates(event.target.value);
+  const updateGameField = () => {
     const {rows, columns} = gameFieldSizes[difficultySelector.value];
     const existingGameField = document.querySelector('.game-field');
     if (existingGameField) {
@@ -61,6 +57,14 @@ function createElements() {
     };
     const currentGameField = createGameField(rows, columns);
     gameFieldAndBtns.prepend(currentGameField);
+  };
+
+  const currentGameField = createGameField(5, 5);
+  updateTemplates('easy');
+
+  difficultySelector.addEventListener('change', (event) => {
+    updateTemplates(event.target.value);
+    updateGameField();
   });
 
   const btnsContainer = newElement('div', 'btns-container');
