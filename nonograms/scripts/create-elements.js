@@ -19,13 +19,28 @@ function createElements() {
 
   const difficultySelector = newElement('select', 'text', {id: 'difficulty'});
   const difficulties = ['Easy', 'Medium', 'Hard'];
-  difficulties.forEach((dufficulty) => {
-    const difficultiesOption = newElement('option', 'text', {value: `${dufficulty}`.toLowerCase()}, `${dufficulty}`);
+  difficulties.forEach((difficulty) => {
+    const difficultiesOption = newElement('option', 'text', {value: `${difficulty}`.toLowerCase()}, `${difficulty}`);
     difficultySelector.append(difficultiesOption);
   });
 
   const gameFieldAndBtns = newElement('div', 'game-field-and-btns');
-  const currentGameField = createGameField(5, 5); //переписать в зависимости от выбранной сложности
+
+  const gameFieldSizes = {
+    easy: {rows: 5, columns: 5},
+    medium: {rows: 10, columns: 10},
+    hard: {rows: 15, columns: 15}
+  };
+  const currentGameField = createGameField(5, 5);
+  difficultySelector.addEventListener('change', () => {
+    const {rows, columns} = gameFieldSizes[difficultySelector.value];
+    const existingGameField = document.querySelector('.game-field');
+    if (existingGameField) {
+        existingGameField.remove();
+    };
+    const currentGameField = createGameField(rows, columns);
+    gameFieldAndBtns.prepend(currentGameField);
+  });
 
   const btnsContainer = newElement('div', 'btns-container');
   const randomGameBtn = newElement('button', 'btn', {}, 'Random Game');
