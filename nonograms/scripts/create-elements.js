@@ -1,3 +1,4 @@
+import { cellSelection } from "./main.js";
 import { newElement } from "./new-element.js";
 
 function createGameField(rows, columns) {
@@ -69,6 +70,7 @@ function createElements() {
   difficultySelector.addEventListener('change', (event) => {
     updateTemplates(event.target.value);
     updateGameField();
+    cellSelection();
   });
 
   const btnsContainer = newElement('div', 'btns-container');
