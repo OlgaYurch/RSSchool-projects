@@ -69,9 +69,7 @@ body {
 .game-field {
   display: flex;
   flex-direction: column;
-  border: 1px solid #000000;
-  border-left: 2px solid #000000;
-  border-top: 2px solid #000000;
+  border: 2px solid #000000;
 }
 .row {
   display: flex;
@@ -85,11 +83,48 @@ body {
   align-items: center;
   justify-content: center;
 }
-.row:nth-child(5n) {
+.row:nth-child(6),
+.row:nth-child(11) {
   border-bottom: 2px solid #000000;
 }
-.cell:nth-child(5n) {
+.cell:nth-child(6),
+.cell:nth-child(11) {
+  border-right: 3px solid #000000;
+}
+.col-cell-hint {
+  min-width: 25px;
+  height: 51px;
+  border: 1px solid #000000;
+  background: #e2e2e2;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  border-top: 2px solid #000000;
+  border-bottom: 2px solid #000000;
+}
+.row-cell-hint {
+  height: 25px;
+  width: 51px;
+  border: 1px solid #000000;
+  background: #e2e2e2;
+  display: flex;
+  align-items: center;
+  justify-content: right;
   border-right: 2px solid #000000;
+}
+.row-cell-hint:nth-child(6),
+.row-cell-hint:nth-child(11) {
+  border-bottom: 2px solid #000000;
+}
+.col-cell-hint:nth-child(6),
+.col-cell-hint:nth-child(11) {
+  border-right: 2px solid #000000;
+}
+.empty-cell {
+  width: 50px;
+  height: 49px;
+  border-right: 2px solid #000000;
+  border-bottom: 1px solid #000000;
 }
 .btns-container {
   display: flex;

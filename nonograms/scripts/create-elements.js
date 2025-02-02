@@ -3,8 +3,20 @@ import { newElement } from "./new-element.js";
 
 function createGameField(rows, columns) {
   const gameField = newElement('div', 'game-field');
+  const columnHints = newElement('div', 'col-cell-hint');
+  const emptyCell = newElement('div', 'empty-cell');
+
+  for (let j = 0; j < columns; j += 1) {
+    const hintsCell = newElement('div', 'col-cell-hint', {'data-column': j});
+    columnHints.append(hintsCell);
+  };
+  columnHints.prepend(emptyCell);
+  gameField.append(columnHints);
+
   for (let i = 0; i < rows; i += 1) {
     const row = newElement('div', 'row');
+    const rowHints = newElement('div', 'row-cell-hint', {'data-row': i});
+    row.append(rowHints);
     for (let j = 0; j < columns; j += 1) {
       const cell = newElement('div', 'cell', {'data-row': i, 'data-column': j});
       row.append(cell);
