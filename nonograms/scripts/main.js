@@ -3,6 +3,8 @@ import { newElement } from "./new-element.js";
 
 createElements();
 
+const root = document.querySelector(':root');
+
 const soundsImage = document.querySelector('#sound-img');
 soundsImage.addEventListener('click', function() {
   if (soundsImage.src.includes('sound-off3.png')) {
@@ -14,10 +16,15 @@ soundsImage.addEventListener('click', function() {
 
 const changeThemeImage = document.querySelector('#theme-img');
 changeThemeImage.addEventListener('click', function() {
+  root.classList.toggle('dark');
   if (changeThemeImage.src.includes('sun-black.png')) {
     changeThemeImage.src = 'assets/images/moon-black.png';
+    changeThemeImage.style.filter = 'invert(100%)';
+    soundsImage.style.filter = 'invert(100%)';
   } else {
     changeThemeImage.src = 'assets/images/sun-black.png';
+    changeThemeImage.style.filter = 'none';
+    soundsImage.style.filter = 'none';
   }
 });
 
@@ -49,6 +56,7 @@ function cellSelection() {
       if(newCell.textContent === '') {
         newCell.textContent = 'X';
         newCell.style.backgroundColor = '#ffffff';
+        newCell.style.color = '#000000';
       } else {
         newCell.textContent = '';
       };

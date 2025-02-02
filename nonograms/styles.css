@@ -1,3 +1,8 @@
+:root {
+  --main: #fdfdfdcc;
+  --main-rgb: rgba(253, 253, 253, 0.8);
+  color-scheme: light;
+}
 @font-face {
   font-family: GaijinShodo;
   src: url(assets/fonts/GaijinShodo.woff) format("woff");
@@ -11,7 +16,7 @@
   padding: 0;
   box-sizing: border-box;
   font-family: GaijinShodo;
-  transition: 0.5s;
+  transition: 0.3s;
 }
 html {
   scroll-behavior: smooth;
@@ -25,7 +30,7 @@ body {
 .game-container {
   margin: 0 auto;
   padding: 1%;
-  background: rgba(253, 253, 253, 0.8);
+  background: var(--main);
   width: 95%;
   border-radius: 10px;
   display: flex;
@@ -35,7 +40,6 @@ body {
 }
 .game-title {
   font-size: 32px;
-  color: #000000;
 }
 .text {
   font-size: 22px;
@@ -137,7 +141,6 @@ body {
 .btn {
   padding: 5px;
   background: #808080;
-  color: #000000;
   font-size: 20px;
   border-radius: 10px;
   min-width: 180px;
@@ -148,6 +151,11 @@ body {
 }
 .result-item {
   padding: 1px;
+}
+.dark {
+  --main: #202020cc;
+  --main-rgb: rgba(32, 32, 32, 0.8);
+  color-scheme: dark;
 }
 
 @media screen and (max-width: 800px) {
@@ -177,7 +185,7 @@ body {
     cursor: pointer;
   }
   .btn:hover {
-    background: #ffffff;
+    background: #5e5e5e;
     scale: 105%;
     font-weight: bold;
     cursor: pointer;
