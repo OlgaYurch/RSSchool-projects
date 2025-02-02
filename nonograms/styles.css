@@ -11,6 +11,7 @@
   padding: 0;
   box-sizing: border-box;
   font-family: GaijinShodo;
+  transition: 0.5s;
 }
 html {
   scroll-behavior: smooth;
@@ -147,6 +148,17 @@ body {
 }
 .result-item {
   padding: 1px;
+}
+
+@media screen and (max-width: 800px) {
+  .game-field-and-btns {
+    flex-wrap: wrap;
+    width: 90%;
+  }
+  .btns-container {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
 }
 
 @media (hover:hover) {
