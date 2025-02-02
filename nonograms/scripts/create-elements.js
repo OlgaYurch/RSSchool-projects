@@ -33,7 +33,7 @@ function createElements() {
   const templatesByDifficulty = {
     easy: ['Cat', 'Cross', 'Heart', 'Square', 'Ship'],
     medium: ['Tree', 'Smile', 'Hause', 'Key', 'Hammer'],
-    hard: ['Cake', 'Barbell', 'Envelope', 'Fly agaric', 'Snake']
+    hard: ['Cake', 'Barbell', 'Envelope', 'Octopus', 'Snake']
   };
   const updateTemplates = (difficulty) => {
     templatesSelector.innerHTML = '';
