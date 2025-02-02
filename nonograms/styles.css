@@ -35,7 +35,7 @@ body {
 .text {
   font-size: 22px;
 }
-.sound-img {
+.img {
   width: 25px;
   height: 25px;
 }
@@ -92,11 +92,11 @@ body {
 }
 
 @media (hover:hover) {
-  .sound-img:hover {
+  .img:hover {
     cursor: pointer;
     scale: 115%;
   }
-  .sound-img:active {
+  .img:active {
     cursor: pointer;
     scale: 100%;
   }

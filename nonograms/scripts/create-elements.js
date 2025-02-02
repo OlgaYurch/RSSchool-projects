@@ -19,7 +19,9 @@ function createElements() {
 
   const selects = newElement('div', 'selects');
 
-  const sounds = newElement('img', 'sound-img', {src: 'assets/images/sound-off3.png', alt: 'Sound On/Off'});
+  const changeTheme = newElement('img', 'img', {src: 'assets/images/sun-black.png', alt: 'Change Theme Button', id: 'theme-img'});
+
+  const sounds = newElement('img', 'img', {src: 'assets/images/sound-off3.png', alt: 'Sound On/Off Button', id: 'sound-img'});
 
   const difficultySelector = newElement('select', 'select text', {id: 'difficulty'});
   const difficulties = ['Easy', 'Medium', 'Hard'];
@@ -78,7 +80,7 @@ function createElements() {
 
   document.body.append(gameContainer);
   gameContainer.append(gameTitle, selects, gameFieldAndBtns);
-  selects.append(sounds, difficultySelector, templatesSelector);
+  selects.append(difficultySelector, templatesSelector, sounds, changeTheme);
   gameFieldAndBtns.append(currentGameField, btnsContainer);
   btnsContainer.append(randomGameBtn, saveGameBtn, continueGameBtn, resetGameBtn, solutionBtn);
 };
