@@ -23,11 +23,18 @@ changeThemeImage.addEventListener('click', function() {
 
 function cellSelection() {
   const cells = document.querySelectorAll('.cell');
-  console.log(cells);
+  const audio = new Audio('assets/sounds/nazhatie-knopki.mp3');
+  function audioClick() {
+    if (soundsImage.src.includes('sound-on3.png')) {
+      audio.currentTime = 0;
+      audio.play();
+    };
+  };
   cells.forEach((cell) => {
     const newCell = newElement('div', 'cell');
 
     newCell.addEventListener('click', (event) => {
+      audioClick();
       if(event.button === 0) {
         if(newCell.style.backgroundColor === 'rgb(0, 0, 0)') {
           newCell.style.backgroundColor = '#ffffff';
@@ -38,6 +45,7 @@ function cellSelection() {
     });
     newCell.addEventListener('contextmenu', (event) => {
       event.preventDefault();
+      audioClick();
       if(newCell.textContent === '') {
         newCell.textContent = 'X';
         newCell.style.backgroundColor = '#ffffff';
