@@ -78,11 +78,26 @@ function createElements() {
   const resetGameBtn = newElement('button', 'btn', {}, 'Reset Game');
   const solutionBtn = newElement('button', 'btn', {}, 'Solution');
 
+  const resultsContainer = newElement('div', 'results-container');
+  const resultsContainerTitle = newElement('h2', 'text-small', {}, 'High score table');
+  const resultsList = newElement('ul', 'results-list');
+  //временная таблица (для проверки правильности кода), заменить на извлеченную из Local Storage
+  const temporaryResults = [
+    { templateName: "Cat", difficulty: "Easy", time: "50 seconds" },
+    { templateName: "Octopus", difficulty: "Hard", time: "300 seconds" },
+    { templateName: "Hammer", difficulty: "Medium", time: "150 seconds" }
+  ];
+  temporaryResults.forEach((result) => {
+    const resultItem = newElement('li', 'result-item text-item', {}, `Template: ${result.templateName}. Difficulty: ${result.difficulty}. Time: ${result.time}`);
+    resultsList.appendChild(resultItem);
+  });
+
   document.body.append(gameContainer);
-  gameContainer.append(gameTitle, selects, gameFieldAndBtns);
+  gameContainer.append(gameTitle, selects, gameFieldAndBtns, resultsContainer);
   selects.append(difficultySelector, templatesSelector, sounds, changeTheme);
   gameFieldAndBtns.append(currentGameField, btnsContainer);
   btnsContainer.append(randomGameBtn, saveGameBtn, continueGameBtn, resetGameBtn, solutionBtn);
+  resultsContainer.append(resultsContainerTitle, resultsList);
 };
 
 export {createElements};

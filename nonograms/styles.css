@@ -2,6 +2,10 @@
   font-family: GaijinShodo;
   src: url(assets/fonts/GaijinShodo.woff) format("woff");
 }
+@font-face {
+  font-family: Stickrice;
+  src: url(assets/fonts/Stickrice.woff) format("woff");
+}
 * {
   margin: 0;
   padding: 0;
@@ -34,6 +38,14 @@ body {
 }
 .text {
   font-size: 22px;
+}
+.text-small {
+  font-size: 18px;
+}
+.text-item {
+  font-family: Stickrice;
+  font-size: 18px;
+  letter-spacing: 0.05em;
 }
 .img {
   width: 25px;
@@ -89,6 +101,13 @@ body {
   font-size: 20px;
   border-radius: 10px;
   min-width: 180px;
+}
+.results-list {
+  list-style-type: decimal;
+  padding-left: 20px;
+}
+.result-item {
+  padding: 1px;
 }
 
 @media (hover:hover) {
