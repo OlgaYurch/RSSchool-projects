@@ -3,7 +3,7 @@ import { newElement } from "./new-element.js";
 
 function createGameField(rows, columns) {
   const gameField = newElement('div', 'game-field');
-  const columnHints = newElement('div', 'col-cell-hint');
+  const columnHints = newElement('div', 'column-hints');
   const emptyCell = newElement('div', 'empty-cell');
 
   for (let j = 0; j < columns; j += 1) {

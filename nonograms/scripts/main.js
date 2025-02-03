@@ -1,5 +1,6 @@
 import { createElements } from "./create-elements.js";
 import { newElement } from "./new-element.js";
+import { addHints } from "./add-hints.js";
 
 createElements();
 
@@ -65,5 +66,12 @@ function cellSelection() {
   });
 };
 cellSelection();
+
+addHints('cat');
+const templateSelector = document.querySelector('#templates');
+templateSelector.addEventListener('change', (event) => {
+  const currentTemplate = event.target.value;
+  addHints(currentTemplate);
+});
 
 export {cellSelection};
