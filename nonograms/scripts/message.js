@@ -1,8 +1,8 @@
 const criteriaForEvaluation = `
-Score for the task: 125/250 points.
-1. Basic scope +45/80
+Score for the task: 140/250 points.
+1. Basic scope +60/80
   + layout, design, responsive UI: +20/20
-  +/- at the beginning state of the game, the frame has size 5x5. The sequence of numbers is logically arranged and help the player solve the nonogram: +5/20
+  + at the beginning state of the game, the frame has size 5x5. The sequence of numbers is logically arranged and help the player solve the nonogram: +20/20
   + cells and clues are divided by dividers as described in Basic block: +5/5
   + when user clicks on cells using mouse left-click - it should be mark as dark. When user click on dark cell - it should be mark as empty (white) cell: +15/15
   - the game should end when the player reveals all black cells correctly and related message is displayed at the end of the game: +0/20
