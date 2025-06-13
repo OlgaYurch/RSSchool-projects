@@ -56,4 +56,7 @@
     cursor: pointer;
     color: var(--color-gold);
   }
+  .logo:hover {
+    filter: brightness(0) saturate(100%) invert(57%) sepia(25%) saturate(492%) hue-rotate(356deg) brightness(91%) contrast(81%);
+  }
 }
