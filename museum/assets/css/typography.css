@@ -13,6 +13,15 @@
   font-display: auto;
 }
 
+.light {
+  color: var(--color-light);
+}
+.dark {
+  color: var(--color-dark);
+}
+.gold {
+  color: var(--color-gold);
+}
 .title {
   font-family: var(--secons-font);
   font-size: 28px;
@@ -22,34 +31,19 @@
   text-transform: uppercase;
   color: var(--color-light);
 }
-.nav-link {
+.link {
+  text-decoration: none;
+}
+.text200-link {
   font-family: var(--first-font);
   font-size: 22px;
   font-weight: 200;
   line-height: 100%;
   letter-spacing: 2px;
-  color: var(--color-light);
-  text-decoration: none;
-}
-.active {
-  color: var(--color-gold-dark);
-}
-.link,
-.text {
-  font-family: var(--first-font);
-  font-size: 22px;
-  font-weight: 200;
-  letter-spacing: 2px;
-  color: var(--color-light);
-  text-decoration: none;
 }
 
 
 @media (hover:hover) {
-  .nav-link:hover {
-    cursor: pointer;
-    color: var(--color-gold);
-  }
   .link:hover {
     cursor: pointer;
     color: var(--color-gold);
