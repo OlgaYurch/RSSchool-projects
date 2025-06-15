@@ -70,21 +70,8 @@
   height: 3px;
   color: var(--color-gray);
 }
-.link,
-.text {
-  font-family: var(--first-font);
-  font-size: 22px;
-  font-weight: 200;
-  letter-spacing: 2px;
-  color: var(--color-light);
-  text-decoration: none;
-}
 
 @media (hover:hover) {
-  .link:hover {
-    cursor: pointer;
-    color: var(--color-gold);
-  }
   .social-img:hover {
     filter: brightness(0) saturate(100%) invert(57%) sepia(25%) saturate(492%) hue-rotate(356deg) brightness(91%) contrast(81%);
   }
