@@ -1,0 +1,62 @@
+/* ---Welcome Section--- */
+.welcome-section {
+  display: flex;
+  width: 100%;
+  background: linear-gradient(90deg, #000 35%, rgba(0, 0, 0, 0.7) 45%, rgba(0,0,0,0) 55%), 
+              url(../../assets/img/welcome0.jpg) no-repeat top right / 69%;
+  flex-direction: column;
+  gap: 152px;
+}
+.welcom-text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 75px;
+  margin-top: 150px;
+}
+.welcom-title-info {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.controls {
+  width: 600px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 74px;
+  gap: 55px;
+  align-self: flex-end;
+  justify-self: end;
+}
+.slides-num {
+  display: flex;
+  gap: 10px;
+}
+.slides-num-line {
+  width: 6px;
+  height: 40px;
+  border: 0;
+}
+.slides-switchers {
+  display: flex;
+  gap: 25px;
+}
+.slides-switcher {
+  appearance: none;
+  width: 16px;
+  height: 16px;
+}
+.slides-switcher:checked {
+  background: var(--color-gold-light);
+}
+.arrows {
+  width: 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (hover:hover) {
+  .slides-switcher:hover {
+    cursor: pointer;
+  }
+}

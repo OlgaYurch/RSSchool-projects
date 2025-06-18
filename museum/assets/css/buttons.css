@@ -1,0 +1,24 @@
+.btn-welcome {
+  width: 360px;
+  height: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+}
+.arrow {
+  width: 30px;
+  height: 8px;
+  background: url(../img/arrow.png);
+  border: none;
+}
+.arrow-left {
+  transform: rotate(180deg);
+}
+
+@media (hover:hover) {
+  .arrow:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(57%) sepia(25%) saturate(492%) hue-rotate(356deg) brightness(91%) contrast(81%);
+  }
+}

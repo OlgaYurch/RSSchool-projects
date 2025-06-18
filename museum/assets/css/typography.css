@@ -30,6 +30,13 @@
   letter-spacing: 5px;
   text-transform: uppercase;
 }
+.section-title {
+  font-family: var(--second-font);
+  font-weight: 400;
+  font-size: 80px;
+  line-height: 90px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
 }
 .link {
   text-decoration: none;
@@ -40,6 +47,27 @@
   font-weight: 200;
   line-height: 100%;
   letter-spacing: 2px;
+}
+.text300-link {
+  font-family: var(--first-font);
+  font-size: 22px;
+  font-weight: 300;
+  line-height: 100%;
+  letter-spacing: 2px;
+}
+.text300-xl {
+  font-family: var(--first-font);
+  font-weight: 300;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 2px;
+}
+.text400 {
+  font-family: var(--first-font);
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 40px;
+  text-transform: uppercase;
 }
 
 
