@@ -46,6 +46,12 @@
   letter-spacing: 5px;
   text-transform: uppercase;
 }
+.block-title {
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 100%;
+}
 .link {
   text-decoration: none;
 }

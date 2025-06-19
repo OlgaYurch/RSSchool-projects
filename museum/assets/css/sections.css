@@ -137,6 +137,38 @@
   z-index: 3;
 }
 
+/* ---Contacts Section--- */
+.contacts-section {
+  padding: 75px 0 74px;
+  display: flex;
+  flex-direction: column;
+  gap: 75px;
+}
+.contacts-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.contacts-info {
+  display: flex;
+  justify-content: space-between;
+}
+.contacts-texts {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+}
+.contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.contacts-map {
+  width: 960px;
+  height: 620px;
+}
+
+
 @media (hover:hover) {
   .slides-switcher:hover {
     cursor: pointer;
