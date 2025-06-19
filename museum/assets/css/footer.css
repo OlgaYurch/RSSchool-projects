@@ -1,7 +1,6 @@
 .footer {
   display: flex;
   width: 100%;
-  background-color: var(--color-bg-dark);
   align-items: center;
 }
 .info-block,
@@ -55,7 +54,6 @@
 .social-link {
   width: 34px;
   height: 34px;
-  background: var(--color-bg-dark);
   rotate: 45deg;
   display: flex;
   align-items: center;
