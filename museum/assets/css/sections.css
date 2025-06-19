@@ -55,6 +55,42 @@
   justify-content: space-between;
 }
 
+/* ---Virtual Tour Section--- */
+.virtual-tour-section {
+  padding: 75px 0;
+}
+.tour-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding-bottom: 75px;
+}
+.tour-section-title-underline {
+  height: 3px;
+  border: none;
+}
+.tour-cards {
+  display: flex;
+  flex-wrap: wrap;
+  row-gap: 75px;
+  column-gap: 60px;
+}
+.tour-card {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.tour-text-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.tour-card-line {
+  width: 300px;
+  height: 2px;
+  border: none;
+}
+
 @media (hover:hover) {
   .slides-switcher:hover {
     cursor: pointer;
