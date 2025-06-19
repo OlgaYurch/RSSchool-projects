@@ -66,7 +66,7 @@
   gap: 25px;
   padding-bottom: 75px;
 }
-.tour-section-title-underline {
+.section-title-underline {
   height: 3px;
   border: none;
 }
@@ -90,6 +90,51 @@
   width: 300px;
   height: 2px;
   border: none;
+}
+
+/* ---Picture Explore Section--- */
+.explore-section {
+  padding: 75px 0;
+  display: flex;
+  gap: 60px;
+}
+.explore-info-block {
+  display: flex;
+  flex-direction: column;
+  gap: 75px;
+  width: calc(50% - 60px);
+}
+.explore-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.explore-texts {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.swipe-container {
+  width: 720px;
+  height: 700px;
+  position: relative;
+}
+.swipe-img-after,
+.swipe-img-before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+}
+.swipe-img-after {
+  width: calc(720px - 280px);
+  z-index: 2;
+}
+.swipe-line {
+  position: absolute;
+  top: 0;
+  left: calc(720px - 300px);
+  z-index: 3;
 }
 
 @media (hover:hover) {
