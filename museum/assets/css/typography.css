@@ -1,15 +1,15 @@
 @import url(variables.css);
 
 @font-face {
-  font-family: var(--first-font);
-  src: url(../assets/fonts/Roboto.woff) format('woff'),
-      url(../assets/fonts/Roboto.ttf) format('ttf');
+  font-family: 'Roboto';
+  src: url(../fonts/Roboto.woff) format('woff'),
+      url(../fonts/Roboto.ttf) format('ttf');
   font-display: auto;
 }
 @font-face {
-  font-family: var(--second-font);
-  src: url(../assets/fonts/Forum.woff) format('woff'),
-      url(../assets/fonts/Forum.ttf) format('ttf');
+  font-family: 'Forum';
+  src: url(../fonts/Forum.woff) format('woff'),
+      url(../fonts/Forum.ttf) format('ttf');
   font-display: auto;
 }
 
@@ -23,7 +23,7 @@
   color: var(--color-gold);
 }
 .main-title {
-  font-family: var(--second-font);
+  font-family: 'Forum';
   font-size: 28px;
   font-weight: 400;
   line-height: 100%;
@@ -31,7 +31,7 @@
   text-transform: uppercase;
 }
 .section-title {
-  font-family: var(--second-font);
+  font-family: 'Forum';
   font-weight: 400;
   font-size: 80px;
   line-height: 90px;
@@ -42,28 +42,28 @@
   text-decoration: none;
 }
 .text200-link {
-  font-family: var(--first-font);
+  font-family: 'Roboto';
   font-size: 22px;
   font-weight: 200;
   line-height: 100%;
   letter-spacing: 2px;
 }
 .text300-link {
-  font-family: var(--first-font);
+  font-family: 'Roboto';
   font-size: 22px;
   font-weight: 300;
   line-height: 100%;
   letter-spacing: 2px;
 }
 .text300-xl {
-  font-family: var(--first-font);
+  font-family: 'Roboto';
   font-weight: 300;
   font-size: 28px;
   line-height: 100%;
   letter-spacing: 2px;
 }
 .text400 {
-  font-family: var(--first-font);
+  font-family: 'Roboto';
   font-weight: 400;
   font-size: 22px;
   line-height: 40px;
