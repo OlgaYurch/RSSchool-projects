@@ -1,3 +1,13 @@
+.section-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+.section-title-underline {
+  height: 3px;
+  border: none;
+}
+
 /* ---Welcome Section--- */
 .welcome-section {
   display: flex;
@@ -12,11 +22,6 @@
   flex-direction: column;
   gap: 75px;
   margin-top: 150px;
-}
-.welcom-title-info {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
 }
 .controls {
   width: 600px;
@@ -59,16 +64,9 @@
 /* ---Virtual Tour Section--- */
 .virtual-tour-section {
   padding: 75px 0;
-}
-.tour-title-block {
   display: flex;
   flex-direction: column;
-  gap: 25px;
-  padding-bottom: 75px;
-}
-.section-title-underline {
-  height: 3px;
-  border: none;
+  gap: 75px;
 }
 .tour-cards {
   display: flex;
@@ -104,11 +102,6 @@
   gap: 75px;
   width: calc(50% - 60px);
 }
-.explore-title-block {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
-}
 .explore-texts {
   display: flex;
   flex-direction: column;
@@ -143,11 +136,6 @@
   display: flex;
   flex-direction: column;
   gap: 75px;
-}
-.contacts-title-block {
-  display: flex;
-  flex-direction: column;
-  gap: 25px;
 }
 .contacts-info {
   display: flex;
