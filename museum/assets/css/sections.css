@@ -240,6 +240,10 @@
   .slides-switcher:hover {
     cursor: pointer;
   }
+  .swipe-line:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(57%) sepia(25%) saturate(492%) hue-rotate(356deg) brightness(91%) contrast(81%);
+  }
   .tickets-type-item input:hover,
   .tickets-type-item label:hover {
     cursor: pointer;
