@@ -130,6 +130,48 @@
   z-index: 3;
 }
 
+/* ---Art Gallery Section--- */
+.gallery-section {
+  display: flex;
+  flex-direction: column;
+  gap: 75px;
+  padding: 75px 0 0;
+}
+.gallery-container {
+  display: flex;
+  flex-direction: column;
+  height: calc(2200px - 240px);
+  overflow: hidden;
+  position: relative;
+}
+.gallery-images {
+  display: flex;
+  gap: 36px;
+  position: relative;
+}
+.gallery-column {
+  max-width: 33%;
+}
+.col-left,
+.col-right {
+  padding-top: 50px;;
+}
+.gallery-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 24px;
+  break-inside: avoid;
+}
+.gallery-gradient {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 360px;
+  background: linear-gradient(180deg, rgba(0,0,0,0) 0%, var(--color-dark) 100%);
+}
+
 /* ---Tickets Section---*/
 .tickets-section {
   padding: 75px 0;
