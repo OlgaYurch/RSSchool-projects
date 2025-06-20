@@ -156,8 +156,57 @@
       <section class="section" id="gallery">
         <div class="container"></div>
       </section>
-      <section class="section" id="tickets">
-        <div class="container"></div>
+      <section class="section bg-light" id="tickets">
+        <div class="container tickets-section">
+          <div class="section-title-block">
+            <h2 class="section-title gold">Buy tickets</h2>
+            <hr class="section-title-underline bg-red">
+          </div>
+          <div class="tickets-info-block">
+            <div class="tickets-parameters">
+              <div class="tickets-type-list">
+                <h4 class="block-title700">Ticket type</h4>
+                <div class="tickets-type-items">
+                  <div class="tickets-type-item">
+                    <input type="radio" name="tickets-type" id="permanent" checked>
+                    <label for="permanent" class="text300">Permanent exhibition</label>
+                  </div>
+                  <div class="tickets-type-item">
+                    <input type="radio" name="tickets-type" id="temporary">
+                    <label for="temporary" class="text300">Temporary exhibition</label>
+                  </div>
+                  <div class="tickets-type-item">
+                    <input type="radio" name="tickets-type" id="combined">
+                    <label for="combined" class="text300">Combined Admission</label>
+                  </div>
+                </div>
+              </div>
+              <div class="tickets-amount">
+                <h4 class="block-title700">Amount</h4>
+                <div class="tickets-amount-items">
+                  <div class="tickets-amount-item">
+                    <label for="basic-ticket" class="text300">Basic 18&plus;</label>
+                    <div class="input-number-block">
+                      <button class="btn-input-number btn-input-number-down text400-l dark js-input-number-basic-down">&minus;</button>
+                      <input type="number" name="basic-ticket" id="basic-ticket" value="1" min="0" class="text300">
+                      <button class="btn-input-number btn-input-number-up text400-l dark js-input-number-basic-up">&plus;</button>
+                    </div>
+                  </div>
+                  <div class="tickets-amount-item">
+                    <label for="senior-ticket" class="text300">Senior 65&plus;</label>
+                    <div class="input-number-block">
+                      <button class="btn-input-number btn-input-number-down text400-l dark js-input-number-senior-down">&minus;</button>
+                      <input type="number" name="senior-ticket" id="senior-ticket" value="1" min="0" class="text300">
+                      <button class="btn-input-number btn-input-number-up text400-l dark js-input-number-senior-up">&plus;</button>
+                    </div>
+                  </div>
+                </div>
+                <p class="block-title700-l">Total €<span class="js-total-cost">220</span></p>
+              </div>
+            </div>
+            <button class="btn-tickets bg-dark text300-link light">Buy Now</button>
+          </div>
+        </div>
       </section>
       <section class="section bg-light" id="contacts">
         <div class="container contacts-section">
@@ -167,7 +216,7 @@
           </div>
           <div class="contacts-info">
             <div class="contacts-texts">
-              <h4 class="block-title">Palais Royal <br>Musee du Louvre</h4>
+              <h4 class="block-title500">Palais Royal <br>Musee du Louvre</h4>
               <div class="contacts">
                 <p class="text300-l dark">address: 75001 Paris, France</p>
                 <a href="tel:+330140205050" class="link text300-l dark">phone: +33(0) 1 40 20 50 50</a>

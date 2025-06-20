@@ -46,11 +46,24 @@
   letter-spacing: 5px;
   text-transform: uppercase;
 }
-.block-title {
+.block-title500 {
   font-family: 'Roboto';
   font-weight: 500;
   font-size: 28px;
   line-height: 100%;
+}
+.block-title700 {
+  font-family: 'Roboto';
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 100%;
+}
+.block-title700-l {
+  font-family: 'Roboto';
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 1.65px;
 }
 .link {
   text-decoration: none;
@@ -75,6 +88,12 @@
   line-height: 100%;
   letter-spacing: 2px;
 }
+.text300 {
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 22px;
+  line-height: 100%;
+}
 .text300-l {
   font-family: 'Roboto';
   font-weight: 300;
@@ -94,6 +113,12 @@
   font-size: 22px;
   line-height: 40px;
   text-transform: uppercase;
+}
+.text400-l {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 32px;
+  line-height: 100%;
 }
 
 

@@ -6,6 +6,16 @@
   align-items: center;
   border-radius: 10px;
 }
+.btn-tickets {
+  width: 175px;
+  height: 50px;
+  border-radius: 2px;
+  align-self: flex-end;
+}
+.btn-input-number {
+  border: none;
+  background: none;
+}
 .arrow {
   width: 30px;
   height: 8px;
@@ -17,6 +27,14 @@
 }
 
 @media (hover:hover) {
+  .btn-tickets:hover {
+    cursor: pointer;
+    color: var(--color-gold);
+  }
+  .btn-input-number:hover {
+    cursor: pointer;
+    color: var(--color-gold);
+  }
   .arrow:hover {
     cursor: pointer;
     filter: brightness(0) saturate(100%) invert(57%) sepia(25%) saturate(492%) hue-rotate(356deg) brightness(91%) contrast(81%);
