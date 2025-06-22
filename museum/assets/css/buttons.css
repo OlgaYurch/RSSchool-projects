@@ -25,6 +25,68 @@
 .arrow-left {
   transform: rotate(180deg);
 }
+.video-play-center {
+  position: absolute;
+  top: 30%;
+  left: 43%;
+  z-index: 2;
+  width: 220px;
+  height: 220px;
+  border: 7px solid var(--color-light);
+  border-radius: 100%;
+  background-image: url(../svg/play.svg);
+  background-repeat: no-repeat;
+  background-position: 60% 50%;
+  background-color: transparent;
+  background-size: 92px 120px;
+  filter: brightness(0) saturate(100%) invert(99%) sepia(100%) saturate(2%) hue-rotate(9deg) brightness(104%) contrast(101%);
+}
+.video-play-controls {
+  width: 23px;
+  height: 31px;
+  background-image: url(../svg/play.svg);
+  background-color: transparent;
+  border: none;
+}
+.video-volume {
+  width: 38px;
+  height: 31px;
+  background-image: url(../svg/volume-on.svg);
+  background-color: transparent;
+  border: none;
+}
+.video-fullscreen {
+  width: 35px;
+  height: 35px;
+  background-image: url(../svg/fullscreen.svg);
+  background-color: transparent;
+  border: none;
+}
+.video-preview-play {
+  position: absolute;
+  top: 40%;
+  left: 43%;
+  z-index: 2;
+  background-image: url(../svg/play.svg);
+  background-repeat: no-repeat;
+  background-position: 55% 50%;
+  background-color: rgba(33, 33, 33, 0.8);
+  background-size: 18px 20px;
+  width: 68px;
+  height: 48px;
+  border: none;
+  border-radius: 20%;
+
+}
+.double-arrow {
+  width: 10px;
+  height: 12px;
+  border: none;
+  background: url(../img/double-arrow.png);
+}
+.double-arrow-left {
+  transform: rotate(180deg);
+}
 
 @media (hover:hover) {
   .btn-tickets:hover {
@@ -38,5 +100,23 @@
   .arrow:hover {
     cursor: pointer;
     filter: brightness(0) saturate(100%) invert(57%) sepia(25%) saturate(492%) hue-rotate(356deg) brightness(91%) contrast(81%);
+  }
+  .double-arrow:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(9%) sepia(40%) saturate(6704%) hue-rotate(352deg) brightness(105%) contrast(103%);
+  }
+  .video-play-center:hover {
+    cursor: pointer;
+    transform: scale(105%);
+  }
+  .video-play-controls:hover,
+  .video-volume:hover,
+  .video-fullscreen:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(63%) sepia(13%) saturate(11%) hue-rotate(316deg) brightness(94%) contrast(94%);
+  }
+  .video-preview-play:hover {
+    cursor: pointer;
+    background-color: var(--color-red);
   }
 }

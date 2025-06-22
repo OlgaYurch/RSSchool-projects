@@ -120,6 +120,12 @@
   font-size: 32px;
   line-height: 100%;
 }
+.text400-s {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 38.5px;
+}
 
 
 @media (hover:hover) {

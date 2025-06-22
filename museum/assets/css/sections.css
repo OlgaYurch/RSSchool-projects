@@ -130,6 +130,127 @@
   z-index: 3;
 }
 
+/* ---Video Journey Section--- */
+.video-section {
+  padding: 75px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 75px;
+}
+.video-section-title-block {
+  display: flex;
+  gap: 115px;
+}
+.video-section-title {
+  min-width: 607px;
+}
+.video-slider-container {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.main-video {
+  position: relative;
+}
+.main-video video {
+  width: 100%;
+  border: none;
+}
+.video-controls {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 85px;
+  display: flex;
+  gap: 50px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 25px 0 30px;
+}
+.video-time-progress {
+  width: 929px;
+  appearance: none;
+  height: 8px;
+  background: linear-gradient(to right, var(--color-red) 53%, var(--color-gray-lightest) 53%);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.video-volume-progress {
+  width: 155px;
+  appearance: none;
+  height: 8px;
+  background: linear-gradient(to right, var(--color-red) 43%, var(--color-gray-lightest) 43%);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+}
+.video-controls input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 15px;
+  height: 15px;
+  background: var(--color-light);
+  border-radius: 50%;
+  border: none;
+}
+.video-preview-container {
+  display: flex;
+  gap: 42px;
+  overflow: hidden;
+}
+.video-preview-item {
+  width: 452px;
+  height: 254px;
+  position: relative;
+}
+.video-preview-item video {
+  width: 452px;
+  height: 254px;
+}
+.video-preview-title-block {
+  position: absolute;
+  top: 15px;
+  left: 10px;
+  width: 406px;
+  display: flex;
+}
+.video-preview-icon {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 100%;
+  background: url(../img/welcome0.jpg) no-repeat center / cover;
+}
+.video-preview-title-block p {
+  margin-left: 10px;
+  margin-right: 23px;
+}
+.video-preview-more-options {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  justify-content: center;
+}
+.video-preview-more-options span {
+  width: 4px;
+  height: 4px;
+  border-radius: 100%;
+}
+.video-controls-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+.video-slider-switcher {
+  appearance: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 100%;
+  background-color: var(--color-gray-medium);
+}
+.video-slider-switcher:checked {
+  background-color: var(--color-gray-darkest);
+}
+
 /* ---Art Gallery Section--- */
 .gallery-section {
   display: flex;
@@ -290,5 +411,16 @@
   .tickets-type-item label:hover {
     cursor: pointer;
     color: var(--color-gold);
+  }
+  .video-slider-switcher:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(9%) sepia(40%) saturate(6704%) hue-rotate(352deg) brightness(105%) contrast(103%);
+  }
+  .video-time-progress:hover,
+  .video-volume-progress:hover {
+    cursor: pointer;
+  }
+  .video-controls input[type="range"]::-webkit-slider-thumb:hover {
+    background: var(--color-gray-lightest);
   }
 }

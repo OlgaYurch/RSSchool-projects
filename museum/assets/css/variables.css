@@ -1,10 +1,15 @@
 :root {
   --color-dark: #000000;
   --color-light: #ffffff;
+  --color-gold-light: #D2B183;
   --color-gold: #9d8665;
   --color-gold-dark: #7e6c51;
   --color-red: #710707;
   --color-bg-dark: #030303;
-  --color-gray: #666666;
-  --color-gold-light: #D2B183;
+  --color-gray-darkest: #333333;
+  --color-gray-dark: #666666;
+  --color-gray-medium: #999999;
+  --color-gray-medium-light: #989898;
+  --color-gray-light: #b3b3b3;
+  --color-gray-lightest: #c4c4c4;
 }
