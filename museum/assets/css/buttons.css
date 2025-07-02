@@ -87,6 +87,70 @@
 .double-arrow-left {
   transform: rotate(180deg);
 }
+.btn-entry-ticket-input-down,
+.btn-entry-ticket-input-up {
+  width: 35px;
+  height: 23px;
+  text-align: center;
+  vertical-align: middle;
+  border: none;
+}
+.btn-entry-ticket-input-down {
+  position: absolute;
+  left: 0;
+}
+.btn-entry-ticket-input-up {
+  position: absolute;
+  right: 0;
+}
+.arrow-triangle {
+  width: 100%;
+  height: calc(35px / 2);
+  border: 0.5px solid transparent;
+  background-repeat: no-repeat;
+  background-color: transparent;
+}
+.arrow-triangle-up {
+  background-image: url(../img/arrow-triangle-up.png);
+  background-position: center bottom;
+}
+.arrow-triangle-down {
+  background-image: url(../img/arrow-triangle-down.png);
+  background-position: center top;
+}
+.btn-book-tickets {
+  width: 220px;
+  height: 45px;
+  border: none;
+  margin-top: auto;
+  align-self: flex-end;
+}
+.modal-btn-close {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  width: 25px;
+  height: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.modal-btn-close-line {
+  position: absolute;
+  width: 30px;
+  height: 1px;
+  top: 50%;
+  left: 50%;
+  transform-origin: center;
+}
+.modal-btn-close-line:first-child {
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+.modal-btn-close-line:last-child {
+  transform: translate(-50%, -50%) rotate(-45deg);
+}
+
 
 @media (hover:hover) {
   .btn-tickets:hover {
@@ -118,5 +182,22 @@
   .video-preview-play:hover {
     cursor: pointer;
     background-color: var(--color-red);
+  }
+  .btn-entry-ticket-input-up:hover,
+  .btn-entry-ticket-input-down:hover {
+    cursor: pointer;
+    color: var(--color-gold);
+  }
+  .arrow-triangle:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(9%) sepia(40%) saturate(6704%) hue-rotate(352deg) brightness(105%) contrast(103%);
+  }
+  .btn-book-tickets:hover {
+    cursor: pointer;
+    background: var(--color-gold);
+  }
+  .modal-btn-close:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(9%) sepia(40%) saturate(6704%) hue-rotate(352deg) brightness(105%) contrast(103%);
   }
 }

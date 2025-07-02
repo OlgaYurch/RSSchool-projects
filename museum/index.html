@@ -386,5 +386,146 @@
       </div>
     </div>
   </footer>
+  <dialog class="modal-wrapper bg-light hidden" aria-label="Booking tickets">
+    <div class="modal-title-and-buyer-info">
+      <div class="modal-title-container">
+        <h3 class="modal-title gold">Booking tickets</h3>
+        <div class="modal-subtitle-block">
+          <h4 class="modal-subtitle red">Tour to Louvre</h4>
+          <hr class="section-title-underline bg-red-light">
+        </div>
+      </div>
+      <form id="booking-tickets" class="booking-tickets-form">
+        <div class="booking-tickets-date-input">
+          <label for="modal-date-input" class="modal-subtitle dark-light">Date</label>
+          <input type="date" class="modal-date-input modal-subtitle dark-light" id="modal-date-input">
+          <span class="modal-input-arrow"></span>
+        </div>
+        <div class="booking-tickets-time-input">
+          <label for="modal-time-input" class="modal-subtitle dark-light">Time</label>
+          <input type="time" placeholder="Time" class="modal-time-input modal-subtitle dark-light" id="modal-time-input">
+          <span class="modal-input-arrow"></span>
+        </div>
+        <input type="text" placeholder="Name" class="modal-name-input modal-subtitle dark-light">
+        <input type="email" placeholder="E-mail" class="modal-email-input modal-subtitle dark-light">
+        <input type="tel" placeholder="Phone" class="modal-phone-input modal-subtitle dark-light">
+        <div class="modal-ticket-type-list">
+          <select name="modal-ticket-type" form="booking-tickets" class="modal-ticket-type-select modal-subtitle dark-light">
+            <option selected disabled hidden>Ticket Type</option>
+            <option>Permanent exhibition</option>
+            <option>Temporary exhibition</option>
+            <option>Combined Admission</option>
+          </select>
+        </div>
+        <div class="entry-ticket-block">
+          <div class="entry-ticket-title-block">
+            <p class="entry-ticket-title gold">Entry Ticket</p>
+            <hr class="modal-title-underline bg-red-light">
+          </div>
+          <div class="entry-ticket-items">
+            <div class="entry-ticket-item">
+              <label for="modal-basic-ticket" class="modal-subtitle dark">Basic 18&plus; (20 &euro;)</label>
+              <div class="entry-ticket-input-block">
+                <button class="btn-entry-ticket-input btn-entry-ticket-input-down light bg-dark modal-subtitle" type="button">&minus;</button>
+                <input type="number" name="basic-ticket" id="modal-basic-ticket" value="1" min="0" max="20" class="modal-subtitle dark-light">
+                <button class="btn-entry-ticket-input btn-entry-ticket-input-up light bg-dark modal-subtitle" type="button">&plus;</button>
+              </div>
+            </div>
+            <div class="entry-ticket-item">
+              <label for="modal-senior-ticket" class="modal-subtitle dark">Senior 65&plus; (10 &euro;)</label>
+              <div class="entry-ticket-input-block">
+                <button class="btn-entry-ticket-input btn-entry-ticket-input-down light bg-dark modal-subtitle" type="button">&minus;</button>
+                <input type="number" name="senior-ticket" id="modal-senior-ticket" value="1" min="0" max="20" class="modal-subtitle dark-light">
+                <button class="btn-entry-ticket-input btn-entry-ticket-input-up light bg-dark modal-subtitle" type="button">&plus;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </form>
+    </div>
+    <div class="modal-payment-info">
+      <div class="modal-overview-block">
+        <div class="overview-title-block">
+          <h3 class="block-title500-l dark-lightest">Overview</h3>
+          <h4 class="block-title500-s red">Tour to Louvre</h4>
+        </div>
+        <div class="overview-order-info">
+          <p class="overview-order-day-info text300-s dark-light">Friday, August 19</p>
+          <p class="overview-order-time-info text300-s dark-light">16 : 30</p>
+          <p class="overview-order-ticket-type-info text300-s dark-light">Temporary exhibition</p>
+        </div>
+      </div>
+      <div class="modal-cost-block">
+        <div class="modal-cost-items">
+          <div class="modal-cost-item">
+            <div class="ticket-count-info">
+              <span class="ticket-count bg-dark modal-subtitle light">2</span>
+              <p class="text400-s22 dark-light">Basic (20 &euro;)</p>
+            </div>
+            <p class="text400-s22 dark-light">40 &euro;</p>
+          </div>
+          <div class="modal-cost-item">
+            <div class="ticket-count-info">
+              <span class="ticket-count bg-dark modal-subtitle light">2</span>
+              <p class="text400-s22 dark-light">Senior (10 &euro;)</p>
+            </div>
+            <p class="text400-s22 dark-light">20 &euro;</p>
+          </div>
+        </div>
+        <hr class="modal-cost-line modal-title-underline bg-red">
+        <div class="modal-cost-total-block">
+          <p class="text400-l dark-light">Total:</p>
+          <p class="block-title500-l dark-light">60 &euro;</p>
+        </div>
+      </div>
+      <div class="modal-payment-block">
+        <div class="modal-cards-info card-front bg-gray-lighter">
+          <div class="card-block card-number-block">
+            <p class="text400-xs dark-light-text">Card number</p>
+            <input type="text" name="card-number" class="bg-light">
+          </div>
+          <div class="card-block expiration-date">
+            <p class="text400-xs dark-light-text">Expiration date</p>
+            <div class="expiration-date-info">
+              <div class="expiration-date-item">
+                <input type="number" name="month" placeholder="03" min="00" max="12" class="bg-light">
+                <div class="expiration-date-btns">
+                  <button class="arrow-triangle arrow-triangle-up" type="button"></button>
+                  <button class="arrow-triangle arrow-triangle-down" type="button"></button>
+                </div>
+              </div>
+              <div class="expiration-date-item">
+                <input type="number" name="year" placeholder="2024" min="2020" max="2025" class="bg-light">
+                <div class="expiration-date-btns">
+                  <button class="arrow-triangle arrow-triangle-up" type="button"></button>
+                  <button class="arrow-triangle arrow-triangle-down" type="button"></button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="card-block cardholder-name">
+            <p class="text400-xs dark-light-text">Cardholder name</p>
+            <input type="text" name="cardholder-name" class="bg-light">
+          </div>
+          <div class="payment-system-icons"></div>
+        </div>
+        <div class="modal-cards-info card-back bg-gray-darker">
+          <div class="card-magnetic-strip bg-dark-light"></div>
+          <div class="cvv-info">
+            <div class="card-block card-cvv">
+              <p class="text400-xs dark-light-text">CVC/CVV</p>
+              <input type="text" name="cvv" class="bg-light">
+            </div>
+            <p class="text400-xxs dark-light-text">The last 3 or 4 digits on back of the card</p>
+          </div>
+        </div>
+      </div>
+      <button class="btn-book-tickets text400-s bg-red light" type="button">Book</button>
+    </div>
+    <div class="modal-btn-close">
+      <span class="modal-btn-close-line bg-dark"></span>
+      <span class="modal-btn-close-line bg-dark"></span>
+    </div>
+  </dialog>
 </body>
 </html>

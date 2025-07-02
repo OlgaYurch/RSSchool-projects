@@ -4,6 +4,7 @@
 @import url(assets/css/footer.css);
 @import url(assets/css/sections.css);
 @import url(assets/css/buttons.css);
+@import url(assets/css/modal.css);
 
 * {
   margin: 0;
@@ -25,11 +26,23 @@ html {
 .bg-dark {
   background: var(--color-bg-dark);
 }
+.bg-dark-light {
+  background: var(--color-dark-light);
+}
+.bg-red-light {
+  background: var(--coclor-red-light);
+}
 .bg-red {
   background: var(--color-red);
 }
 .bg-light {
   background: var(--color-light);
+}
+.bg-gray-lighter {
+  background: var(--color-gray-lighter);
+}
+.bg-gray-darker {
+  background: var(--color-gray-darker);
 }
 .parallax {
   width: 100%;

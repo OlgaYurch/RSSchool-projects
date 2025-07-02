@@ -1,0 +1,342 @@
+.modal-wrapper {
+  display: flex;
+  gap: 40px;
+  width: 1440px;
+  padding: 91px 235px;
+  position: relative;
+  border: none;
+  margin: 0 auto;
+}
+.modal-title-and-buyer-info{
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  width: 400px;
+}
+.modal-title-container {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.modal-title {
+  background: url(../svg/logo.svg) no-repeat;
+  background-size: 85px 41px;
+  padding-top: 41px;
+  filter: brightness(0) saturate(100%) invert(57%) sepia(25%) saturate(492%) hue-rotate(356deg) brightness(91%) contrast(81%);
+}
+.modal-subtitle-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.modal-title-underline {
+  height: 2px;
+  border: none;
+}
+.booking-tickets-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.booking-tickets-date-input,
+.booking-tickets-time-input {
+  position: relative;
+  width: calc(50% - 10px);
+}
+.booking-tickets-date-input label {
+  position: absolute;
+  left: 45px;
+  top: 16px;
+}
+.booking-tickets-time-input label {
+  position: absolute;
+  left: 45px;
+  top: 16px;
+}
+.booking-tickets-form input:not([type="number"]) {
+  border: 1px solid var(--color-bg-dark);
+  height: 45px;
+  width: 100%;
+  padding: 0 15px 0 45px;
+}
+.booking-tickets-form input::placeholder {
+  color: var(--color-bg-dark);
+}
+.modal-date-input::-webkit-calendar-picker-indicator,
+.modal-time-input::-webkit-calendar-picker-indicator {
+  opacity: 0;
+  pointer-events: auto;
+}
+.modal-date-input::-webkit-datetime-edit,
+.modal-time-input::-webkit-datetime-edit {
+  color: transparent;
+}
+.modal-date-input {
+  background: url(../svg/input-date-icon.svg) no-repeat 15px center;
+}
+.modal-time-input {
+  background: url(../svg/input-time-icon.svg) no-repeat 15px center;
+}
+.modal-name-input {
+  background: url(../svg/input-name-icon.svg) no-repeat 15px center;
+}
+.modal-email-input {
+  background: url(../svg/input-email-icon.svg) no-repeat 15px center;
+}
+.modal-phone-input {
+  background: url(../svg/input-phone-icon.svg) no-repeat 15px center;
+}
+.modal-input-arrow {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: url(../svg/input-arrow.png) no-repeat right center;
+  width: 100%;
+  height: 17px;
+}
+.modal-ticket-type-list {
+  width: 100%;
+  position: relative;
+}
+.modal-ticket-type-list::after {
+  content: url(../svg/input-arrow.png);
+  position: absolute;
+  right: 15px;
+  top: 16px;
+  pointer-events: none;
+}
+.modal-ticket-type-select {
+  appearance: none;
+  width: 100%;
+  height: 45px;
+  border: 1px solid var(--color-bg-dark);
+  padding: 0 15px 0 45px;
+  background: url(../svg/input-ballot-icon.svg) no-repeat 15px center;
+}
+.entry-ticket-items {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.entry-ticket-block {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 10px 15px 15px;
+  border: 1px solid var(--color-bg-dark);
+}
+.entry-ticket-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.entry-ticket-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.entry-ticket-input-block {
+  width: 105px;
+  height: 25px;
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+.entry-ticket-input-block input[type="number"] {
+  width: 105px;
+  height: 25px;
+  text-align: center;
+  vertical-align: middle;
+}
+.entry-ticket-input-block input[type="number"]::-webkit-inner-spin-button,
+.entry-ticket-input-block input[type="number"]::-webkit-outer-spin-button {
+  appearance: none;
+  margin: 0;
+}
+.modal-payment-info {
+  width: 530px;
+  border: 1px solid var(--color-bg-dark);
+  padding: 25px 30px 26px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.modal-overview-block {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 22px;
+  background: url(../img/modal-image.png) no-repeat right 0;
+}
+.overview-title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.overview-order-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.overview-order-info p {
+  padding-left: 30px;
+}
+.overview-order-day-info {
+  background: url(../svg/input-date-icon.svg) no-repeat;
+}
+.overview-order-time-info {
+  background: url(../svg/input-time-icon.svg) no-repeat;
+}
+.overview-order-ticket-type-info {
+  background: url(../svg/modal-check-circle.svg) no-repeat;
+}
+.modal-cost-block {
+  margin-bottom: 10px;
+}
+.modal-cost-items {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-bottom: 9px;
+}
+.modal-cost-item {
+  display: flex;
+  justify-content: space-between;
+}
+.ticket-count-info {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.ticket-count {
+  width: 32px;
+  height: 20px;
+  border-radius: 5px;
+  border: none;
+  text-align: center;
+}
+.modal-cost-line {
+  margin-bottom: 10px;
+}
+.modal-cost-total-block {
+  display: flex;
+  justify-content: space-between;
+}
+.modal-payment-block {
+  margin-bottom: 26px;
+  position: relative;
+  height: 241px;
+}
+.modal-cards-info {
+  width: 360px;
+  height: 211px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.card-front {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 2;
+  padding: 15px 20px;
+}
+.card-back {
+  position: absolute;
+  top: 30px;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.card-block {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.card-block input {
+  height: 35px;
+  border: 0.5 solid var(--color-medium-lightest);
+}
+.card-number-block {
+  width: 215px;
+}
+.expiration-date-info {
+  display: flex;
+  width: 215px;
+  justify-content: space-between;
+}
+.expiration-date-info input {
+  width: 100px;
+  padding-left: 10px;
+  vertical-align: middle;
+}
+.expiration-date-info input::-webkit-inner-spin-button,
+.expiration-date-info input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+.expiration-date-info input::placeholder {
+  color: var(--color-dark-light);
+}
+.expiration-date-item {
+  position: relative;
+  width: 100px;
+}
+.expiration-date-btns {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 28px;
+  height: 35px;
+  border-left: 0.5px solid var(--color-medium-lightest);
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.cardholder-name {
+  width: 100%;
+}
+.card-magnetic-strip {
+  width: 100%;
+  height: 45px;
+  margin-top: 25px;
+  margin-bottom: 15px;
+}
+.cvv-info {
+  width: 100%;
+  padding-left: 265px;
+  padding-right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cvv-info p {
+  display: block;
+  width: 49px;
+  align-self: center;
+}
+.payment-system-icons {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  background-image: url(../img/visa-label.png), url(../img/mastercard-label.png);
+  background-repeat: no-repeat;
+  background-position: right 20px top 34px, right 20px top 65px;
+  background-size: 55px 16px, 53px 32px;
+  z-index: 3;
+}
+
+@media (hover:hover) {
+  .booking-tickets-date-input:hover,
+  .booking-tickets-time-input:hover,
+  .modal-date-input:hover,
+  .modal-time-input:hover,
+  .modal-ticket-type-select:hover {
+    cursor: pointer;
+  }
+}

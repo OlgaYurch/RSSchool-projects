@@ -19,8 +19,17 @@
 .dark {
   color: var(--color-dark);
 }
+.dark-light-text {
+  color: var(--color-dark-light);
+}
+.dark-lightlest {
+  color: var(--color-dark-lightest);
+}
 .gold {
   color: var(--color-gold);
+}
+.red {
+  color: var(--color-red);
 }
 .main-title {
   font-family: 'Forum';
@@ -46,11 +55,23 @@
   letter-spacing: 5px;
   text-transform: uppercase;
 }
+.block-title500-s {
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 100%;
+}
 .block-title500 {
   font-family: 'Roboto';
   font-weight: 500;
   font-size: 28px;
   line-height: 100%;
+}
+.block-title500-l {
+  font-family: 'Roboto';
+  font-weight: 500;
+  font-size: 32px;
+  letter-spacing: 100%;
 }
 .block-title700 {
   font-family: 'Roboto';
@@ -64,6 +85,25 @@
   font-size: 28px;
   line-height: 100%;
   letter-spacing: 1.65px;
+}
+.modal-title {
+  font-family: 'Forum';
+  font-weight: 400;
+  font-size: 50px;
+  line-height: 100%;
+  text-transform: uppercase;
+}
+.modal-subtitle {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
+}
+.entry-ticket-title {
+  font-family: 'Forum';
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 100%;
 }
 .link {
   text-decoration: none;
@@ -87,6 +127,12 @@
   font-weight: 300;
   line-height: 100%;
   letter-spacing: 2px;
+}
+.text300-s {
+  font-family: 'Roboto';
+  font-weight: 300;
+  font-size: 18px;
+  line-height: 22px;
 }
 .text300 {
   font-family: 'Roboto';
@@ -113,6 +159,24 @@
   font-size: 22px;
   line-height: 40px;
   text-transform: uppercase;
+}
+.text400-xxs {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 10px;
+  line-height: 100%;
+}
+.text400-xs {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 100%;
+}
+.text400-s22 {
+  font-family: 'Roboto';
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 100%;
 }
 .text400-l {
   font-family: 'Roboto';
