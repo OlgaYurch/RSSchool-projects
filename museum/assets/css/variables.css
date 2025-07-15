@@ -1,14 +1,14 @@
 :root {
-  --color-dark-lightest: #272727;
-  --color-dark-light: #161615;
   --color-dark: #000000;
-  --color-light: #ffffff;
-  --color-gold-light: #D2B183;
-  --color-gold: #9d8665;
-  --color-gold-dark: #7e6c51;
-  --coclor-red-light: #740c11;
-  --color-red: #710707;
+  --color-dark-medium: #161615;
+  --color-dark-lighter: #272727;
   --color-bg-dark: #030303;
+  --color-light: #ffffff;
+  --color-gold-darker: #7e6c51;
+  --color-gold: #9d8665;
+  --color-gold-lighter: #d2b183;
+  --color-red: #710707;
+  --coclor-red-light: #740c11;
   --color-gray-darkest: #333333;
   --color-gray-darker: #939393;
   --color-gray-dark: #666666;

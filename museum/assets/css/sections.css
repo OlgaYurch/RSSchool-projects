@@ -53,7 +53,7 @@
   height: 16px;
 }
 .slides-switcher:checked {
-  background: var(--color-gold-light);
+  background: var(--color-gold-lighter);
 }
 .arrows {
   width: 80px;

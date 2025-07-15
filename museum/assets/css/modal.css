@@ -279,7 +279,7 @@
   margin: 0;
 }
 .expiration-date-info input::placeholder {
-  color: var(--color-dark-light);
+  color: var(--color-dark-medium);
 }
 .expiration-date-item {
   position: relative;

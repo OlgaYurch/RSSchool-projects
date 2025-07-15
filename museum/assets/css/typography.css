@@ -20,10 +20,10 @@
   color: var(--color-dark);
 }
 .dark-light-text {
-  color: var(--color-dark-light);
+  color: var(--color-dark-medium);
 }
 .dark-lightlest {
-  color: var(--color-dark-lightest);
+  color: var(--color-dark-lighter);
 }
 .gold {
   color: var(--color-gold);
