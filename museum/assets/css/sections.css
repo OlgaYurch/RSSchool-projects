@@ -402,6 +402,7 @@
 @media (hover:hover) {
   .slides-switcher:hover {
     cursor: pointer;
+    background: var(--color-gold);
   }
   .swipe-line:hover {
     cursor: pointer;

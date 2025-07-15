@@ -5,12 +5,14 @@
   justify-content: center;
   align-items: center;
   border-radius: 10px;
+  border: none;
 }
 .btn-tickets {
   width: 175px;
   height: 50px;
   border-radius: 2px;
   align-self: flex-end;
+  border: none;
 }
 .btn-input-number {
   border: none;
@@ -153,9 +155,15 @@
 
 
 @media (hover:hover) {
+  .btn-welcome:hover {
+    cursor: pointer;
+    color: var(--color-light);
+    background: var(--color-gold);
+  }
   .btn-tickets:hover {
     cursor: pointer;
-    color: var(--color-gold);
+    color: var(--color-dark);
+    background: var(--color-gold);
   }
   .btn-input-number:hover {
     cursor: pointer;
