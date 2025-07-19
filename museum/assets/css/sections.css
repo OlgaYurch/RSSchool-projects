@@ -20,7 +20,7 @@
 .welcom-text-block {
   display: flex;
   flex-direction: column;
-  gap: 75px;
+  gap: 80px;
   margin-top: 150px;
 }
 .controls {
@@ -35,7 +35,7 @@
 }
 .slides-num {
   display: flex;
-  gap: 10px;
+  gap: 12px;
   align-items: center;
 }
 .slides-num-line {
@@ -71,8 +71,7 @@
 .tour-cards {
   display: flex;
   flex-wrap: wrap;
-  row-gap: 75px;
-  column-gap: 60px;
+  gap: 78px 60px;
 }
 .tour-card {
   display: flex;
@@ -82,7 +81,7 @@
 .tour-text-block {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 13px;
 }
 .tour-card-line {
   width: 300px;
@@ -109,13 +108,13 @@
 }
 .swipe-container {
   width: 720px;
-  height: 700px;
+  height: 715px;
   position: relative;
 }
 .swipe-img-after,
 .swipe-img-before {
   position: absolute;
-  top: 0;
+  top: 12px;
   left: 0;
   overflow: hidden;
 }
@@ -125,7 +124,7 @@
 }
 .swipe-line {
   position: absolute;
-  top: 0;
+  top: 12px;
   left: calc(720px - 300px);
   z-index: 3;
 }
@@ -140,6 +139,7 @@
 .video-section-title-block {
   display: flex;
   gap: 115px;
+  align-items: center;
 }
 .video-section-title {
   min-width: 607px;
@@ -151,27 +151,29 @@
 }
 .main-video {
   position: relative;
+  display: flex;
+  flex-direction: column;
 }
 .main-video video {
   width: 100%;
-  border: none;
+  height: 650px;
+  object-fit: cover;
+  object-position: center;
 }
 .video-controls {
-  position: absolute;
-  bottom: 0;
   width: 100%;
   height: 85px;
   display: flex;
   gap: 50px;
   align-items: center;
   justify-content: space-between;
-  padding: 0 25px 0 30px;
+  padding: 0 30px;
 }
 .video-time-progress {
   width: 929px;
   appearance: none;
   height: 8px;
-  background: linear-gradient(to right, var(--color-red) 53%, var(--color-gray-lightest) 53%);
+  background: linear-gradient(to right, var(--color-red) 54%, var(--color-gray-lightest) 54%);
   background-size: 100% 100%;
   background-repeat: no-repeat;
 }
@@ -305,7 +307,7 @@
   padding-left: 780px;
   display: flex;
   flex-direction: column;
-  gap: 52px;
+  gap: 64px;
   height: 550px;
 }
 .tickets-parameters {
@@ -315,12 +317,12 @@
 .tickets-type-list {
   display: flex;
   flex-direction: column;
-  gap: 50px;
+  gap: 58px;
 }
 .tickets-type-items {
   display: flex;
   flex-direction: column;
-  gap: 25px;
+  gap: 28px;
 }
 .tickets-type-item {
   display: flex;
@@ -333,17 +335,20 @@
 }
 .tickets-amount {
   max-width: 150px;
-}
-.tickets-amount-items {
-  padding: 25px 0 50px;
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  align-self: start;
+}
+.tickets-amount-items {
+  padding: 30px 0 52px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
 }
 .tickets-amount-item {
   display: flex;
   flex-direction: column;
-  gap: 15px;
+  gap: 16px;
 }
 .input-number-block {
   width: 150px;
@@ -391,7 +396,7 @@
 .contacts {
   display: flex;
   flex-direction: column;
-  gap: 25px;
+  gap: 0.8em;
 }
 .contacts-map {
   width: 960px;

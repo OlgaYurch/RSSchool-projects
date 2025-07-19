@@ -65,7 +65,7 @@
   font-family: 'Roboto';
   font-weight: 500;
   font-size: 28px;
-  line-height: 100%;
+  line-height: 110%;
 }
 .block-title500-l {
   font-family: 'Roboto';
@@ -121,6 +121,12 @@
   font-weight: 200;
   line-height: 100%;
 }
+.text200-s {
+  font-family: 'Roboto';
+  font-size: 18px;
+  font-weight: 200;
+  line-height: 100%;
+}
 .text300-link {
   font-family: 'Roboto';
   font-size: 22px;
@@ -145,6 +151,7 @@
   font-weight: 300;
   font-size: 22px;
   line-height: 38.5px;
+  letter-spacing: -0.005em;
 }
 .text300-xl {
   font-family: 'Roboto';

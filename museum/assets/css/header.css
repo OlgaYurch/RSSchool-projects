@@ -22,7 +22,7 @@
 }
 .list {
   display: flex;
-  gap: 55px;
+  gap: 54px;
 }
 .item {
   list-style: none;

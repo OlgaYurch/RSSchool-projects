@@ -9,7 +9,7 @@
   justify-content: space-between;
 }
 .info-block {
-  padding: 75px 0 55px 0;
+  padding: 85px 0 40px 0;
 }
 .creator-info {
   padding: 50px 0px;
@@ -17,17 +17,17 @@
 .header-repeat {
   display: flex;
   width: 50%;
-  justify-content: space-between;
+  gap: 140px;
 }
 .nav-repeat {
   width: 363px;
   max-width: 50%;
 }
 .list-repeat {
-  display: flex;
-  flex-wrap: wrap;
-  width: 100%;
-  row-gap: 25px;
+  column-count: 2;
+  column-gap: 165px;
+  text-align: left;
+  line-height: 2.9;
 }
 .item-repeat {
   width: 50%;
@@ -39,6 +39,7 @@
   justify-content: end;
   align-items: end;
   gap: 25px;
+  padding-bottom: 15px;
 }
 .social {
   list-style: none;
