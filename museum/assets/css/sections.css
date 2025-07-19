@@ -400,6 +400,9 @@
 
 
 @media (hover:hover) {
+  .tour-card:hover .tour-card-line {
+    width: 100%;
+  }
   .slides-switcher:hover {
     cursor: pointer;
     background: var(--color-gold);
