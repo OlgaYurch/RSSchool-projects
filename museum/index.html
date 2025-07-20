@@ -42,20 +42,15 @@
             <p class="text400 light">05</p>
           </div>
           <div class="slides-switchers">
-            <input type="radio" name="welcome" id="welcome0" class="slides-switcher bg-light" checked>
-            <label for="welcome0" class="hidden">Welcome Gallery - Image 1</label>
-            <input type="radio" name="welcome" id="welcome1" class="slides-switcher bg-light">
-            <label for="welcome1" class="hidden">Welcome Gallery - Image 2</label>
-            <input type="radio" name="welcome" id="welcome2" class="slides-switcher bg-light">
-            <label for="welcome2" class="hidden">Welcome Gallery - Image 3</label>
-            <input type="radio" name="welcome" id="welcome3" class="slides-switcher bg-light">
-            <label for="welcome3" class="hidden">Welcome Gallery - Image 4</label>
-            <input type="radio" name="welcome" id="welcome4" class="slides-switcher bg-light">
-            <label for="welcome4" class="hidden">Welcome Gallery - Image 5</label>
+            <input type="radio" name="welcome" class="slides-switcher bg-light" aria-label="Welcome Gallery - Image 1" checked>
+            <input type="radio" name="welcome" class="slides-switcher bg-light" aria-label="Welcome Gallery - Image 2">
+            <input type="radio" name="welcome" class="slides-switcher bg-light" aria-label="Welcome Gallery - Image 3">
+            <input type="radio" name="welcome" class="slides-switcher bg-light" aria-label="Welcome Gallery - Image 4">
+            <input type="radio" name="welcome" class="slides-switcher bg-light" aria-label="Welcome Gallery - Image 5">
           </div>
           <div class="arrows">
-            <button class="arrow arrow-left"></button>
-            <button class="arrow arrow-right"></button>
+            <button class="arrow arrow-left" aria-label="Image slider left button"></button>
+            <button class="arrow arrow-right" aria-label="Image slider right button"></button>
           </div>
         </div>
       </div>
@@ -159,13 +154,13 @@
         <div class="video-slider-container">
           <div class="main-video">
             <video src="assets/video/video0.mp4" poster="assets/img/preview/poster0.jpg"></video>
-            <button class="video-play-center"></button>
+            <button class="video-play-center" aria-label="Play-pause button for main video"></button>
             <div class="video-controls bg-dark">
-              <button class="video-play-controls"></button>
-              <input type="range" class="video-time-progress" value="54" min="0" max="100">
-              <button class="video-volume"></button>
-              <input type="range" class="video-volume-progress" value="43" min="0" max="100">
-              <button class="video-fullscreen"></button>
+              <button class="video-play-controls" aria-label="Play-pause button for main video in controls"></button>
+              <input type="range" class="video-time-progress" value="54" min="0" max="100" aria-label="Video progress bar">
+              <button class="video-volume" aria-label="Mute button for video"></button>
+              <input type="range" class="video-volume-progress" value="43" min="0" max="100" aria-label="Volume progress bar">
+              <button class="video-fullscreen" aria-label="Fullscreen button for video"></button>
             </div>
           </div>
           <div class="video-preview-container">
@@ -178,7 +173,7 @@
                 </div>
               </div>
               <video src="assets/video/video3.mp4" poster="assets/img/preview/poster3.jpg"></video>
-              <button class="video-preview-play"></button>
+              <button class="video-preview-play" aria-label="Play fourth video button"></button>
             </div>
             <div class="video-preview-item">
               <div class="video-preview-title-block">
@@ -189,7 +184,7 @@
                 </div>
               </div>
               <video src="assets/video/video1.mp4" poster="assets/img/preview/poster1.jpg"></video>
-              <button class="video-preview-play"></button>
+              <button class="video-preview-play" aria-label="Play second video button"></button>
             </div>
             <div class="video-preview-item">
               <div class="video-preview-title-block">
@@ -200,30 +195,25 @@
                 </div>
               </div>
               <video src="assets/video/video2.mp4" poster="assets/img/preview/poster2.jpg"></video>
-              <button class="video-preview-play"></button>
+              <button class="video-preview-play" aria-label="Play third video button"></button>
             </div>
             <div class="video-preview-item">
               <video src="assets/video/video4.mp4" poster="assets/img/preview/poster4.jpg"></video>
-              <button class="video-preview-play"></button>
+              <button class="video-preview-play" aria-label="Play fifth video button"></button>
             </div>
             <div class="video-preview-item">
               <video src="assets/video/video0.mp4" poster="assets/img/preview/poster0.jpg"></video>
-              <button class="video-preview-play"></button>
+              <button class="video-preview-play" aria-label="Play first video button"></button>
             </div>
           </div>
           <div class="video-controls-container">
-            <button class="double-arrow double-arrow-left"></button>
-            <input type="radio" name="video" id="video1" class="video-slider-switcher" checked>
-            <label for="video1" class="hidden"></label>
-            <input type="radio" name="video" id="video2" class="video-slider-switcher">
-            <label for="video2" class="hidden"></label>
-            <input type="radio" name="video" id="video3" class="video-slider-switcher">
-            <label for="video3" class="hidden"></label>
-            <input type="radio" name="video" id="video4" class="video-slider-switcher">
-            <label for="video4" class="hidden"></label>
-            <input type="radio" name="video" id="video5" class="video-slider-switcher">
-            <label for="video5" class="hidden"></label>
-            <button class="double-arrow double-arrow-right"></button>
+            <button class="double-arrow double-arrow-left" aria-label="Video slider left button"></button>
+            <input type="radio" name="video" id="video1" class="video-slider-switcher" checked aria-label="Video slider - Video 1">
+            <input type="radio" name="video" id="video2" class="video-slider-switcher" aria-label="Video slider - Video 2">
+            <input type="radio" name="video" id="video3" class="video-slider-switcher" aria-label="Video slider - Video 3">
+            <input type="radio" name="video" id="video4" class="video-slider-switcher" aria-label="Video slider - Video 4">
+            <input type="radio" name="video" id="video5" class="video-slider-switcher" aria-label="Video slider - Video 5">
+            <button class="double-arrow double-arrow-right" aria-label="Video slider right button"></button>
           </div>
         </div>
       </div>
