@@ -339,6 +339,9 @@
   flex-direction: column;
   align-self: start;
 }
+.tickets-amount h4 {
+  text-align: right;
+}
 .tickets-amount-items {
   padding: 30px 0 52px;
   display: flex;
