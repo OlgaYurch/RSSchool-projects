@@ -90,7 +90,7 @@
   position: absolute;
   top: 15px;
   right: 15px;
-  background: url(../svg/input-arrow.png) no-repeat right center;
+  background: url(../svg/input-arrow.svg) no-repeat right center;
   width: 100%;
   height: 17px;
 }
@@ -99,7 +99,7 @@
   position: relative;
 }
 .modal-ticket-type-list::after {
-  content: url(../svg/input-arrow.png);
+  content: url(../svg/input-arrow.svg);
   position: absolute;
   right: 15px;
   top: 16px;
@@ -167,7 +167,7 @@
   flex-direction: column;
   gap: 10px;
   margin-bottom: 22px;
-  background: url(../img/modal-image.png) no-repeat right 0;
+  background: url(../img/modal-image.webp) no-repeat right 0;
 }
 .overview-title-block {
   display: flex;
@@ -324,7 +324,7 @@
   right: 0;
   width: 100px;
   height: 100px;
-  background-image: url(../img/visa-label.png), url(../img/mastercard-label.png);
+  background-image: url(../img/visa-label.webp), url(../img/mastercard-label.webp);
   background-repeat: no-repeat;
   background-position: right 20px top 34px, right 20px top 65px;
   background-size: 55px 16px, 53px 32px;

@@ -21,7 +21,7 @@
 .arrow {
   width: 30px;
   height: 8px;
-  background: url(../img/arrow.png);
+  background: url(../svg/arrow.svg);
   border: none;
 }
 .arrow-left {
@@ -84,7 +84,7 @@
   width: 10px;
   height: 12px;
   border: none;
-  background: url(../img/double-arrow.png);
+  background: url(../svg/double-arrow.svg);
 }
 .double-arrow-left {
   transform: rotate(180deg);
@@ -113,11 +113,11 @@
   background-color: transparent;
 }
 .arrow-triangle-up {
-  background-image: url(../img/arrow-triangle-up.png);
+  background-image: url(../svg/arrow-triangle-up.svg);
   background-position: center bottom;
 }
 .arrow-triangle-down {
-  background-image: url(../img/arrow-triangle-down.png);
+  background-image: url(../svg/arrow-triangle-down.svg);
   background-position: center top;
 }
 .btn-book-tickets {

@@ -13,7 +13,7 @@
   display: flex;
   width: 100%;
   background: linear-gradient(90deg, #000 35%, rgba(0, 0, 0, 0.7) 45%, rgba(0,0,0,0) 55%), 
-              url(../../assets/img/welcome0.jpg) no-repeat top right / 69%;
+              url(../../assets/img/welcome/welcome0.webp) no-repeat top right / 69%;
   flex-direction: column;
   gap: 152px;
 }
@@ -219,7 +219,7 @@
   height: 40px;
   border: none;
   border-radius: 100%;
-  background: url(../img/welcome0.jpg) no-repeat center / cover;
+  background: url(../img/welcome/welcome0.webp) no-repeat center / cover;
 }
 .video-preview-title-block p {
   margin-left: 10px;
@@ -305,7 +305,7 @@
   gap: 75px;
 }
 .tickets-info-block {
-  background: url(../img/for-tickets-section.jpg) no-repeat;
+  background: url(../img/for-tickets-section.webp) no-repeat;
   padding-left: 780px;
   display: flex;
   flex-direction: column;
