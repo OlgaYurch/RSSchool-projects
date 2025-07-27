@@ -22,6 +22,7 @@ html {
   background-size: cover;
   background-attachment: fixed;
 }
+.welcome-title-block,
 .section-title-block {
   display: flex;
   flex-direction: column;
@@ -62,13 +63,27 @@ html {
 .item {
   list-style: none;
 }
+.burger {
+  display: none;
+  width: 32px;
+  height: 18px;
+  flex-direction: column;
+  justify-content: space-between;
+  background: none;
+  border: none;
+}
+.burger-line {
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-light);
+}
 
 /* ---Welcome Section--- */
 .welcome-section {
   display: flex;
   width: 100%;
   background: linear-gradient(90deg, #000 35%, rgba(0, 0, 0, 0.7) 45%, rgba(0,0,0,0) 55%), 
-              url(assets/img/welcome/welcome0.webp) no-repeat top right / 69%;
+              url(assets/img/welcome/welcome0.webp) no-repeat top right / 70%;
   flex-direction: column;
   gap: 152px;
 }
@@ -411,7 +426,7 @@ html {
 }
 .col-left,
 .col-right {
-  padding-top: 50px;;
+  padding-top: 50px;
 }
 .gallery-img {
   width: 100%;
@@ -487,7 +502,7 @@ html {
 .tickets-amount-item {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 15px;
 }
 .input-number-block {
   width: 150px;
@@ -631,6 +646,248 @@ html {
   background: var(--color-gray-dark);
 }
 
+@media screen and (max-width: 1024px) {
+  .container {
+    width: 984px;
+  }
+  .parallax {
+    background-size: contain;
+  }
+  .section-title-block {
+    gap: 10px;
+  }
+
+  /* ---Header--- */
+  .list {
+    display: none;
+  }
+  .burger {
+    display: flex;
+  }
+
+  /* ---Header--- */
+  .header {
+    height: 130px;
+  }
+
+  /* ---Welcome section--- */
+  .welcome-section {
+    gap: 72px;
+  }
+  .welcom-text-block {
+    gap: 50px;
+    margin-top: 50px;
+  }
+  .btn-welcome {
+    width: 300px;
+    height: 60px;
+  }
+  .welcom-text-block {
+    gap: 55px;
+  }
+  .controls {
+    gap: 45px;
+    width: 700px;
+    padding: 40px 75px 40px 224px;
+  }
+  .slides-num {
+    gap: 10px;
+  }
+  .slides-num-line {
+    height: 20px;
+  }
+  .slides-switcher {
+    width: 12px;
+    height: 12px;
+  }
+
+  /* ---Virtual Tour Section--- */
+  .virtual-tour-section {
+    padding: 55px 0 62px 0;
+    gap: 60px;
+  }
+  .tour-cards {
+    justify-content: center;
+    gap: 65px 108px;
+  }
+  .tour-card {
+    max-width: 330px;
+  }
+  .tour-text-block {
+    gap: 12px;
+  }
+  .tour-card-line {
+    width: 150px;
+  }
+
+  /* ---Picture Explore Section--- */
+  .explore-section {
+    padding: 55px 0 45px 0;
+    gap: 55px;
+    flex-direction: column;
+  }
+  .explore-info-block {
+    width: 100%;
+    gap: 60px;
+  }
+  .explore-texts {
+    gap: 0;
+  }
+  .explore-texts p:last-child {
+    display: none;
+  }
+  .swipe-container {
+    margin: 0 auto;
+  }
+  .swipe-img-after,
+  .swipe-img-before,
+  .swipe-line {
+    top: 0;
+  }
+
+  /* ---Video Journey Section--- */
+  .video-section {
+    padding: 55px 0 60px 0;
+    gap: 30px;
+  }
+  .video-section-title-block p {
+    display: none;
+  }
+  .main-video video {
+    height: 444px;
+  }
+  .video-play-center {
+    width: 152px;
+    height: 152px;
+    background-size: 63px 83px;
+    top: 28%;
+  }
+  .video-controls {
+    height: 60px;
+    gap: 0;
+    padding: 0 40px;
+  }
+  .video-time-progress {
+    width: 564px;
+  }
+  .video-volume {
+    width: 26px;
+    height: 20px;
+  }
+  .video-volume-progress {
+    width: 143px;
+  }
+  .video-fullscreen {
+    width: 26px;
+    height: 26px;
+  }
+  .video-preview-item {
+    width: 300px;
+    height: 170px;
+  }
+  .video-preview-item video {
+    width: 300px;
+    height: 170px;
+  }
+  .video-preview-play {
+    top: 36%;
+    left: 38%;
+  }
+  .video-preview-title-block {
+    width: 255px;
+    justify-content: space-between;
+  }
+  .video-preview-title-block p {
+    display: block;
+    max-width: 190px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+  }
+
+  /* ---Art Gallery Section--- */
+  .gallery-section {
+    gap: 55px;
+    padding: 55px 0 0;
+  }
+  .gallery-container {
+    height: 1260px;
+  }
+  .gallery-container::before {
+    height: 239px;
+  }
+
+  /* ---Tickets Section---*/
+  .tickets-section {
+    padding: 60px 0;
+    gap: 55px;
+  }
+  .tickets-info-block {
+    padding-left: 780px;
+    background-size: 700px 440px;
+    gap: 70px;
+  }
+  .tickets-type-list {
+    display: none;
+  }
+  .tickets-amount {
+    max-width: 175px;
+  }
+  .tickets-amount h4 {
+    text-align: left;
+  }
+  .tickets-amount-items {
+    padding: 35px 0 25px;
+    gap: 29px;
+  }
+  .input-number-block {
+    width: 175px;
+  }
+  .input-number-block input {
+    width: 175px;
+  }
+  .btn-tickets {
+    align-self: start;
+  }
+
+  /* ---Contacts Section--- */
+  .contacts-section {
+    padding: 55px 0 63px;
+    gap: 60px;
+  }
+  .contacts-texts {
+    gap: 30px;
+  }
+  .contacts {
+    gap: 0;
+  }
+  .contacts-map {
+    width: 694px;
+    height: 454px;
+  }
+  /* ---Footer--- */
+  .info-block {
+    padding: 62px 0 40px;
+  }
+  .header-repeat {
+    gap: 43px;
+  }
+  .nav-repeat {
+    width: 313px;
+  }
+  .list-repeat {
+    line-height: 3;
+  }
+}
+
+@media (max-width: 1024px) and (hover: hover) {
+  /* ---Header--- */
+  .burger:hover {
+    cursor: pointer;
+  }
+}
+
 @media (hover:hover) {
   /* ---Header--- */
   .logo:hover {
@@ -694,7 +951,6 @@ html {
     cursor: pointer;
     filter: brightness(0) saturate(100%) invert(9%) sepia(40%) saturate(6704%) hue-rotate(352deg) brightness(105%) contrast(103%);
   }
-
 
   /* ---Tickets Section---*/
   .tickets-type-item input:hover,
