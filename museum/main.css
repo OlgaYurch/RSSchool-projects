@@ -717,6 +717,31 @@ html {
     width: 150px;
   }
 
+  /* ---Picture Explore Section--- */
+  .explore-section {
+    padding: 55px 0 45px 0;
+    gap: 55px;
+    flex-direction: column;
+  }
+  .explore-info-block {
+    width: 100%;
+    gap: 60px;
+  }
+  .explore-texts {
+    gap: 0;
+  }
+  .explore-texts p:last-child {
+    display: none;
+  }
+  .swipe-container {
+    margin: 0 auto;
+  }
+  .swipe-img-after,
+  .swipe-img-before,
+  .swipe-line {
+    top: 0;
+  }
+
 }
 
 @media (max-width: 1024px) and (hover: hover) {

@@ -237,6 +237,10 @@
   .text300-link {
     font-size: 20px;
   }
+  .text300-l {
+    font-size: 20px;
+    letter-spacing: -0.008em;
+  }
   .text400 {
     font-size: 20px;
   }
