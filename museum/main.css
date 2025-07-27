@@ -22,6 +22,7 @@ html {
   background-size: cover;
   background-attachment: fixed;
 }
+.welcome-title-block,
 .section-title-block {
   display: flex;
   flex-direction: column;
@@ -62,13 +63,27 @@ html {
 .item {
   list-style: none;
 }
+.burger {
+  display: none;
+  width: 32px;
+  height: 18px;
+  flex-direction: column;
+  justify-content: space-between;
+  background: none;
+  border: none;
+}
+.burger-line {
+  width: 100%;
+  height: 2px;
+  background-color: var(--color-light);
+}
 
 /* ---Welcome Section--- */
 .welcome-section {
   display: flex;
   width: 100%;
   background: linear-gradient(90deg, #000 35%, rgba(0, 0, 0, 0.7) 45%, rgba(0,0,0,0) 55%), 
-              url(assets/img/welcome/welcome0.webp) no-repeat top right / 69%;
+              url(assets/img/welcome/welcome0.webp) no-repeat top right / 70%;
   flex-direction: column;
   gap: 152px;
 }
@@ -631,6 +646,86 @@ html {
   background: var(--color-gray-dark);
 }
 
+@media screen and (max-width: 1024px) {
+  .container {
+    width: 984px;
+  }
+  .section-title-block {
+    gap: 10px;
+  }
+
+  /* ---Header--- */
+  .list {
+    display: none;
+  }
+  .burger {
+    display: flex;
+  }
+
+  /* ---Header--- */
+  .header {
+    height: 130px;
+  }
+
+  /* ---Welcome section--- */
+  .welcome-section {
+    gap: 72px;
+  }
+  .welcom-text-block {
+    gap: 50px;
+    margin-top: 50px;
+  }
+  .btn-welcome {
+    width: 300px;
+    height: 60px;
+  }
+  .welcom-text-block {
+    gap: 55px;
+  }
+  .controls {
+    gap: 45px;
+    width: 700px;
+    padding: 40px 75px 40px 224px;
+  }
+  .slides-num {
+    gap: 10px;
+  }
+  .slides-num-line {
+    height: 20px;
+  }
+  .slides-switcher {
+    width: 12px;
+    height: 12px;
+  }
+
+  /* ---Virtual Tour Section--- */
+  .virtual-tour-section {
+    padding: 55px 0 62px 0;
+    gap: 60px;
+  }
+  .tour-cards {
+    justify-content: center;
+    gap: 65px 108px;
+  }
+  .tour-card {
+    max-width: 330px;
+  }
+  .tour-text-block {
+    gap: 12px;
+  }
+  .tour-card-line {
+    width: 150px;
+  }
+
+}
+
+@media (max-width: 1024px) and (hover: hover) {
+  /* ---Header--- */
+  .burger:hover {
+    cursor: pointer;
+  }
+}
+
 @media (hover:hover) {
   /* ---Header--- */
   .logo:hover {
@@ -694,7 +789,6 @@ html {
     cursor: pointer;
     filter: brightness(0) saturate(100%) invert(9%) sepia(40%) saturate(6704%) hue-rotate(352deg) brightness(105%) contrast(103%);
   }
-
 
   /* ---Tickets Section---*/
   .tickets-type-item input:hover,

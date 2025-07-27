@@ -217,6 +217,30 @@
   line-height: 38.5px;
 }
 
+@media screen and (max-width: 1024px) {
+  .section-title {
+    font-size: 50px;
+  }
+  .tour-card-title {
+    font-size: 28px;
+    letter-spacing: 3px;
+  }
+  .text200 {
+    font-size: 20px;
+  }
+  .text200-s {
+    font-size: 16px;
+  }
+  .text300-xl {
+    font-size: 24px;
+  }
+  .text300-link {
+    font-size: 20px;
+  }
+  .text400 {
+    font-size: 20px;
+  }
+}
 
 @media (hover:hover) {
   .link:hover {
