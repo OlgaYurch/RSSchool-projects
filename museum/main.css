@@ -426,7 +426,7 @@ html {
 }
 .col-left,
 .col-right {
-  padding-top: 50px;;
+  padding-top: 50px;
 }
 .gallery-img {
   width: 100%;
@@ -801,6 +801,18 @@ html {
     overflow: hidden;
     text-overflow: ellipsis;
     margin: 0;
+  }
+
+  /* ---Art Gallery Section--- */
+  .gallery-section {
+    gap: 55px;
+    padding: 55px 0 0;
+  }
+  .gallery-container {
+    height: 1260px;
+  }
+  .gallery-container::before {
+    height: 239px;
   }
 
 
