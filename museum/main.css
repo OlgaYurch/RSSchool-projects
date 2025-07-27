@@ -502,7 +502,7 @@ html {
 .tickets-amount-item {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 15px;
 }
 .input-number-block {
   width: 150px;
@@ -813,6 +813,39 @@ html {
   }
   .gallery-container::before {
     height: 239px;
+  }
+
+  /* ---Tickets Section---*/
+  .tickets-section {
+    padding: 60px 0;
+    gap: 55px;
+  }
+  .tickets-info-block {
+    padding-left: 780px;
+    background-size: 700px 440px;
+    gap: 70px;
+  }
+  .tickets-type-list {
+    display: none;
+  }
+  .tickets-amount {
+    max-width: 175px;
+  }
+  .tickets-amount h4 {
+    text-align: left;
+  }
+  .tickets-amount-items {
+    padding: 35px 0 25px;
+    gap: 29px;
+  }
+  .input-number-block {
+    width: 175px;
+  }
+  .input-number-block input {
+    width: 175px;
+  }
+  .btn-tickets {
+    align-self: start;
   }
 
 
