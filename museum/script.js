@@ -1,3 +1,45 @@
+const burgerBtn = document.querySelector('.burger');
+const burgerMenu1024 = document.querySelector('.burger1024');
+const menu1024Items = burgerMenu1024.querySelectorAll('.item1024');
+
+burgerBtn.addEventListener('click', () => {
+  const isOpen = burgerMenu1024.classList.contains('open');
+  if (isOpen) {
+    burgerMenu1024.classList.remove('open');
+    burgerMenu1024.classList.add('hidden');
+    burgerBtn.classList.remove('open');
+    document.body.classList.remove('burger-open');
+  } else {
+    burgerMenu1024.classList.remove('hidden');
+    burgerMenu1024.classList.add('open');
+    burgerBtn.classList.add('open');
+    document.body.classList.add('burger-open');
+  }
+});
+
+menu1024Items.forEach(item => {
+  item.addEventListener('click', () => {
+    burgerMenu1024.classList.remove('open');
+    burgerMenu1024.classList.add('hidden');
+    burgerBtn.classList.remove('open');
+    document.body.classList.remove('burger-open');
+  });
+});
+
+document.addEventListener('click', event => {
+  const isClickInsideMenu = burgerMenu1024.contains(event.target);
+  const isClickOnButton = burgerBtn.contains(event.target);
+  if (!isClickInsideMenu && !isClickOnButton) {
+    burgerMenu1024.classList.remove('open');
+    // burgerMenu1024.close();
+    burgerMenu1024.classList.add('hidden');
+    burgerBtn.classList.remove('open');
+    document.body.classList.remove('burger-open');
+  }
+});
+
+
+
 console.log(
   `Самооценка работы.
   Количество баллов - 159 из 160.
