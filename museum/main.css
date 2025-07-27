@@ -78,6 +78,15 @@ html {
   gap: 80px;
   margin-top: 150px;
 }
+.btn-welcome {
+  width: 360px;
+  height: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  border: none;
+}
 .controls {
   width: 600px;
   display: flex;
@@ -114,6 +123,15 @@ html {
   width: 80px;
   display: flex;
   justify-content: space-between;
+}
+.arrow {
+  width: 30px;
+  height: 8px;
+  background: url(assets/svg/arrow.svg);
+  border: none;
+}
+.arrow-left {
+  transform: rotate(180deg);
 }
 
 /* ---Virtual Tour Section--- */
@@ -215,6 +233,37 @@ html {
   object-fit: cover;
   object-position: center;
 }
+.video-play-center {
+  position: absolute;
+  top: 29%;
+  left: 42.5%;
+  z-index: 2;
+  width: 220px;
+  height: 220px;
+  border: 7px solid var(--color-light);
+  border-radius: 100%;
+  background-image: url(assets/svg/play.svg);
+  background-repeat: no-repeat;
+  background-position: 60% 50%;
+  background-color: transparent;
+  background-size: 92px 120px;
+  filter: brightness(0) saturate(100%) invert(99%) sepia(100%) saturate(2%) hue-rotate(9deg) brightness(104%) contrast(101%);
+}
+.video-preview-play {
+  position: absolute;
+  top: 40%;
+  left: 43%;
+  z-index: 2;
+  background-image: url(assets/svg/play.svg);
+  background-repeat: no-repeat;
+  background-position: 55% 50%;
+  background-color: rgba(33, 33, 33, 0.8);
+  background-size: 18px 20px;
+  width: 68px;
+  height: 48px;
+  border: none;
+  border-radius: 20%;
+}
 .video-controls {
   width: 100%;
   height: 85px;
@@ -224,6 +273,13 @@ html {
   justify-content: space-between;
   padding: 0 30px;
 }
+.video-play-controls {
+  width: 23px;
+  height: 31px;
+  background-image: url(assets/svg/play.svg);
+  background-color: transparent;
+  border: none;
+}
 .video-time-progress {
   width: 929px;
   appearance: none;
@@ -231,6 +287,13 @@ html {
   background: linear-gradient(to right, var(--color-red) 54%, var(--color-gray-lightest) 54%);
   background-size: 100% 100%;
   background-repeat: no-repeat;
+}
+.video-volume {
+  width: 38px;
+  height: 31px;
+  background-image: url(assets/svg/volume-on.svg);
+  background-color: transparent;
+  border: none;
 }
 .video-volume-progress {
   width: 155px;
@@ -246,6 +309,13 @@ html {
   height: 15px;
   background: var(--color-light);
   border-radius: 50%;
+  border: none;
+}
+.video-fullscreen {
+  width: 35px;
+  height: 35px;
+  background-image: url(assets/svg/fullscreen.svg);
+  background-color: transparent;
   border: none;
 }
 .video-preview-container {
@@ -306,6 +376,15 @@ html {
 }
 .video-slider-switcher:checked {
   background-color: var(--color-gray-darkest);
+}
+.double-arrow {
+  width: 10px;
+  height: 12px;
+  border: none;
+  background: url(assets/svg/double-arrow.svg);
+}
+.double-arrow-left {
+  transform: rotate(180deg);
 }
 
 /* ---Art Gallery Section--- */
@@ -436,6 +515,17 @@ html {
   appearance: none;
   margin: 0;
 }
+.btn-input-number {
+  border: none;
+  background: none;
+}
+.btn-tickets {
+  width: 175px;
+  height: 50px;
+  border-radius: 2px;
+  align-self: flex-end;
+  border: none;
+}
 
 /* ---Contacts Section--- */
 .contacts-section {
@@ -549,9 +639,18 @@ html {
   }
 
   /* ---Welcome Section--- */
+  .btn-welcome:hover {
+    cursor: pointer;
+    color: var(--color-light);
+    background: var(--color-gold);
+  }
   .slides-switcher:hover {
     cursor: pointer;
     background: var(--color-gold);
+  }
+  .arrow:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(57%) sepia(25%) saturate(492%) hue-rotate(356deg) brightness(91%) contrast(81%);
   }
 
   /* ---Virtual Tour Section--- */
@@ -566,10 +665,6 @@ html {
   }
 
   /* ---Video Journey Section--- */
-  .video-slider-switcher:hover {
-    cursor: pointer;
-    filter: brightness(0) saturate(100%) invert(9%) sepia(40%) saturate(6704%) hue-rotate(352deg) brightness(105%) contrast(103%);
-  }
   .video-time-progress:hover,
   .video-volume-progress:hover {
     cursor: pointer;
@@ -577,10 +672,42 @@ html {
   .video-controls input[type="range"]::-webkit-slider-thumb:hover {
     background: var(--color-gray-lightest);
   }
+  .video-play-center:hover {
+    cursor: pointer;
+    transform: scale(105%);
+  }
+  .video-play-controls:hover,
+  .video-volume:hover,
+  .video-fullscreen:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(63%) sepia(13%) saturate(11%) hue-rotate(316deg) brightness(94%) contrast(94%);
+  }
+  .video-preview-play:hover {
+    cursor: pointer;
+    background-color: var(--color-red);
+  }
+  .video-slider-switcher:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(9%) sepia(40%) saturate(6704%) hue-rotate(352deg) brightness(105%) contrast(103%);
+  }
+  .double-arrow:hover {
+    cursor: pointer;
+    filter: brightness(0) saturate(100%) invert(9%) sepia(40%) saturate(6704%) hue-rotate(352deg) brightness(105%) contrast(103%);
+  }
+
 
   /* ---Tickets Section---*/
   .tickets-type-item input:hover,
   .tickets-type-item label:hover {
+    cursor: pointer;
+    color: var(--color-gold);
+  }
+  .btn-tickets:hover {
+    cursor: pointer;
+    color: var(--color-dark);
+    background: var(--color-gold);
+  }
+  .btn-input-number:hover {
     cursor: pointer;
     color: var(--color-gold);
   }
