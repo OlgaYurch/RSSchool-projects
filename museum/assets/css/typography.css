@@ -3,13 +3,13 @@
 @font-face {
   font-family: 'Roboto';
   src: url(../fonts/Roboto.woff) format('woff'),
-      url(../fonts/Roboto.ttf) format('ttf');
+      url(../fonts/Roboto.ttf) format('truetype');
   font-display: auto;
 }
 @font-face {
   font-family: 'Forum';
   src: url(../fonts/Forum.woff) format('woff'),
-      url(../fonts/Forum.ttf) format('ttf');
+      url(../fonts/Forum.ttf) format('truetype');
   font-display: auto;
 }
 
@@ -30,6 +30,27 @@
 }
 .red {
   color: var(--color-red);
+}
+.bg-dark {
+  background: var(--color-bg-dark);
+}
+.bg-dark-light {
+  background: var(--color-dark-light);
+}
+.bg-red-light {
+  background: var(--coclor-red-light);
+}
+.bg-red {
+  background: var(--color-red);
+}
+.bg-light {
+  background: var(--color-light);
+}
+.bg-gray-lighter {
+  background: var(--color-gray-lighter);
+}
+.bg-gray-darker {
+  background: var(--color-gray-darker);
 }
 .main-title {
   font-family: 'Forum';
