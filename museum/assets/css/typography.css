@@ -2,14 +2,12 @@
 
 @font-face {
   font-family: 'Roboto';
-  src: url(../fonts/Roboto.woff2) format('woff2'),
-        url(../fonts/Roboto.woff) format('woff');
+  src: url(../fonts/Roboto.woff) format('woff');
   font-display: swap;
 }
 @font-face {
   font-family: 'Forum';
-  src: url(../fonts/Forum.woff2) format('woff2'),
-        url(../fonts/Forum.woff) format('woff');
+  src: url(../fonts/Forum.woff) format('woff');
   font-display: swap;
 }
 
