@@ -742,6 +742,68 @@ html {
     top: 0;
   }
 
+  /* ---Video Journey Section--- */
+  .video-section {
+    padding: 55px 0 60px 0;
+    gap: 30px;
+  }
+  .video-section-title-block p {
+    display: none;
+  }
+  .main-video video {
+    height: 444px;
+  }
+  .video-play-center {
+    width: 152px;
+    height: 152px;
+    background-size: 63px 83px;
+    top: 28%;
+  }
+  .video-controls {
+    height: 60px;
+    gap: 0;
+    padding: 0 40px;
+  }
+  .video-time-progress {
+    width: 564px;
+  }
+  .video-volume {
+    width: 26px;
+    height: 20px;
+  }
+  .video-volume-progress {
+    width: 143px;
+  }
+  .video-fullscreen {
+    width: 26px;
+    height: 26px;
+  }
+  .video-preview-item {
+    width: 300px;
+    height: 170px;
+  }
+  .video-preview-item video {
+    width: 300px;
+    height: 170px;
+  }
+  .video-preview-play {
+    top: 36%;
+    left: 38%;
+  }
+  .video-preview-title-block {
+    width: 255px;
+    justify-content: space-between;
+  }
+  .video-preview-title-block p {
+    display: block;
+    max-width: 190px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+  }
+
+
 }
 
 @media (max-width: 1024px) and (hover: hover) {

@@ -244,6 +244,9 @@
   .text400 {
     font-size: 20px;
   }
+  .text400-s {
+    line-height: 38px;
+  }
 }
 
 @media (hover:hover) {
