@@ -650,6 +650,9 @@ html {
   .container {
     width: 984px;
   }
+  .parallax {
+    background-size: contain;
+  }
   .section-title-block {
     gap: 10px;
   }
@@ -848,7 +851,34 @@ html {
     align-self: start;
   }
 
-
+  /* ---Contacts Section--- */
+  .contacts-section {
+    padding: 55px 0 63px;
+    gap: 60px;
+  }
+  .contacts-texts {
+    gap: 30px;
+  }
+  .contacts {
+    gap: 0;
+  }
+  .contacts-map {
+    width: 694px;
+    height: 454px;
+  }
+  /* ---Footer--- */
+  .info-block {
+    padding: 62px 0 40px;
+  }
+  .header-repeat {
+    gap: 43px;
+  }
+  .nav-repeat {
+    width: 313px;
+  }
+  .list-repeat {
+    line-height: 3;
+  }
 }
 
 @media (max-width: 1024px) and (hover: hover) {

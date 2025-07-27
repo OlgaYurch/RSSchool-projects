@@ -225,6 +225,10 @@
     font-size: 28px;
     letter-spacing: 3px;
   }
+  .block-title500 {
+    font-size: 24px;
+    line-height: 115%;
+  }
   .text200 {
     font-size: 20px;
   }
