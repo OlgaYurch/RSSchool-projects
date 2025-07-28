@@ -921,6 +921,7 @@ body.burger-open {
     padding: 0 20px;
     gap: 100px;
     transform: translateX(-100%);
+    z-index: 10;
   }
   .burger1024.open {
     transform: translateX(0);
