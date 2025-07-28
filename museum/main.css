@@ -803,6 +803,7 @@ body.burger-open {
   .video-volume {
     width: 26px;
     height: 20px;
+    background-size: cover;
   }
   .video-volume-progress {
     width: 143px;
@@ -810,6 +811,7 @@ body.burger-open {
   .video-fullscreen {
     width: 26px;
     height: 26px;
+    background-size: cover;
   }
   .video-preview-item {
     width: 300px;
@@ -976,9 +978,205 @@ body.burger-open {
   .container {
     width: calc(768px - 40px);
   }
+  .section-title-block {
+    gap: 25px;
+  }
+  .parallax {
+    height: 300px;
+  }
+
   /* ---Header--- */
   .header {
     height: 120px;
+  }
+
+  /* ---Welcome Section--- */
+  .welcome-section {
+    position: static;
+    flex-direction: column;
+    margin: 0 auto;
+    gap: 50px;
+  }
+  .welcom-text-block {
+    position: static;
+    align-items: center;
+    text-align: center;
+    gap: 25px;
+    z-index: 0;
+  }
+  .btn-welcome {
+    display: none;
+  }
+  .slider-container {
+    max-width: 100%;
+    margin: 0 auto;
+    height: auto;
+  }
+  .slider-img {
+    height: auto;
+  }
+  .slider-container::before {
+    display: none;
+  }
+  .controls {
+    width: 100%;
+    position: static;
+    padding: 25px 0 31px;
+  }
+
+  /* ---Virtual Tour Section--- */
+  .virtual-tour-section {
+    padding: 40px 0 80px;
+    gap: 40px;
+  }
+  .tour-cards {
+    gap: 40px 56px;
+  }
+  .tour-card {
+    max-width: 280px;
+  }
+  /* ---Picture Explore Section--- */
+  .explore-section {
+    padding: 45px 0 30px;
+    gap: 38px;
+  }
+  .explore-texts {
+    display: none;
+  }
+  .swipe-container {
+    width: 100%;
+  }
+
+  /* ---Video Journey Section--- */
+  .video-section {
+    padding: 40px 0 80px;
+    gap: 25px;
+  }
+  .video-slider-container {
+    gap: 20px;
+  }
+  .main-video video {
+    height: calc(386px - 63px);
+  }
+  .video-play-center {
+    width: 80px;
+    height: 80px;
+    background-size: 33px 44px;
+    top: 32%;
+    left: 45%;
+    border: 3px solid var(--color-light);
+  }
+  .video-controls {
+    position: relative;
+    height: 63px;
+    padding: 0 30px;
+  }
+  .video-time-progress {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 5px;
+  }
+  .video-volume-progress {
+    width: 486px;
+    height: 5px;
+  }
+  .video-preview-container {
+    gap: 20px;
+  }
+  .video-preview-item {
+    width: 354px;
+    height: 199px;
+  }
+  .video-preview-item video {
+    width: 354px;
+    height: 199px;
+  }
+  .video-preview-play {
+    left: 40%;
+  }
+  .video-preview-title-block {
+    width: 309px;
+  }
+  .video-preview-title-block p {
+    max-width: 183px;
+  }
+
+  /* ---Art Gallery Section--- */
+  .gallery-section {
+    gap: 40px;
+    padding: 40px 0 0;
+  }
+  .gallery-container {
+    height: calc(1220px - 80px - 58px);
+  }
+  .gallery-images {
+    gap: 24px;
+  }
+  .gallery-column {
+    max-width: 50%;
+  }
+  .col-right {
+    display: none;
+  }
+
+  /* ---Tickets Section---*/
+  .tickets-section {
+    padding: 40px 0;
+    gap: 40px;
+  }
+  .tickets-info-block {
+    padding-left: calc(444px + 60px);
+    background-size: 444px 340px;
+    gap: 43px;
+  }
+  .tickets-amount-items {
+    gap: 20px;
+    padding: 50px 0 40px;
+  }
+
+  /* ---Contacts Section--- */
+  .contacts-section {
+    padding: 40px 0 70px;
+    gap: 40px;
+  }
+  .contacts-info {
+    flex-direction: column;
+    gap: 35px;
+  }
+  .contacts-texts {
+    gap: 35px;
+  }
+  .contacts-map {
+    width: 100%;
+    height: auto;
+  }
+
+  /* ---Footer--- */
+  .info-block {
+    flex-direction: column;
+    padding: 55px 0 45px;
+    gap: 45px;
+  }
+  .header-repeat {
+    width: 100%;
+    gap: 100px;
+    height: 121px;
+  }
+  .list-repeat {
+    line-height: 2.7;
+    column-gap: 200px;
+  }
+  .socials {
+    max-width: 88%;
+    padding-bottom: 0;
+  }
+  .footer::before {
+    bottom: 110px;
+  }
+  .creator-info {
+    padding: 40px 0 50px;
   }
 }
 
