@@ -31,7 +31,6 @@ document.addEventListener('click', event => {
   const isClickOnButton = burgerBtn.contains(event.target);
   if (!isClickInsideMenu && !isClickOnButton) {
     burgerMenu1024.classList.remove('open');
-    // burgerMenu1024.close();
     burgerMenu1024.classList.add('hidden');
     burgerBtn.classList.remove('open');
     document.body.classList.remove('burger-open');
@@ -42,7 +41,7 @@ document.addEventListener('click', event => {
 
 console.log(
   `Самооценка работы.
-  Количество баллов - 58 из 160.
+  Количество баллов - 94 из 160.
 
   1. Вёрстка соответствует макету. Ширина экрана 1024px +36/36
     - блок <header> +4/4
@@ -54,16 +53,16 @@ console.log(
     - секция Tickets +4/4
     - секция Contacts +4/4
     - блок <footer> +4/4
- 2. Вёрстка соответствует макету. Ширина экрана 768px +0/36
-    - блок <header> +0/4
-    - секция Welcome +0/4
-    - секция Visiting +0/4
-    - секция Explore +0/4
-    - секция Video +0/4
-    - секция Gallery +0/4
-    - секция Tickets +0/4
-    - секция Contacts +0/4
-    - блок <footer> +0/4
+ 2. Вёрстка соответствует макету. Ширина экрана 768px +36/36
+    - блок <header> +4/4
+    - секция Welcome +4/4
+    - секция Visiting +4/4
+    - секция Explore +4/4
+    - секция Video +4/4
+    - секция Gallery +4/4
+    - секция Tickets +4/4
+    - секция Contacts +4/4
+    - блок <footer> +4/4
 3. Вёрстка соответствует макету. Ширина экрана 420px +0/36
     - блок <header> +0/4
     - секция Welcome +0/4
