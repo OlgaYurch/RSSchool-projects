@@ -680,10 +680,10 @@ body.burger-open {
 
 @media screen and (max-width: 1024px) {
   .container {
-    width: 984px;
+    width: calc(1024px - 40px);
   }
   .parallax {
-    background-size: contain;
+    background-position: center;
   }
   .section-title-block {
     gap: 10px;
@@ -703,19 +703,17 @@ body.burger-open {
   }
 
   /* ---Welcome section--- */
-  .welcome-section {
-    gap: 72px;
-  }
   .welcom-text-block {
-    gap: 50px;
-    margin-top: 50px;
+    gap: 55px;
+    top: 50px;
   }
   .btn-welcome {
     width: 300px;
     height: 60px;
   }
-  .welcom-text-block {
-    gap: 55px;
+  .slider-container {
+    max-width: 700px;
+    height: calc(525px + 60px);
   }
   .controls {
     gap: 45px;
