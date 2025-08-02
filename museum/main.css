@@ -7,9 +7,6 @@
 html {
   scroll-behavior: smooth;
 }
-body.burger-open {
-  overflow: hidden;
-}
 .container {
   max-width: 1440px;
   width: 1440px;
@@ -116,6 +113,10 @@ body.burger-open {
   border-radius: 10px;
   border: none;
 }
+.welcom-text-block.burger-open {
+  visibility: hidden;
+  opacity: 0;
+}
 .slider-container {
   max-width: 1000px;
   height: 810px;
@@ -132,6 +133,9 @@ body.burger-open {
 .slider-images {
   width: 100%;
 }
+.slider-images img {
+    width: 100%;
+  }
 .controls {
   width: 600px;
   display: flex;
@@ -913,8 +917,9 @@ body.burger-open {
   }
 
   /* ---Burger Menu 1024--- */
-  .burger1024 {
-    width: 100vw;
+  .burger-menu {
+    width: 297px;
+    height: 585px;
     position: absolute;
     top: 130px;
     display: flex;
@@ -923,37 +928,21 @@ body.burger-open {
     transform: translateX(-100%);
     z-index: 10;
   }
-  .burger1024.open {
+  .burger-menu.open {
     transform: translateX(0);
   }
-  .nav1024 {
+  .nav-burger {
     padding: 35px 0 0 55px;
   }
-  .list1024 {
+  .list-burger {
     width: 122px;
     display: flex;
     flex-direction: column;
     gap: 25px;
   }
-  .item1024 {
+  .item-burger {
     display: flex;
     justify-content: space-between;
-  }
-  .burger1024-slider-container {
-    max-width: 727px;
-    height: 585px;
-    position: relative;
-  }
-  .slider-images {
-    width: 100%;
-  }
-  .slider-images img {
-    width: 100%;
-  }
-  .controls1024 {
-    width: 100%;
-    position: absolute;
-    bottom: 0;
   }
 }
 

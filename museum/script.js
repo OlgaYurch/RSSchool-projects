@@ -1,39 +1,40 @@
 const burgerBtn = document.querySelector('.burger');
-const burgerMenu1024 = document.querySelector('.burger1024');
-const menu1024Items = burgerMenu1024.querySelectorAll('.item1024');
+const burgerMenu = document.querySelector('.burger-menu');
+const burgerMenuItems = burgerMenu.querySelectorAll('.item-menu');
+const welcomeTextBlock = document.querySelector('.welcom-text-block');
 
 burgerBtn.addEventListener('click', () => {
-  const isOpen = burgerMenu1024.classList.contains('open');
+  const isOpen = burgerMenu.classList.contains('open');
   if (isOpen) {
-    burgerMenu1024.classList.remove('open');
-    burgerMenu1024.classList.add('hidden');
+    burgerMenu.classList.remove('open');
+    burgerMenu.classList.add('hidden');
     burgerBtn.classList.remove('open');
-    document.body.classList.remove('burger-open');
+    welcomeTextBlock.classList.remove('burger-open');
   } else {
-    burgerMenu1024.classList.remove('hidden');
-    burgerMenu1024.classList.add('open');
+    burgerMenu.classList.remove('hidden');
+    burgerMenu.classList.add('open');
     burgerBtn.classList.add('open');
-    document.body.classList.add('burger-open');
+    welcomeTextBlock.classList.add('burger-open');
   }
 });
 
-menu1024Items.forEach(item => {
+burgerMenuItems.forEach(item => {
   item.addEventListener('click', () => {
-    burgerMenu1024.classList.remove('open');
-    burgerMenu1024.classList.add('hidden');
+    burgerMenu.classList.remove('open');
+    burgerMenu.classList.add('hidden');
     burgerBtn.classList.remove('open');
-    document.body.classList.remove('burger-open');
+    welcomeTextBlock.classList.remove('burger-open');
   });
 });
 
 document.addEventListener('click', event => {
-  const isClickInsideMenu = burgerMenu1024.contains(event.target);
+  const isClickInsideMenu = burgerMenu.contains(event.target);
   const isClickOnButton = burgerBtn.contains(event.target);
   if (!isClickInsideMenu && !isClickOnButton) {
-    burgerMenu1024.classList.remove('open');
-    burgerMenu1024.classList.add('hidden');
+    burgerMenu.classList.remove('open');
+    burgerMenu.classList.add('hidden');
     burgerBtn.classList.remove('open');
-    document.body.classList.remove('burger-open');
+    welcomeTextBlock.classList.remove('burger-open');
   }
 });
 
