@@ -916,7 +916,7 @@ html {
     line-height: 3;
   }
 
-  /* ---Burger Menu 1024--- */
+  /* ---Burger Menu--- */
   .burger-menu {
     width: 297px;
     height: 585px;
@@ -924,9 +924,9 @@ html {
     top: 130px;
     display: flex;
     padding: 0 20px;
-    gap: 100px;
     transform: translateX(-100%);
     z-index: 10;
+    overflow: hidden;
   }
   .burger-menu.open {
     transform: translateX(0);
@@ -943,6 +943,9 @@ html {
   .item-burger {
     display: flex;
     justify-content: space-between;
+  }
+  .burger-content {
+    display: none;
   }
 }
 
@@ -1167,6 +1170,44 @@ html {
   }
   .creator-info {
     padding: 40px 0 50px;
+  }
+
+  /* ---Burger Menu--- */
+  .burger-menu {
+    width: 100%;
+    height: auto;
+    position: absolute;
+    top: 120px;
+    padding: 35px 55px;
+    flex-direction: column;
+    gap: 35px;
+    overflow: visible;
+  }
+  .burger-content {
+    display: flex;
+    flex-direction: column;
+    gap: 35px;
+  }
+  .burger-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .burger-img:nth-child(1) {
+    width: 100%;
+  }
+  .burger-img:nth-child(2),
+  .burger-img:nth-child(3) {
+    max-width: 50%;
+  }
+  .burger-line {
+    height: 1px;
+  }
+  .burger-socials {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
   }
 }
 
