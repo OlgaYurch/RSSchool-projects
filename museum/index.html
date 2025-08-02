@@ -269,48 +269,51 @@
             <hr class="section-title-underline bg-red">
           </div>
           <div class="tickets-info-block">
-            <div class="tickets-parameters">
-              <div class="tickets-type-list">
-                <h4 class="block-title700">Ticket Type</h4>
-                <div class="tickets-type-items">
-                  <div class="tickets-type-item">
-                    <input type="radio" name="tickets-type" id="permanent" checked>
-                    <label for="permanent" class="text300">Permanent exhibition</label>
-                  </div>
-                  <div class="tickets-type-item">
-                    <input type="radio" name="tickets-type" id="temporary">
-                    <label for="temporary" class="text300">Temporary exhibition</label>
-                  </div>
-                  <div class="tickets-type-item">
-                    <input type="radio" name="tickets-type" id="combined">
-                    <label for="combined" class="text300">Combined Admission</label>
-                  </div>
-                </div>
-              </div>
-              <div class="tickets-amount">
-                <h4 class="block-title700">Amount</h4>
-                <div class="tickets-amount-items">
-                  <div class="tickets-amount-item">
-                    <label for="basic-ticket" class="text300">Basic 18&plus;</label>
-                    <div class="input-number-block">
-                      <button class="btn-input-number btn-input-number-down text400-l dark js-input-number-basic-down">&minus;</button>
-                      <input type="number" name="basic-ticket" id="basic-ticket" value="1" min="0" class="text300">
-                      <button class="btn-input-number btn-input-number-up text400-l dark js-input-number-basic-up">&plus;</button>
+            <div class="tickets-img"></div>
+            <div class="tickets-book-parametrs">
+              <div class="tickets-parameters">
+                <div class="tickets-type-list">
+                  <h4 class="block-title700">Ticket Type</h4>
+                  <div class="tickets-type-items">
+                    <div class="tickets-type-item">
+                      <input type="radio" name="tickets-type" id="permanent" checked>
+                      <label for="permanent" class="text300">Permanent exhibition</label>
                     </div>
-                  </div>
-                  <div class="tickets-amount-item">
-                    <label for="senior-ticket" class="text300">Senior 65&plus;</label>
-                    <div class="input-number-block">
-                      <button class="btn-input-number btn-input-number-down text400-l dark js-input-number-senior-down">&minus;</button>
-                      <input type="number" name="senior-ticket" id="senior-ticket" value="1" min="0" class="text300">
-                      <button class="btn-input-number btn-input-number-up text400-l dark js-input-number-senior-up">&plus;</button>
+                    <div class="tickets-type-item">
+                      <input type="radio" name="tickets-type" id="temporary">
+                      <label for="temporary" class="text300">Temporary exhibition</label>
+                    </div>
+                    <div class="tickets-type-item">
+                      <input type="radio" name="tickets-type" id="combined">
+                      <label for="combined" class="text300">Combined Admission</label>
                     </div>
                   </div>
                 </div>
-                <p class="block-title700-l">Total &euro;<span class="js-total-cost">&nbsp;&nbsp;220</span></p>
+                <div class="tickets-amount">
+                  <h4 class="block-title700">Amount</h4>
+                  <div class="tickets-amount-items">
+                    <div class="tickets-amount-item">
+                      <label for="basic-ticket" class="text300">Basic 18&plus;</label>
+                      <div class="input-number-block">
+                        <button class="btn-input-number btn-input-number-down text400-l dark js-input-number-basic-down">&minus;</button>
+                        <input type="number" name="basic-ticket" id="basic-ticket" value="1" min="0" class="text300">
+                        <button class="btn-input-number btn-input-number-up text400-l dark js-input-number-basic-up">&plus;</button>
+                      </div>
+                    </div>
+                    <div class="tickets-amount-item">
+                      <label for="senior-ticket" class="text300">Senior 65&plus;</label>
+                      <div class="input-number-block">
+                        <button class="btn-input-number btn-input-number-down text400-l dark js-input-number-senior-down">&minus;</button>
+                        <input type="number" name="senior-ticket" id="senior-ticket" value="1" min="0" class="text300">
+                        <button class="btn-input-number btn-input-number-up text400-l dark js-input-number-senior-up">&plus;</button>
+                      </div>
+                    </div>
+                  </div>
+                  <p class="block-title700-l">Total &euro;<span class="js-total-cost">&nbsp;&nbsp;220</span></p>
+                </div>
               </div>
+              <button class="btn-tickets bg-dark text300-link light">Buy Now</button>
             </div>
-            <button class="btn-tickets bg-dark text300-link light">Buy Now</button>
           </div>
         </div>
       </section>
@@ -383,7 +386,7 @@
       </div>
       <div class="creator-info">
         <p class="text200-link light">&copy; 2021</p>
-        <a href="https://rs.school/courses/javascript-ru" class="link text200-link light">The Rolling Scopes School</a>
+        <a href="https://rs.school/courses/javascript-ru" class="link text200-link light school-link">The Rolling Scopes School</a>
         <a href="https://github.com/OlgaYurch" class="link text200-link light">Username</a>
       </div>
     </div>
@@ -560,11 +563,11 @@
     </nav>
     <div class="burger-content">
       <div class="burger-images">
-        <img src="assets/img/burger/burger1.webp" alt="Louvre -Image 1" class="burger-img">
-        <img src="assets/img/burger/burger2.webp" alt="Louvre -Image 2" class="burger-img">
-        <img src="assets/img/burger/burger3.webp" alt="Louvre -Image 3" class="burger-img">
+        <div class="burger-img"></div>
+        <div class="burger-img"></div>
+        <div class="burger-img"></div>
       </div>
-      <hr class="burger-line bg-light">
+      <hr class="burger-menu-line bg-light">
       <ul class="burger-socials">
         <li class="social">
           <a href="https://www.youtube.com/user/louvre" class="link social-link bg-dark" target="_blank" rel="noopener noreferrer">
