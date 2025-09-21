@@ -44,6 +44,17 @@ html {
   opacity: 0;
 }
 
+/* ---Typography--- */
+.link-16 {
+  font-family: Oswald;
+  font-weight: 400;
+  font-size: 16px;
+  text-decoration: none;
+  text-transform: uppercase;
+  color: var(--color-white);
+  line-height: 24px;
+}
+
 /* ---Header--- */
 .header-container {
   justify-content: space-between;
@@ -71,18 +82,9 @@ html {
 .nav-item {
   padding: 18px 20px;
 }
-.nav-item-link {
-  font-family: Oswald;
-  font-weight: 400;
-  font-size: 16px;
-  text-decoration: none;
-  text-transform: uppercase;
-  color: var(--color-white);
-  line-height: 24px;
-}
 
 @media (hover:hover) {
-  .nav-item-link:hover {
+  .link-16:hover {
     cursor: pointer;
     color: var(--color-red);
   }
