@@ -37,22 +37,33 @@ html {
   margin: 0 auto;
 }
 
-/* ---Titles--- */
+/* ---Typography--- */
 .main-title {
   width: 0;
   height: 0;
   opacity: 0;
 }
-
-/* ---Typography--- */
+.block-title {
+  font-family: Oswald;
+  font-weight: 400;
+  font-size: 20px;
+  text-decoration: none;
+  text-transform: uppercase;
+  line-height: 28px;
+}
 .link-16 {
   font-family: Oswald;
   font-weight: 400;
   font-size: 16px;
   text-decoration: none;
   text-transform: uppercase;
-  color: var(--color-white);
   line-height: 24px;
+}
+.text-white {
+  color: var(--color-white);
+}
+.text-black {
+  color: var(--color-black);
 }
 
 /* ---Header--- */
@@ -83,9 +94,52 @@ html {
   padding: 18px 20px;
 }
 
+/* ---Footer--- */
+.footer-form-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  padding: 40px 0 20px;
+}
+.input-book-shoot-form {
+  width: 380px;
+  padding: 18px 12px;
+  border: 1px solid var(--color-black);
+}
+.input-book-shoot-form:focus {
+  border: 1px solid var(--color-red);
+  outline: none;
+}
+.btn-text {
+  width: 200px;
+  height: 60px;
+  padding: 18px 20px;
+  color: var(--color-white);
+  background: var(--color-black);
+  border: none;
+}
+.footer-socials-block {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+.social-link {
+  padding: 18px 20px;
+}
+
 @media (hover:hover) {
-  .link-16:hover {
+  .text-white:hover {
     cursor: pointer;
     color: var(--color-red);
+  }
+  .input-book-shoot-form:hover {
+    cursor: pointer;
+    border: 1px solid var(--color-red);
+  }
+  .btn-text:hover {
+    cursor: pointer;
+    color: var(--color-black);
+    background: var(--color-red);
   }
 }
