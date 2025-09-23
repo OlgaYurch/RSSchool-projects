@@ -36,6 +36,14 @@ html {
   width: 100%;
   margin: 0 auto;
 }
+.btn-text {
+  /* width: 200px; */
+  height: 60px;
+  padding: 18px 20px;
+  color: var(--color-white);
+  background: var(--color-black);
+  border: none;
+}
 
 /* ---Typography--- */
 .main-title {
@@ -43,11 +51,17 @@ html {
   height: 0;
   opacity: 0;
 }
+.section-title {
+  font-family: Oswald;
+  font-weight: 400;
+  font-size: 32px;
+  text-transform: uppercase;
+  line-height: 40px;
+}
 .block-title {
   font-family: Oswald;
   font-weight: 400;
   font-size: 20px;
-  text-decoration: none;
   text-transform: uppercase;
   line-height: 28px;
 }
@@ -57,6 +71,21 @@ html {
   font-size: 16px;
   text-decoration: none;
   text-transform: uppercase;
+  line-height: 24px;
+}
+.description {
+  font-family: Mulish;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+}
+.btn-description {
+  font-style: oblique;
+}
+.card-price {
+  font-family: Oswald;
+  font-weight: 400;
+  font-size: 16px;
   line-height: 24px;
 }
 .text-white {
@@ -94,6 +123,43 @@ html {
   padding: 18px 20px;
 }
 
+/* ---Price Section--- */
+.price-container {
+  flex-direction: column;
+  gap: 40px;
+  padding: 60px 20px;
+}
+.title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.cards-block {
+  display: flex;
+  gap: 40px;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 320px;
+  height: 500px;
+  border: 1px solid var(--color-black);
+  padding: 24px;
+}
+.card-block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.card-descriptions {
+  list-style-type: square;
+  padding-left: 8px;
+}
+.card-descriptions li {
+  margin-left: 10px;
+}
+
 /* ---Footer--- */
 .footer-form-block {
   display: flex;
@@ -111,13 +177,8 @@ html {
   border: 1px solid var(--color-red);
   outline: none;
 }
-.btn-text {
+.footer-btn {
   width: 200px;
-  height: 60px;
-  padding: 18px 20px;
-  color: var(--color-white);
-  background: var(--color-black);
-  border: none;
 }
 .footer-socials-block {
   display: flex;
@@ -139,6 +200,14 @@ html {
   }
   .btn-text:hover {
     cursor: pointer;
+    color: var(--color-black);
+    background: var(--color-red);
+  }
+  .card:hover {
+    cursor: pointer;
+    border: 1px solid var(--color-red);
+  }
+  .card:hover .card-block button {
     color: var(--color-black);
     background: var(--color-red);
   }
