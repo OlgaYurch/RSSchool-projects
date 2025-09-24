@@ -23,6 +23,7 @@ html {
   font-family: 'Mulish';
   src: url(assets/fonts/Mulish.woff2) format('woff2');
 }
+
 /* ---General Styles--- */
 .bg-dark {
   background: var(--color-black);
@@ -37,20 +38,19 @@ html {
   margin: 0 auto;
 }
 .btn-text {
-  /* width: 200px; */
   height: 60px;
   padding: 18px 20px;
   color: var(--color-white);
   background: var(--color-black);
   border: none;
 }
-
-/* ---Typography--- */
-.main-title {
+.hidden {
   width: 0;
   height: 0;
   opacity: 0;
 }
+
+/* ---Typography--- */
 .section-title {
   font-family: Oswald;
   font-weight: 400;
@@ -122,6 +122,9 @@ html {
 .nav-item {
   padding: 18px 20px;
 }
+.nav-link {
+  color: var(--color-white);
+}
 
 /* ---About Me Section--- */
 .about-container {
@@ -191,6 +194,38 @@ html {
   margin-left: 10px;
 }
 
+/* ---FAQ Section--- */
+.faq-container {
+  padding: 60px 20px;
+  gap: 40px;
+}
+.faq-title-block,
+.qa-list {
+  width: calc(100% / 2 - 40px);
+}
+.qa-item {
+  border-bottom: 1px solid var(--color-white);
+}
+.answer {
+  padding-bottom: 20px;
+}
+.question {
+  padding: 18px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.answer-close {
+  width: 15.5px;
+}
+.answer-open {
+  width: 15.5px;
+  height: 15.5px;
+}
+.question-item {
+  color: var(--color-white);
+}
+
 /* ---Footer--- */
 .footer-form-block {
   display: flex;
@@ -218,10 +253,11 @@ html {
 }
 .social-link {
   padding: 18px 20px;
+  color: var(--color-white);
 }
 
 @media (hover:hover) {
-  .text-white:hover {
+  .nav-link:hover {
     cursor: pointer;
     color: var(--color-red);
   }
@@ -241,5 +277,19 @@ html {
   .card:hover .card-block button {
     color: var(--color-black);
     background: var(--color-red);
+  }
+  .question:hover .question-item {
+    cursor: pointer;
+    color: var(--color-red);
+  }
+  .question:hover .answer-open {
+    filter: brightness(0) saturate(100%) invert(49%) sepia(98%) saturate(4311%) hue-rotate(336deg) brightness(103%) contrast(118%);
+  }
+  .question:hover .answer-close {
+    filter: brightness(0) saturate(100%) invert(49%) sepia(98%) saturate(4311%) hue-rotate(336deg) brightness(103%) contrast(118%);
+  }
+  .social-link:hover {
+    cursor: pointer;
+    color: var(--color-red);
   }
 }

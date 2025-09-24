@@ -11,24 +11,24 @@
   <header class="header bg-dark">
     <div class="container header-container">
       <a href="#" class="logo-img" aria-label="Go to the top of page">
-        <h1 class="main-title">Portfolio</h1>
+        <h1 class="hidden">Portfolio</h1>
       </a>
       <nav class="nav-block">
         <ul class="nav-list">
           <li class="nav-item">
-            <a href="#about" class="link-16 text-white" aria-label="Read info about me">About Me</a>
+            <a href="#about" class="nav-link link-16" aria-label="Read info about me">About Me</a>
           </li>
           <li class="nav-item">
-            <a href="#portfolio" class="link-16 text-white" aria-label="View my portfolio">Portfolio</a>
+            <a href="#portfolio" class="nav-link link-16" aria-label="View my portfolio">Portfolio</a>
           </li>
           <li class="nav-item">
-            <a href="#price" class="link-16 text-white" aria-label="Choose your package">Price</a>
+            <a href="#price" class="nav-link link-16" aria-label="Choose your package">Price</a>
           </li>
           <li class="nav-item">
-            <a href="#faq" class="link-16 text-white" aria-label="Go to FAQ section">FAQ</a>
+            <a href="#faq" class="nav-link link-16" aria-label="Go to FAQ section">FAQ</a>
           </li>
           <li class="nav-item">
-            <a href="#footer" class="link-16 text-white" aria-label="Contact me">Contacts</a>
+            <a href="#footer" class="nav-link link-16" aria-label="Contact me">Contacts</a>
           </li>
         </ul>
       </nav>
@@ -138,9 +138,74 @@
         </div>
       </div>
     </section>
-    <section id="faq"></section>
+    <section id="faq" class="bg-dark">
+      <div class="container faq-container">
+        <div class="title-block faq-title-block">
+          <h2 class="section-title text-white">Frequently Asked Questions</h2>
+          <p class="description text-white">Everything You Wanted to Ask (and a Bit More)</p>
+        </div>
+        <div class="qa-list">
+          <div class="qa-item">
+            <div class="question">
+              <p class="block-title question-item">How do I book a shoot?</p>
+              <img src="assets/icons/minus.webp" class="answer-close" alt="Minus - Close answer">
+            </div>
+            <p class="description text-white answer">Super simple – just message me through any convenient platform (Instagram, Telegram, WhatsApp, or the contact form on this site). We&apos;ll discuss your preferred date, city, and session type. Once confirmed, I&apos;ll reserve the date for you and send over preparation tips.</p>
+          </div>
+          <div class="qa-item">
+            <div class="question">
+              <p class="block-title question-item">Can I choose the location myself?</p>
+              <img src="assets/icons/plus.webp" class="answer-open" alt="Plus - Open answer">
+            </div>
+            <p class="description text-white hidden">Absolutely! If there&apos;s a special place you love or have in mind — I&apos;m happy to shoot there. If you&apos;re unsure, I can suggest beautiful spots with great lighting and atmosphere, tailored to your vision and mood.</p>
+          </div>
+          <div class="qa-item">
+            <div class="question">
+              <p class="block-title question-item">How long does the shoot take?</p>
+              <img src="assets/icons/plus.webp" class="answer-open" alt="Plus - Open answer">
+            </div>
+            <p class="description text-white hidden">That depends on the package you choose. On average, sessions last from 1 to 4 hours. We&apos;l plan the pace and type of shoot together — from relaxed city strolls and love stories to more dynamic or editorial sessions.</p>
+          </div>
+          <div class="qa-item">
+            <div class="question">
+              <p class="block-title question-item">When will I receive the photos?</p>
+              <img src="assets/icons/plus.webp" class="answer-open" alt="Plus - Open answer">
+            </div>
+            <p class="description text-white hidden">You&apos;ll receive your edited photos within 7–14 days. For event and wedding sessions — up to 30 days. I deliver them in a stylish online gallery, where you can download them in full quality or easily share with friends and family.</p>
+          </div>
+          <div class="qa-item">
+            <div class="question">
+              <p class="block-title question-item">Will you help me pose?</p>
+              <img src="assets/icons/plus.webp" class="answer-open" alt="Plus - Open answer">
+            </div>
+            <p class="description text-white hidden">Definitely! I&apos;ll guide you gently throughout the session — where to look, how to move, how to relax. The goal is to make you feel comfortable and natural. My approach is relaxed, and I&apos;ll never force awkward poses. The result? Real, expressive, and beautiful photos.</p>
+          </div>
+          <div class="qa-item">
+            <div class="question">
+              <p class="block-title question-item">What should I wear?</p>
+              <img src="assets/icons/plus.webp" class="answer-open" alt="Plus - Open answer">
+            </div>
+            <p class="description text-white hidden">After booking, I&apos;ll send you a style guide with suggestions for colors, textures, and combinations. The most important thing is that you feel confident in your outfit. I&apos;m also happy to help you coordinate looks or plan something cohesive for couples or groups.</p>
+          </div>
+          <div class="qa-item">
+            <div class="question">
+              <p class="block-title question-item">Do you retouch the photos?</p>
+              <img src="assets/icons/plus.webp" class="answer-open" alt="Plus - Open answer">
+            </div>
+            <p class="description text-white hidden">Yes, all photos are color-corrected and lightly retouched. My editing style is clean and natural — no overdone filters or fake skin. Just you, at your best. Extra retouching is available upon request.</p>
+          </div>
+          <div class="qa-item">
+            <div class="question">
+              <p class="block-title question-item">Can I get the raw files?</p>
+              <img src="assets/icons/plus.webp" class="answer-open" alt="Plus - Open answer">
+            </div>
+            <p class="description text-white hidden">I don&apos;t deliver RAW files. My work includes not only shooting, but also careful selection and editing to create a complete and polished result. You&apos;ll receive only the best images, ready for printing, sharing, or publishing.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer class="bg-dark">
+  <footer class="bg-dark" id="footer">
     <div class="bg-white">
       <div class="container footer-form-block">
         <h3 class="block-title text-black">Like my portfolio? Sign up for a shoot!</h3>
@@ -152,11 +217,11 @@
       </div>
     </div>
     <div class="footer-socials-block">
-      <a href="https://www.instagram.com/" class="social-link link-16 text-white">Instagram</a>
-      <a href="https://web.telegram.org/" class="social-link link-16 text-white">Telegram</a>
-      <a href="https://www.whatsapp.com/" class="social-link link-16 text-white">Whatsapp</a>
-      <a href="#" class="social-link link-16 text-white">Europe</a>
-      <a href="tel:&plus;12349843572" class="social-link link-16 text-white">&plus;1&nbsp;234&nbsp;9843572</a>
+      <a href="https://www.instagram.com/" class="social-link link-16">Instagram</a>
+      <a href="https://web.telegram.org/" class="social-link link-16">Telegram</a>
+      <a href="https://www.whatsapp.com/" class="social-link link-16">Whatsapp</a>
+      <a href="#" class="social-link link-16">Europe</a>
+      <a href="tel:&plus;12349843572" class="social-link link-16">&plus;1&nbsp;234&nbsp;9843572</a>
     </div>
   </footer>
 </body>
