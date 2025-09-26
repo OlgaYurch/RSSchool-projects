@@ -51,6 +51,13 @@ html {
 }
 
 /* ---Typography--- */
+.main-title {
+  font-family: Oswald;
+  font-weight: 300;
+  font-size: 116px;
+  text-transform: uppercase;
+  line-height: 132px;
+}
 .section-title {
   font-family: Oswald;
   font-weight: 400;
@@ -81,6 +88,19 @@ html {
 }
 .btn-description {
   font-style: oblique;
+}
+.hero-vertical-text {
+  font-family: Mulish;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 16px;
+}
+.count {
+  font-family: Oswald;
+  font-weight: 300;
+  font-size: 48px;
+  text-transform: uppercase;
+  line-height: 54px;
 }
 .card-price {
   font-family: Oswald;
@@ -124,6 +144,93 @@ html {
 }
 .nav-link {
   color: var(--color-white);
+}
+
+/* ---Hero Section--- */
+.hero-container {
+  display: flex;
+  gap: 20px;
+}
+.hero-vertical-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  writing-mode: sideways-lr;
+  padding-block: 22px;
+}
+.hero-hr {
+  height: 536px;
+  width: 1px;
+}
+.hero-main-block {
+  padding: 0 20px;
+  display: flex;
+  gap: 40px;
+}
+.hero-title-block {
+  padding-bottom: 60px;
+}
+.hero-title-main {
+  padding: 160px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.hero-statistic-list {
+  display: flex;
+  gap: 60px;
+}
+.hero-statistic-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.count-description {
+  padding-left: 28px;
+}
+.scroll-down {
+  background-image: url(assets/icons/arrow-down.webp);
+  background-position: right;
+  background-repeat: no-repeat;
+  background-size: contain;
+  width: 119px;
+}
+.hero-photoblock-first {
+  width: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-img-first {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+.hero-photoblock-second {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: end;
+  padding: 60px 0;
+  width: 280px;
+}
+.hero-photo-second {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero-img-second {
+  width: 280px;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+.hero-description {
+  text-align: right;
+  max-width: 220px;
 }
 
 /* ---About Me Section--- */
