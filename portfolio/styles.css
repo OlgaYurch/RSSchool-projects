@@ -133,6 +133,9 @@ html {
   width: 60px;
   height: 60px;
 }
+.burger-btn {
+  display: none;
+}
 .nav-block {
   display: flex;
   align-items: center;
@@ -238,7 +241,7 @@ html {
 .multicolumn {
   column-count: 3;
   column-gap: 40px;
-  height: 629px;
+  max-height: 629px;
   width: 100%;
 }
 .column {
@@ -443,6 +446,169 @@ html {
 .social-link {
   padding: 18px 20px;
   color: var(--color-white);
+}
+
+@media screen and (max-width: 1390px) {
+  /* ---Hero Section--- */
+  .hero-main-block {
+    gap: 20px;
+  }
+  .hero-photoblock-first {
+    width: 200px;
+  }
+  .hero-img-first {
+    width: 200px;
+    height: 200px;
+  }
+  .hero-photoblock-second {
+    width: 240px;
+  }
+  .hero-img-second {
+    width: 240px;
+  }
+
+  /* ---About Me Section--- */
+  .multicolumn {
+    max-height: 1200px;
+  }
+}
+
+@media screen and (max-width: 1345px) {
+  /* ---Typography--- */
+  .main-title {
+    font-size: 100px;
+    line-height: 114px;
+  }
+
+  /* ---Hero Section--- */
+  .hero-photoblock-first {
+    width: 150px;
+  }
+  .hero-img-first {
+    width: 150px;
+    height: 150px;
+  }
+  .hero-photoblock-second {
+    width: 220px;
+  }
+  .hero-img-second {
+    width: 220px;
+  }
+
+  /* ---About Me Section--- */
+  .about-img {
+    height: 400px;
+  }
+
+  /* ---Price Section--- */
+  .cards-block {
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width: 1124px) {
+  /* ---Typography--- */
+  .main-title {
+    font-size: 86px;
+    line-height: 98px;
+  }
+
+  /* ---Hero Section--- */
+  .hero-photoblock-first {
+    width: 80px;
+  }
+  .hero-img-first {
+    width: 80px;
+    height: 80px;
+  }
+}
+
+@media screen and (max-width: 988px) {
+  /* ---Typography--- */
+  .main-title {
+    font-size: 68px;
+    line-height: 80px;
+  }
+
+  /* ---Hero Section--- */
+  .hero-vertical-block {
+    padding-block: 16px 14px;
+  }
+  .hero-hr {
+    height: 432px;
+  }
+  .hero-photoblock-first {
+    display: none;
+  }
+
+  /* ---About Me Section--- */
+  .multicolumn {
+    column-count: 2;
+  }
+  .about-img {
+    height: 380px;
+  }
+  .about-img-thirst {
+    display: none;
+  }
+
+  /* ---FAQ Section--- */
+  .faq-container {
+    display: flex;
+    flex-direction: column;
+  }
+  .faq-title-block,
+  .qa-list {
+    width: 100%;
+  }
+
+  /* ---Footer--- */
+  .input-book-shoot-form {
+    width: 256px;
+  }
+}
+
+@media screen and (max-width: 780px) {
+  /* ---About Me Section--- */
+  .multicolumn {
+    column-count: 1;
+    max-height: 1813px;
+  }
+  .about-img {
+    height: 729px;
+  }
+  /* ---Price Section--- */
+  .cards-block {
+    gap: 20px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  /* ---Header--- */
+  .nav-block {
+    display: none;
+  }
+  .burger-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: center;
+    gap: 6px;
+    width: 60px;
+    height: 60px;
+    padding: 25px 20px;
+  }
+  .burger-line {
+    height: 2px;
+  }
+  .burger-line:first-child {
+    width: 12px;
+  }
+  .burger-line:last-child {
+    width: 20px;
+  }
 }
 
 @media (hover:hover) {
