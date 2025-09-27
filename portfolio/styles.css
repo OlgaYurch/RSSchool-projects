@@ -37,6 +37,11 @@ html {
   width: 100%;
   margin: 0 auto;
 }
+.title-block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
 .btn-text {
   height: 60px;
   padding: 18px 20px;
@@ -206,7 +211,6 @@ html {
   width: 220px;
   height: 220px;
   object-fit: cover;
-  display: block;
 }
 .hero-photoblock-second {
   display: flex;
@@ -220,13 +224,11 @@ html {
   width: 100%;
   display: flex;
   align-items: center;
-  justify-content: center;
 }
 .hero-img-second {
   width: 280px;
   height: auto;
   object-fit: cover;
-  display: block;
 }
 .hero-description {
   text-align: right;
@@ -264,16 +266,90 @@ html {
   background-image: url(assets/images/img-photographer-3.webp);
 }
 
+/* ---Portfolio Section--- */
+.portfolio-container {
+  padding: 60px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  overflow: hidden;
+}
+.portfolio-title-block {
+  max-width: 1440px;
+  padding: 0 20px;
+  margin: 0 auto;
+  width: 100%;
+}
+.portfolio-title-block p {
+  max-width: 360px;
+}
+.slider-container {
+  width: 100vw;
+  height: 654px;
+  display: flex;
+  gap: 20px;
+  transform: translateX(calc((100vw - 3860px) / 2));
+}
+.slider-item {
+  height: 654px;
+}
+.slider-item:nth-child(1),
+.slider-item:nth-child(8) {
+  width: 400px;
+  display: flex;
+  align-items: end;
+}
+.slider-item:nth-child(4),
+.slider-item:nth-child(12) {
+  width: 400px;
+}
+.slider-item:nth-child(1) img,
+.slider-item:nth-child(4) img,
+.slider-item:nth-child(8) img,
+.slider-item:nth-child(12) img {
+  width: 400px;
+  height: auto;
+  object-fit: cover;
+}
+.slider-item:nth-child(2),
+.slider-item:nth-child(6),
+.slider-item:nth-child(9) {
+  width: 220px;
+  display: flex;
+  align-items: center;
+}
+.slider-item:nth-child(2) img,
+.slider-item:nth-child(6) img,
+.slider-item:nth-child(9) img {
+  width: 220px;
+  height: 220px;
+  object-fit: cover;
+}
+.slider-item:nth-child(3),
+.slider-item:nth-child(5),
+.slider-item:nth-child(11) {
+  width: 280px;
+  padding-top: 120px;
+}
+.slider-item:nth-child(7),
+.slider-item:nth-child(10) {
+  width: 280px;
+}
+.slider-item:nth-child(3) img,
+.slider-item:nth-child(5) img,
+.slider-item:nth-child(7) img,
+.slider-item:nth-child(10) img,
+.slider-item:nth-child(11) img {
+  width: 280px;
+  height: auto;
+  object-fit: cover;
+}
+
 /* ---Price Section--- */
 .price-container {
   flex-direction: column;
   gap: 40px;
   padding: 60px 20px;
-}
-.title-block {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
 }
 .cards-block {
   display: flex;
