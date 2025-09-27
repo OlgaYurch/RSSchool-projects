@@ -49,11 +49,6 @@ html {
   background: var(--color-black);
   border: none;
 }
-.hidden {
-  width: 0;
-  height: 0;
-  opacity: 0;
-}
 
 /* ---Typography--- */
 .main-title {
@@ -397,13 +392,20 @@ html {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  position: relative;
 }
-.answer-close {
-  width: 15.5px;
-}
-.answer-open {
+.question::after {
+  content: '';
   width: 15.5px;
   height: 15.5px;
+  background-image: url('assets/icons/plus.webp');
+  background-size: contain;
+  background-repeat: no-repeat;
+  position: absolute;
+  right: 0;
+}
+.qa-item[open] .question::after {
+  background-image: url('assets/icons/minus.webp');
 }
 .question-item {
   color: var(--color-white);
@@ -461,14 +463,15 @@ html {
     color: var(--color-black);
     background: var(--color-red);
   }
+  .question:hover {
+    cursor: pointer;
+  }
   .question:hover .question-item {
     cursor: pointer;
     color: var(--color-red);
   }
-  .question:hover .answer-open {
-    filter: brightness(0) saturate(100%) invert(49%) sepia(98%) saturate(4311%) hue-rotate(336deg) brightness(103%) contrast(118%);
-  }
-  .question:hover .answer-close {
+  .question:hover::after {
+    cursor: pointer;
     filter: brightness(0) saturate(100%) invert(49%) sepia(98%) saturate(4311%) hue-rotate(336deg) brightness(103%) contrast(118%);
   }
   .social-link:hover {
