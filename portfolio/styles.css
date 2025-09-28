@@ -574,7 +574,7 @@ html {
   /* ---About Me Section--- */
   .multicolumn {
     column-count: 1;
-    max-height: 1813px;
+    max-height: 1815px;
   }
   .about-img {
     height: 729px;
@@ -608,6 +608,156 @@ html {
   }
   .burger-line:last-child {
     width: 20px;
+  }
+}
+
+@media screen and (max-width: 765px) {
+  /* ---Typography--- */
+  .main-title {
+    font-size: 60px;
+    line-height: 71px;
+  }
+
+  /* ---Hero Section--- */
+  .hero-hr {
+    height: 320px;
+  }
+  .hero-title-main {
+    padding: 100px 0;
+  }
+  .hero-photoblock-second {
+    gap: 120px;
+    justify-content: end;
+  }
+}
+
+@media screen and (max-width: 730px) {
+  /* ---Hero Section--- */
+  .hero-vertical-block {
+    padding-block: 10px;
+  }
+
+  /* ---Footer--- */
+  .book-shoot-form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+  }
+}
+
+@media screen and (max-width: 704px) {
+  /* ---Hero Section--- */
+  .hero-vertical-block {
+    display: none;
+  }
+  .hero-photoblock-second {
+    gap: 80px;
+    margin-top: 100px;
+  }
+  .scroll-down {
+    display: none;
+  }
+
+  /* ---About Me Section--- */
+  .about-img {
+    height: 680px;
+  }
+}
+
+@media screen and (max-width: 645px) {
+  /* ---Hero Section--- */
+  .hero-photoblock-second {
+    gap: 60px;
+    margin-top: 170px;
+  }
+
+  /* ---About Me Section--- */
+  .about-img {
+    height: 590px;
+  }
+}
+
+@media screen and (max-width: 637px) {
+  /* ---Hero Section--- */
+  .hero-main-block {
+    flex-direction: column-reverse;
+  }
+  .hero-title-block {
+    order: 1;
+  }
+  .hero-photoblock-second {
+    margin-top: 0;
+    padding: 0 0 60px 0;
+    align-self: flex-end;
+  }
+  .hero-title-main {
+    padding: 60px 0 0 0;
+  }
+}
+
+@media screen and (max-width: 560px) {
+  /* ---About Me Section--- */
+  .about-img {
+    height: 500px;
+  }
+
+  /* ---Footer--- */
+  .footer-socials-block {
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (max-width: 540px) {
+  /* ---Footer--- */
+  .book-shoot-form {
+    padding: 0 20px;;
+  }
+  .input-book-shoot-form,
+  .footer-btn {
+    width: 80%;
+  }
+}
+
+@media screen and (max-width: 398px) {
+  /* ---Typography--- */
+  .main-title {
+    font-size: 56px;
+    line-height: 64px;
+  }
+
+  /* ---Hero Section--- */
+  .count-description {
+    padding-left: 26px;
+  }
+  .hero-photoblock-second {
+    margin-top: -60px;
+  }
+
+  /* ---About Me Section--- */
+  .about-container {
+    padding-bottom: 20px;
+  }
+  .about-img {
+    height: 340px;
+  }
+
+  /* ---FAQ Section--- */
+  .answer {
+    padding-bottom: 20px;
+  }
+
+  /* ---Footer--- */
+  .input-book-shoot-form,
+  .footer-btn {
+    width: 100%;
+  }
+  .book-shoot-form {
+    gap: 7px;
+  }
+  .footer-socials-block {
+    flex-direction: column;
+    align-items: center;
   }
 }
 
