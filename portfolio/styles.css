@@ -195,12 +195,13 @@ html {
   padding-left: 28px;
 }
 .scroll-down {
-  background-image: url(assets/icons/arrow-down.webp);
+  background-image: url("data:image/svg+xml;utf8, <svg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M12 5V19' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M19 12L12 19L5 12' stroke='white' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>");
   background-position: right;
   background-repeat: no-repeat;
   background-size: contain;
   width: 119px;
   color: var(--color-white);
+  position: relative;
 }
 .hero-photoblock-first {
   width: 220px;
@@ -432,7 +433,7 @@ html {
 }
 .input-book-shoot-form {
   width: 380px;
-  padding: 18px 12px;
+  padding: 17px 12px;
   border: 1px solid var(--color-black);
 }
 .input-book-shoot-form:focus {
@@ -537,9 +538,6 @@ html {
   }
 
   /* ---Hero Section--- */
-  .hero-vertical-block {
-    padding-block: 16px 14px;
-  }
   .hero-hr {
     height: 432px;
   }
@@ -776,7 +774,7 @@ html {
   .scroll-down:hover {
     cursor: pointer;
     color: var(--color-red);
-    filter: brightness(0) saturate(100%) invert(49%) sepia(98%) saturate(4311%) hue-rotate(336deg) brightness(103%) contrast(118%);
+    background-image: url("data:image/svg+xml;utf8, <svg width='24' height='24' viewBox='0 0 24 24' fill='none' xmlns='http://www.w3.org/2000/svg'><path d='M12 5V19' stroke='red' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/><path d='M19 12L12 19L5 12' stroke='red' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/></svg>");
   }
   .input-book-shoot-form:hover {
     cursor: pointer;
