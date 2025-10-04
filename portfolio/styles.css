@@ -590,7 +590,26 @@ html {
 @media screen and (max-width: 768px) {
   /* ---Header--- */
   .nav-block {
-    display: none;
+    display: flex;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100vw;
+    height: calc(100vh - 60px);
+    background-color: var(--color-black);
+    justify-content: center;
+    align-items: center;
+    transform: translateX(100%);
+    z-index: 10;
+  }
+  .nav-list {
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+  }
+  .nav-item {
+    width: 100%;
+    text-align: center;
   }
   .burger-btn {
     display: flex;
@@ -610,6 +629,21 @@ html {
   }
   .burger-line:last-child {
     width: 20px;
+  }
+  body.nav-open {
+    overflow: hidden;
+  }
+  body.nav-open .nav-block {
+    transform: translateX(0);
+  }
+  body.nav-open .burger-line {
+    width: 22px;
+  }
+  body.nav-open .burger-line:first-child {
+    transform: rotate(45deg) translate(1px, 1px);
+  }
+  body.nav-open .burger-line:last-child {
+    transform: rotate(-45deg) translate(5px, -5px);
   }
 }
 

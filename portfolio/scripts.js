@@ -1,3 +1,14 @@
+const burgerBtn = document.querySelector('.burger-btn');
+const navLinks = document.querySelectorAll('.nav-link');
+burgerBtn.addEventListener('click', () => {
+  document.body.classList.toggle('nav-open');
+});
+navLinks.forEach((link) => {
+  link.addEventListener('click', () => {
+    document.body.classList.toggle('nav-open');
+  });
+});
+
 const message = `
 CrossCheck Criteria (160/160 points)
 
