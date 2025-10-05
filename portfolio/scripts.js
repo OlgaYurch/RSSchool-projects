@@ -9,6 +9,32 @@ navLinks.forEach((link) => {
   });
 });
 
+const bookCards = document.querySelectorAll('.js-book-btn');
+const modalWindow = document.querySelector('.modal-window');
+const modalContent = document.querySelector('.modal-content');
+const footerFormBlock = document.querySelector('.footer-form-block');
+const closeModalBtn = document.querySelector('.modal-close-btn');
+bookCards.forEach((book) => {
+  book.addEventListener('click', () => {
+    modalContent.innerHTML = '';
+    const clonedFooterForm = footerFormBlock.cloneNode(true);
+    modalContent.appendChild(clonedFooterForm);
+    modalWindow.showModal();
+    document.body.classList.add('modal-open');
+  });
+});
+closeModalBtn.addEventListener('click', () => {
+  modalWindow.close();
+  document.body.classList.remove('modal-open');
+});
+modalWindow.addEventListener('click', (event) => {
+  if (event.target === modalWindow) {
+    modalWindow.close();
+    document.body.classList.remove('modal-open');
+  };
+});
+
+
 const message = `
 CrossCheck Criteria (160/160 points)
 

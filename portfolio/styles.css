@@ -452,6 +452,61 @@ html {
   color: var(--color-white);
 }
 
+/* ---Modal Window--- */
+body.modal-open {
+  overflow: hidden;
+}
+.modal-window {
+  border: none;
+  padding: 60px;
+  width: 500px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.modal-window::backdrop {
+  background: rgba(0, 0, 0, 0.7);
+  pointer-events: auto;
+}
+.modal-close-btn {
+  width: 60px;
+  height: 60px;
+  padding: 18px;
+  background: transparent;
+  border: none;
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url(assets/icons/close.webp);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: 24px 24px;
+}
+.modal-content {
+  width: 100%;
+}
+.modal-window .footer-form-block {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  padding: 0;
+}
+.modal-window .book-shoot-form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+.modal-window .input-book-shoot-form,
+.modal-window .footer-btn {
+  width: 100%;
+}
+
 @media screen and (max-width: 1390px) {
   /* ---Hero Section--- */
   .hero-main-block {
@@ -752,6 +807,18 @@ html {
   .footer-btn {
     width: 80%;
   }
+
+  /* ---Modal Window--- */
+  .modal-window {
+    width: 100%;
+    padding: 60px 20px;
+  }
+  .modal-content {
+    text-align: center;
+  }
+  .modal-window .book-shoot-form {
+    width: calc(100% + 40px);
+  }
 }
 
 @media screen and (max-width: 398px) {
@@ -836,5 +903,8 @@ html {
   .social-link:hover {
     cursor: pointer;
     color: var(--color-red);
+  }
+  .modal-close-btn:hover {
+    cursor: pointer;
   }
 }
