@@ -202,6 +202,8 @@ html {
   width: 119px;
   color: var(--color-white);
   position: relative;
+  text-decoration: none;
+  display: block;
 }
 .hero-photoblock-first {
   width: 220px;
@@ -418,9 +420,6 @@ html {
 }
 .qa-item[open] .question::after {
   background-image: url('assets/icons/minus.webp');
-}
-.answer-hidden {
-  display: none;
 }
 
 /* ---Footer--- */
