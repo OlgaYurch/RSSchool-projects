@@ -34,6 +34,38 @@ modalWindow.addEventListener('click', (event) => {
   };
 });
 
+const faqItems = document.querySelectorAll('.qa-item');
+faqItems.forEach((item) => {
+  item.addEventListener('toggle', () => {
+    if (item.open) {
+      sessionStorage.setItem('openFaqId', item.dataset.id);
+    };
+    const anyOpen = [...faqItems].some(faq => faq.open);
+    if (!anyOpen) {
+      sessionStorage.removeItem('openFaqId');
+    };
+  });
+});
+window.addEventListener('DOMContentLoaded', () => {
+  const savedId = sessionStorage.getItem('openFaqId');
+  faqItems.forEach((item) => {
+    const currentId = item.dataset.id;
+    if (savedId) {
+      if (currentId === savedId) {
+        item.open = true;
+      } else {
+        item.open = false;
+      }
+    } else {
+       if (currentId === 'faq1') {
+        item.open = true;
+       } else {
+        item.open = false;
+       };
+    };
+  });
+});
+
 
 const message = `
 CrossCheck Criteria (160/160 points)
