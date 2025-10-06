@@ -1,53 +1,110 @@
+const burgerBtn = document.querySelector('.burger-btn');
+const navLinks = document.querySelectorAll('.nav-link');
+burgerBtn.addEventListener('click', () => {
+  document.body.classList.toggle('nav-open');
+});
+navLinks.forEach((link) => {
+  link.addEventListener('click', () => {
+    document.body.classList.toggle('nav-open');
+  });
+});
+
+const bookCards = document.querySelectorAll('.js-book-btn');
+const modalWindow = document.querySelector('.modal-window');
+const modalContent = document.querySelector('.modal-content');
+const footerFormBlock = document.querySelector('.footer-form-block');
+const closeModalBtn = document.querySelector('.modal-close-btn');
+bookCards.forEach((book) => {
+  book.addEventListener('click', () => {
+    modalContent.innerHTML = '';
+    const clonedFooterForm = footerFormBlock.cloneNode(true);
+    modalContent.appendChild(clonedFooterForm);
+    modalWindow.showModal();
+    document.body.classList.add('modal-open');
+  });
+});
+closeModalBtn.addEventListener('click', () => {
+  modalWindow.close();
+  document.body.classList.remove('modal-open');
+});
+modalWindow.addEventListener('click', (event) => {
+  if (event.target === modalWindow) {
+    modalWindow.close();
+    document.body.classList.remove('modal-open');
+  };
+});
+
+const faqItems = document.querySelectorAll('.qa-item');
+faqItems.forEach((item) => {
+  item.addEventListener('toggle', () => {
+    if (item.open) {
+      sessionStorage.setItem('openFaqId', item.dataset.id);
+    };
+    const anyOpen = [...faqItems].some(faq => faq.open);
+    if (!anyOpen) {
+      sessionStorage.removeItem('openFaqId');
+    };
+  });
+});
+window.addEventListener('DOMContentLoaded', () => {
+  const savedId = sessionStorage.getItem('openFaqId');
+  faqItems.forEach((item) => {
+    const currentId = item.dataset.id;
+    if (savedId) {
+      if (currentId === savedId) {
+        item.open = true;
+      } else {
+        item.open = false;
+      }
+    } else {
+       if (currentId === 'faq1') {
+        item.open = true;
+       } else {
+        item.open = false;
+       };
+    };
+  });
+});
+
+
 const message = `
-CrossCheck Criteria (160/160 points)
+CrossCheck Criteria (90/130 points)
 
-1. The layout of the page sections matches the design at a screen width of 1440px and above: +40
-  - header: +4
-  - Hero section: +4
-  - About section: +4
-  - Portfolio section: +4
-  - Price section: +4
-  - FAQ section: +4
-  - footer: +4
-  - When scaling the browser page (<100%) or increasing the page width (>1440px), the layout of the page (except slider's content) is centered rather than shifted to the side and not stretched across the entire width: +6
-  - The background sections' color stretches across the entire width of the screen: +6
+1. Implementation of the burger menu: +40/40
+  - At 768px and below, the navigation panel hides, and a burger icon appears: +4
+  - The burger icon is created using HTML and CSS without the use of images/svg: +4
+  - When clicking the burger icon, the burger menu slides out from the right, and the burger icon smoothly transforms into a cross: +4
+  - The burger menu occupies the entire available screen area below the header block: +4
+  - The placement and sizes of elements in the burger menu correspond to the layout (horizontal and vertical centering of menu items): +4
+  - When clicking the cross, the burger menu smoothly hides, moving to the right of the screen, and the cross smoothly transforms into a burger icon: +4
+  - When clicking on any link in the menu, the burger menu smoothly hides to the right, and the cross smoothly transforms into a burger icon: +4
+  - Links scroll smoothly to their anchor points: +4
+  - The page behind the open menu does not scroll. After closing the menu, scrolling works again: +4
+  - Above 768px, both the burger icon and menu are hidden, and the standard navigation panel is shown: +4
 
-  2. The layout of the page sections matches the design at a screen width of 768px: +28
-  - header: +4
-  - Hero section: +4
-  - About section: +4
-  - Portfolio section: +4
-  - Price section: +4
-  - FAQ section: +4
-  - footer: +4
+2. Implementation of the Slider: +0/40
+  - By default, the slider track must be horizontally centered on the page: +4
+  - On desktop, slider scrolling is activated by hovering the cursor over the left or right area: +8
+  - On desktop, the active area for scrolling the slider is ~30% of the screen width on each side: +8
+  - On desktop, the remaining area in the center is inactive: +4
+  - On mobile, the slider is scrolled by swiping with a finger: +8
+  - The slider's end positions are aligned with the page content on either side. Scrolling is locked beyond these points: +8
 
-  3. The layout of the page sections matches the design at a screen width of 380px: +28
-  - header: +4
-  - Hero section: +4
-  - About section: +4
-  - Portfolio section: +4
-  - Price section: +4
-  - FAQ section: +4
-  - footer: +4
+3. Implementation of the accordions in the FAQ section: +24/24
+  - By default, the first accordion is open: +4
+  - You can open or close the accordion by clicking anywhere on its header: +4
+  - Only one accordion can be open at a time (opening a new one closes the previous): +8
+  - Accordion state persists after page reload: +8
 
-  4. At any width between 1440px and 380px, no horizontal scrollbar appears. All page content displays exactly as intended by the design — nothing is cropped, removed, or shifted: +12 (no horizontal scroll bar between 1440px and 768px widths: +6; no horizontal scroll bar between 768px and 380px widths: +6)
+4. Implementation of the modals: +22/22
+  - A modal opens when you click any "BOOK NOW" button in the cards within the Packages & Pricing section: +6
+  - The part of the page outside the Modal is darkened: +4
+  - When the Modal is open, the vertical scroll of the page becomes inactive; when closed, it becomes active again: +4
+  - Clicking both outside the modal and on the close button closes it: +4
+  - The Modal is centered on both axes, sizes of modal elements and their layout match the design: +4
 
-  5. During smooth resizing of the browser window from 1440px to 380px, the layout occupies the full width of the window (including specified margins), elements adjust their sizes and positions appropriately without full scaling, no elements overlap, and images maintain their correct aspect ratios: +8
-
-  6. At screen widths of 768px, the menu and navigation links in <header> are concealed, and a burger menu icon is displayed: +4 (activation of the burger menu icon is not evaluated at this stage)
-
-  7. Interactivity: +26
-  - Smooth scrolling with anchor links: +4
-  - Interactivity of the links and buttons is implemented according to the Figma layout. Interactivity includes not only changing cursor's appearance, for example, using the cursor: pointer property, but also the use of other visual effects, such as changing the background color or font color, following the Styleguide in the Figma layout. If the interactivity is not specified in the Styleguide, cursor: pointer property is enough: +4
-  - Each Package-card in the Packages & Pricing section is interactive (color for border and button) when hovering over any area of the card: +6
-  - Each accordion's header in the FAQ section is interactive (color for name and "plus" sign) when hovering over any area of the header, except content of this accordion: +6 (Note: Opening/closing of accordion sections is not evaluated at this stage.)
-  - Mandatory requirement for interactivity: smooth change in the appearance of an element on hover, without affecting adjacent elements: +2
-  - Hover effects are active on desktop devices (as per the Desktop device type in DevTools) and are disabled for mobile devices (as per the Mobile device type in DevTools): +4
-
-  8. Checking validation of the page: +14
-  - The layout for the page is validated and error-free according to the W3C Validator (https://validator.w3.org/): +6 (Valid markup of checked page corresponds to the message "Document checking completed. No errors or warnings to show." In this case, you assigns the full points for the checked page (+6); If there are warnings but no errors, you assigns half of the points (+3) for the checked page)
-  - Favicon is added to the page: +4
-  - Only one <h1> on the page: +4
+5. Implementation of the scroll down button: +4/4
+  - When the button is clicked, the page scrolls to About section: +4
 `;
 
 console.log(message);
