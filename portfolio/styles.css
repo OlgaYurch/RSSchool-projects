@@ -292,7 +292,8 @@ html {
   height: 654px;
   display: flex;
   gap: 20px;
-  transform: translateX(calc((100vw - 3860px) / 2 - 10px));
+  transform: translateX(calc((100vw - 3860px) / 2 - 30px));
+  padding: 0 20px;
 }
 .slider-item {
   height: 654px;
