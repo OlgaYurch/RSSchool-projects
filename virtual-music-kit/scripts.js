@@ -1,21 +1,21 @@
 const pianoKeys = [
-  { label: 'C', note: 'C4', key: 'A', keyColor: 'white' },
-  { label: 'C-sharp or D-flat', note: 'C#4', key: 'Q', keyColor: 'black' },
-  { label: 'D', note: 'D4', key: 'S', keyColor: 'white' },
-  { label: 'D-sharp or E-flat', note: 'D#4', key: 'W', keyColor: 'black' },
-  { label: 'E', note: 'E4', key: 'D', keyColor: 'white' },
-  { label: 'F', note: 'F4', key: 'F', keyColor: 'white' },
-  { label: 'F-sharp or G-flat', note: 'F#4', key: 'E', keyColor: 'black' },
-  { label: 'G', note: 'G4', key: 'G', keyColor: 'white' },
-  { label: 'G-sharp or A-flat', note: 'G#4', key: 'R', keyColor: 'black' },
-  { label: 'A', note: 'A4', key: 'H', keyColor: 'white' },
-  { label: 'A-sharp or B-flat', note: 'A#4', key: 'T', keyColor: 'black' },
-  { label: 'B', note: 'B4', key: 'J', keyColor: 'white' },
-  { label: 'C', note: 'C5', key: 'K', keyColor: 'white' },
-  { label: 'C-sharp or D-flat', note: 'C#5', key: 'Y', keyColor: 'black' },
-  { label: 'D', note: 'D5', key: 'L', keyColor: 'white' },
-  { label: 'D-sharp or E-flat', note: 'D#5', key: 'U', keyColor: 'black' },
-  { label: 'E', note: 'E5', key: 'P', keyColor: 'white' }
+  { label: 'C', note: 'C4', key: 'A', keyColor: 'white', frequency: 261.63 },
+  { label: 'C-sharp or D-flat', note: 'C#4', key: 'W', keyColor: 'black', frequency: 277.18 },
+  { label: 'D', note: 'D4', key: 'S', keyColor: 'white', frequency: 293.66 },
+  { label: 'D-sharp or E-flat', note: 'D#4', key: 'E', keyColor: 'black', frequency: 311.13 },
+  { label: 'E', note: 'E4', key: 'D', keyColor: 'white', frequency: 329.63 },
+  { label: 'F', note: 'F4', key: 'F', keyColor: 'white', frequency: 349.23 },
+  { label: 'F-sharp or G-flat', note: 'F#4', key: 'T', keyColor: 'black', frequency: 369.99 },
+  { label: 'G', note: 'G4', key: 'G', keyColor: 'white', frequency: 392.00 },
+  { label: 'G-sharp or A-flat', note: 'G#4', key: 'Y', keyColor: 'black', frequency: 415.30 },
+  { label: 'A', note: 'A4', key: 'H', keyColor: 'white', frequency: 440.00 },
+  { label: 'A-sharp or B-flat', note: 'A#4', key: 'U', keyColor: 'black', frequency: 466.16 },
+  { label: 'B', note: 'B4', key: 'J', keyColor: 'white', frequency: 493.88 },
+  { label: 'C', note: 'C5', key: 'K', keyColor: 'white', frequency: 523.25 },
+  { label: 'C-sharp or D-flat', note: 'C#5', key: 'I', keyColor: 'black', frequency: 554.37 },
+  { label: 'D', note: 'D5', key: 'L', keyColor: 'white', frequency: 587.33 },
+  { label: 'D-sharp or E-flat', note: 'D#5', key: 'O', keyColor: 'black', frequency: 622.25 },
+  { label: 'E', note: 'E5', key: 'P', keyColor: 'white', frequency: 659.25 }
 ];
 
 function newElement(tag, className, attributes={}, textContent = '') {
@@ -96,3 +96,45 @@ function createApp() {
 };
 
 createApp();
+
+function playTone(frequency, duration = 0.5) {
+  const audioCtx = new AudioContext();
+  const oscillator = audioCtx.createOscillator();
+  const gainNode = audioCtx.createGain();
+
+  oscillator.type = 'sine';
+  oscillator.frequency.value = frequency;
+  gainNode.gain.value = 0.2;
+
+  oscillator.connect(gainNode);
+  gainNode.connect(audioCtx.destination);
+
+  oscillator.start();
+  oscillator.stop(audioCtx.currentTime + duration);
+};
+
+function playKey(keyChar) {
+  const key = pianoKeys.find(item => item.key.toUpperCase() === keyChar.toUpperCase());
+  if (!key) return;
+  playTone(key.frequency);
+
+  const button = document.querySelector(`.key[data-key="${key.key.toUpperCase()}"]`);
+  if (button) {
+    button.classList.add('active');
+    setTimeout(() => {
+      button.classList.remove('active');
+    }, 400);
+  };
+};
+
+document.addEventListener('keydown', (event) => {
+  playKey(event.key);
+});
+
+document.querySelectorAll('.key').forEach(button => {
+  button.addEventListener('click', () => {
+    const keyChar = button.getAttribute('data-key');
+    playKey(keyChar);
+    button.blur();
+  });
+});
