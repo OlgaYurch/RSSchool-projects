@@ -52,13 +52,22 @@ function createApp() {
   const main = newElement('main', 'main-block-wrapper main', {});
   const controlsSection = newElement('section', 'controls-section', {'aria-label': 'Controls'});
   const labelToMusicInputField = newElement('label', 'label-to-music-input-field', {for: 'music-field'}, 'Enter letters to play music');
+  const inputWrapper = newElement('div', 'input-wrapper', {});
   const musicInputField = newElement('input', 'music-input-field', {
     type: 'text',
     id: 'music-field',
     maxlength: '34',
-    'aria-label': 'Field for entering letters to play music',
-    title: 'You can only enter the letters indicated on the keys'
+    'aria-label': 'Field for entering letters to play music'
   });
+  const crearButton = newElement('span', 'clear-btn', {
+    role: 'button',
+    'aria-label': 'Clear input field'
+  }, 'x');
+  const inputHint = newElement('p', 'input-hint', {}, 'You can only enter the letters indicated on the keys');
+  const playNotesButton = newElement('button', 'play-btn', {
+    type: 'button',
+    'aria-label': 'Click to play notes in input field'
+  }, 'Play notes');
   const keysSection = newElement('section', 'keys-section', {'aria-label': 'Piano keys'});
   pianoKeys.forEach(({ label, note, key, keyColor }) => {
     const button = newElement('button', `key ${keyColor}`, {
@@ -87,12 +96,13 @@ function createApp() {
     'aria-label': "Link to creator's GitHub account"
   });
 
-  document.body.prepend(appContainer);
-  appContainer.append(header, main, footer);
   header.append(appTitle);
-  main.append(controlsSection, keysSection);
-  controlsSection.append(labelToMusicInputField, musicInputField);
   footer.append(schoolLogo, appCreationYear, usernameCreatorLogo);
+  inputWrapper.append(musicInputField, crearButton, inputHint);
+  controlsSection.append(labelToMusicInputField, inputWrapper, playNotesButton);
+  main.append(controlsSection, keysSection);
+  appContainer.append(header, main, footer);
+  document.body.prepend(appContainer);
 };
 
 createApp();
@@ -127,9 +137,10 @@ function playKey(keyChar) {
   };
 };
 
-document.addEventListener('keydown', (event) => {
+function handleKeydown(event) {
   playKey(event.key);
-});
+};
+document.addEventListener('keydown', handleKeydown);
 
 document.querySelectorAll('.key').forEach(button => {
   button.addEventListener('click', () => {
@@ -137,4 +148,53 @@ document.querySelectorAll('.key').forEach(button => {
     playKey(keyChar);
     button.blur();
   });
+});
+
+const musicInputField = document.querySelector('.music-input-field');
+const clearButton = document.querySelector('.clear-btn');
+musicInputField.addEventListener('input', () => {
+  if (musicInputField.value.length > 0) {
+    clearButton.style.display = 'block';
+  } else {
+    clearButton.style.display = 'none';
+  };
+});
+clearButton.addEventListener('click', () => {
+  musicInputField.value = '';
+  clearButton.style.display = 'none';
+  musicInputField.focus();
+});
+
+function playNotes(sequence) {
+  const delay = 500;
+  let index = 0;
+  document.body.classList.add('no-interactive');
+  musicInputField.disabled = true;
+  playNotesButton.disabled = true;
+  playNotesButton.classList.add('disabled');
+  document.removeEventListener('keydown', handleKeydown);
+
+  function playNext() {
+    if (index >= sequence.length) {
+      document.body.classList.remove('no-interactive');
+      musicInputField.disabled = false;
+      playNotesButton.disabled = false;
+      playNotesButton.classList.remove('disabled');
+      document.addEventListener('keydown', handleKeydown);
+      return;
+    };
+    const char = sequence[index].toUpperCase();
+    playKey(char);
+    index++;
+    setTimeout(playNext, delay);
+  };
+  playNext();
+};
+
+const playNotesButton = document.querySelector('.play-btn');
+playNotesButton.addEventListener('click', () => {
+  const inputText = musicInputField.value.trim();
+  if (inputText) {
+    playNotes(inputText);
+  };
 });
