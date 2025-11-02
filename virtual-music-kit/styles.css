@@ -62,11 +62,11 @@
   position: relative;
 }
 .music-input-field {
-  font-size: 20px;
-  width: calc(34ch + 20px);
+  font-size: 18px;
+  width: calc(34ch + 60px);
   border-radius: 5px;
   border: 1px solid #6b6b6b;
-  padding: 1px;
+  padding: 1px 0;
   text-align: center;
   text-transform: uppercase;
   background: #dddddd;
@@ -98,7 +98,8 @@
   font-size: 14px;
 }
 .play-btn:active {
-  background: #f6b648;
+  scale: 120%;
+  border: 1px solid #ffffff;
 }
 .no-interactive {
   pointer-events: none;
@@ -185,7 +186,7 @@
   }
   .music-input-field {
     font-size: 16px;
-    width: calc(34ch + 16px);
+    width: calc(34ch + 45px);
   }
   .clear-btn {
     font-size: 14px;
@@ -206,7 +207,7 @@
   }
 }
 
-@media screen and (max-width: 447px) {
+@media screen and (max-width: 473px) {
   .label-to-music-input-field {
     font-size: 12px;
   }
@@ -223,7 +224,7 @@
   }
 }
 
-@media screen and (max-width: 394px) {
+@media screen and (max-width: 417px) {
   .app-title {
     font-size: 14px;
   }
@@ -259,7 +260,7 @@
   }
   .play-btn:hover {
     cursor: pointer;
-    border: 1px solid #f6b648;
+    background: #f6b648;
     scale: 105%;
   }
   .key:hover {
