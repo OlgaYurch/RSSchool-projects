@@ -65,16 +65,19 @@
   font-size: 18px;
   width: calc(34ch + 60px);
   border-radius: 5px;
-  border: 1px solid #6b6b6b;
+  border: 2px solid #6b6b6b;
   padding: 1px 0;
   text-align: center;
   text-transform: uppercase;
   background: #dddddd;
 }
 .music-input-field:focus {
-  border: 1px solid #f6b648;
+  border: 2px solid #f6b648;
   outline: none;
   background: #ffffff;
+}
+.music-input-field.warning {
+  border: 2px solid #a10000;
 }
 .clear-btn {
   position: absolute;
@@ -88,6 +91,10 @@
   font-size: 14px;
   color: #dddddd;
   text-align: center;
+}
+.input-hint.warning {
+  color: #a10000;
+  font-weight: 600;
 }
 .play-btn {
   padding: 3px 7px;

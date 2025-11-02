@@ -1,21 +1,21 @@
 const pianoKeys = [
-  { label: 'C', note: 'C4', key: 'A', keyColor: 'white', frequency: 261.63 },
-  { label: 'C-sharp or D-flat', note: 'C#4', key: 'W', keyColor: 'black', frequency: 277.18 },
-  { label: 'D', note: 'D4', key: 'S', keyColor: 'white', frequency: 293.66 },
-  { label: 'D-sharp or E-flat', note: 'D#4', key: 'E', keyColor: 'black', frequency: 311.13 },
-  { label: 'E', note: 'E4', key: 'D', keyColor: 'white', frequency: 329.63 },
-  { label: 'F', note: 'F4', key: 'F', keyColor: 'white', frequency: 349.23 },
-  { label: 'F-sharp or G-flat', note: 'F#4', key: 'T', keyColor: 'black', frequency: 369.99 },
-  { label: 'G', note: 'G4', key: 'G', keyColor: 'white', frequency: 392.00 },
-  { label: 'G-sharp or A-flat', note: 'G#4', key: 'Y', keyColor: 'black', frequency: 415.30 },
-  { label: 'A', note: 'A4', key: 'H', keyColor: 'white', frequency: 440.00 },
-  { label: 'A-sharp or B-flat', note: 'A#4', key: 'U', keyColor: 'black', frequency: 466.16 },
-  { label: 'B', note: 'B4', key: 'J', keyColor: 'white', frequency: 493.88 },
-  { label: 'C', note: 'C5', key: 'K', keyColor: 'white', frequency: 523.25 },
-  { label: 'C-sharp or D-flat', note: 'C#5', key: 'I', keyColor: 'black', frequency: 554.37 },
-  { label: 'D', note: 'D5', key: 'L', keyColor: 'white', frequency: 587.33 },
-  { label: 'D-sharp or E-flat', note: 'D#5', key: 'O', keyColor: 'black', frequency: 622.25 },
-  { label: 'E', note: 'E5', key: 'P', keyColor: 'white', frequency: 659.25 }
+  { label: 'C', note: 'C4', code: 'KeyA', displayKey: 'A', keyColor: 'white', frequency: 261.63 },
+  { label: 'C-sharp or D-flat', note: 'C#4', code: 'KeyW', displayKey: 'W', keyColor: 'black', frequency: 277.18 },
+  { label: 'D', note: 'D4', code: 'KeyS', displayKey: 'S', keyColor: 'white', frequency: 293.66 },
+  { label: 'D-sharp or E-flat', note: 'D#4', code: 'KeyE', displayKey: 'E', keyColor: 'black', frequency: 311.13 },
+  { label: 'E', note: 'E4', code: 'KeyD', displayKey: 'D', keyColor: 'white', frequency: 329.63 },
+  { label: 'F', note: 'F4', code: 'KeyF', displayKey: 'F', keyColor: 'white', frequency: 349.23 },
+  { label: 'F-sharp or G-flat', note: 'F#4', code: 'KeyT', displayKey: 'T', keyColor: 'black', frequency: 369.99 },
+  { label: 'G', note: 'G4', code: 'KeyG', displayKey: 'G', keyColor: 'white', frequency: 392.00 },
+  { label: 'G-sharp or A-flat', note: 'G#4', code: 'KeyY', displayKey: 'Y', keyColor: 'black', frequency: 415.30 },
+  { label: 'A', note: 'A4', code: 'KeyH', displayKey: 'H', keyColor: 'white', frequency: 440.00 },
+  { label: 'A-sharp or B-flat', note: 'A#4', code: 'KeyU', displayKey: 'U', keyColor: 'black', frequency: 466.16 },
+  { label: 'B', note: 'B4', code: 'KeyJ', displayKey: 'J', keyColor: 'white', frequency: 493.88 },
+  { label: 'C', note: 'C5', code: 'KeyK', displayKey: 'K', keyColor: 'white', frequency: 523.25 },
+  { label: 'C-sharp or D-flat', note: 'C#5', code: 'KeyI', displayKey: 'I', keyColor: 'black', frequency: 554.37 },
+  { label: 'D', note: 'D5', code: 'KeyL', displayKey: 'L', keyColor: 'white', frequency: 587.33 },
+  { label: 'D-sharp or E-flat', note: 'D#5', code: 'KeyO', displayKey: 'O', keyColor: 'black', frequency: 622.25 },
+  { label: 'E', note: 'E5', code: 'KeyP', displayKey: 'P', keyColor: 'white', frequency: 659.25 }
 ];
 
 function newElement(tag, className, attributes={}, textContent = '') {
@@ -69,7 +69,7 @@ function createApp() {
     'aria-label': 'Click to play notes in input field'
   }, 'Play notes');
   const keysSection = newElement('section', 'keys-section', {'aria-label': 'Piano keys'});
-  pianoKeys.forEach(({ label, note, key, keyColor }) => {
+  pianoKeys.forEach(({ label, note, code, displayKey, keyColor }) => {
     const button = newElement('button', `key ${keyColor}`, {
       type: 'button',
       role: 'radio',
@@ -77,9 +77,10 @@ function createApp() {
       'aria-checked': 'false',
       dataset: {
         note: note,
-        key: key
+        code: code,
+        displayKey: displayKey
       }
-    }, key);
+    }, displayKey);
     keysSection.append(button);
   });
 
@@ -123,12 +124,13 @@ function playTone(frequency, duration = 0.5) {
   oscillator.stop(audioCtx.currentTime + duration);
 };
 
-function playKey(keyChar) {
-  const key = pianoKeys.find(item => item.key.toUpperCase() === keyChar.toUpperCase());
+
+function playKey(code) {
+  const key = pianoKeys.find(item => item.code === code);
   if (!key) return;
   playTone(key.frequency);
 
-  const button = document.querySelector(`.key[data-key="${key.key.toUpperCase()}"]`);
+  const button = document.querySelector(`.key[data-code="${code}"]`);
   if (button) {
     button.classList.add('active');
     setTimeout(() => {
@@ -138,27 +140,20 @@ function playKey(keyChar) {
 };
 
 function handleKeydown(event) {
-  playKey(event.key);
+  playKey(event.code);
 };
-document.addEventListener('keydown', handleKeydown);
 
 document.querySelectorAll('.key').forEach(button => {
   button.addEventListener('click', () => {
-    const keyChar = button.getAttribute('data-key');
-    playKey(keyChar);
+    const code = button.getAttribute('data-code');
+    playKey(code);
     button.blur();
   });
 });
 
 const musicInputField = document.querySelector('.music-input-field');
 const clearButton = document.querySelector('.clear-btn');
-musicInputField.addEventListener('input', () => {
-  if (musicInputField.value.length > 0) {
-    clearButton.style.display = 'block';
-  } else {
-    clearButton.style.display = 'none';
-  };
-});
+const inputHint = document.querySelector('.input-hint');
 clearButton.addEventListener('click', () => {
   musicInputField.value = '';
   clearButton.style.display = 'none';
@@ -184,7 +179,10 @@ function playNotes(sequence) {
       return;
     };
     const char = sequence[index].toUpperCase();
-    playKey(char);
+    const keyObj = pianoKeys.find(key => key.displayKey === char);
+    if (keyObj) {
+      playKey(keyObj.code);
+    }
     index++;
     setTimeout(playNext, delay);
   };
@@ -197,4 +195,47 @@ playNotesButton.addEventListener('click', () => {
   if (inputText) {
     playNotes(inputText);
   };
+});
+
+function getKeyFromPhysicalCode(code) {
+  const physicalKeyMatch = pianoKeys.find(item => item.code === code);
+  if (!physicalKeyMatch) {
+    return null;
+  }
+  return physicalKeyMatch.displayKey;
+};
+
+let isLocked = false;
+musicInputField.addEventListener('keydown', (event) => {
+  if (isLocked) return;
+  event.preventDefault();
+  const visualKey = getKeyFromPhysicalCode(event.code);
+  if (visualKey) {
+    musicInputField.value += visualKey;
+    clearButton.style.display = 'block';
+    const displayKeyMatch = pianoKeys.find(item => item.displayKey === visualKey);
+    if (displayKeyMatch) {
+      playKey(displayKeyMatch.code);
+    }
+  } else {
+    isLocked = true;
+    musicInputField.disabled = true;
+    playNotesButton.disabled = true;
+    playNotesButton.classList.add('disabled');
+    document.body.classList.add('no-interactive');
+    const originalText = inputHint.textContent;
+    inputHint.textContent = 'You are trying to enter an invalid character';
+    inputHint.classList.add('warning');
+    musicInputField.classList.add('warning');
+    setTimeout(() => {
+      isLocked = false;
+      musicInputField.disabled = false;
+      playNotesButton.disabled = false;
+      playNotesButton.classList.remove('disabled');
+      document.body.classList.remove('no-interactive');
+      inputHint.textContent = originalText;
+      inputHint.classList.remove('warning');
+      musicInputField.classList.remove('warning');
+    }, 2000);
+  }
 });
