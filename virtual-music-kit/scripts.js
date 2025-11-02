@@ -207,7 +207,7 @@ function getKeyFromPhysicalCode(code) {
 
 let isLocked = false;
 musicInputField.addEventListener('keydown', (event) => {
-  if (isLocked) return;
+  if (isLocked || isInputAtMaxLength()) return;
   event.preventDefault();
   const visualKey = getKeyFromPhysicalCode(event.code);
   if (visualKey) {
@@ -236,6 +236,31 @@ musicInputField.addEventListener('keydown', (event) => {
       inputHint.textContent = originalText;
       inputHint.classList.remove('warning');
       musicInputField.classList.remove('warning');
+      musicInputField.focus();
     }, 2000);
   }
 });
+
+function isInputAtMaxLength() {
+  const maxLength = musicInputField.maxLength;
+  const currentLength = musicInputField.value.length;
+  const originalText = inputHint.textContent;
+  if (currentLength >= maxLength) {
+    inputHint.textContent = 'You have entered the maximum number of characters possible';
+    inputHint.classList.add('warning');
+    musicInputField.disabled = true;
+    playNotesButton.disabled = true;
+    playNotesButton.classList.add('disabled');
+    document.body.classList.add('no-interactive');
+    setTimeout(() => {
+      inputHint.textContent = originalText;
+      inputHint.classList.remove('warning');
+      musicInputField.disabled = false;
+      playNotesButton.disabled = false;
+      playNotesButton.classList.remove('disabled');
+      document.body.classList.remove('no-interactive');
+    }, 2000);
+    return true;
+  }
+  return false;
+};
