@@ -70,19 +70,30 @@ function createApp() {
   }, 'Play notes');
   const keysSection = newElement('section', 'keys-section', {'aria-label': 'Piano keys'});
   pianoKeys.forEach(({ label, note, code, displayKey, keyColor }) => {
-    const button = newElement('button', `key ${keyColor}`, {
-      type: 'button',
-      role: 'radio',
-      'aria-label': label,
-      'aria-checked': 'false',
+    const keyContainer = newElement('div', `key-container key-container-${keyColor}`, {
       dataset: {
         note: note,
         code: code,
         displayKey: displayKey
       }
+    });
+    const keyButton = newElement('button', `key ${keyColor}`, {
+      type: 'button',
+      role: 'radio',
+      'aria-label': label,
+      'aria-checked': 'false'
     }, displayKey);
-    keysSection.append(button);
-  });
+    const editIcon = newElement('div', `key-edit-icon key-edit-icon-${keyColor}`, {
+      role: 'button',
+      tabindex: '0',
+      'aria-label': 'Edit key label',
+      dataset: {
+        action: 'edit'
+      }
+    }, '⚙');
+    keyContainer.append(keyButton, editIcon);
+    keysSection.append(keyContainer);
+});
 
   const footer = newElement('footer', 'main-block-wrapper footer', {});
   const schoolLogo = newElement('a', 'footer-logo school-logo', {
@@ -130,7 +141,8 @@ function playKey(code) {
   if (!key) return;
   playTone(key.frequency);
 
-  const button = document.querySelector(`.key[data-code="${code}"]`);
+  const keyContainer = document.querySelector(`.key-container[data-code="${code}"]`);
+  const button = keyContainer.querySelector('.key');
   if (button) {
     button.classList.add('active');
     setTimeout(() => {
@@ -145,7 +157,8 @@ function handleKeydown(event) {
 
 document.querySelectorAll('.key').forEach(button => {
   button.addEventListener('click', () => {
-    const code = button.getAttribute('data-code');
+    const keyContainer = button.closest('.key-container');
+    const code = keyContainer.dataset.code;
     playKey(code);
     button.blur();
   });
