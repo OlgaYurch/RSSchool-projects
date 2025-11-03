@@ -176,19 +176,11 @@ clearButton.addEventListener('click', () => {
 function playNotes(sequence) {
   const delay = 500;
   let index = 0;
-  document.body.classList.add('no-interactive');
-  musicInputField.disabled = true;
-  playNotesButton.disabled = true;
-  playNotesButton.classList.add('disabled');
-  document.removeEventListener('keydown', handleKeydown);
+  disableInteraction();
 
   function playNext() {
     if (index >= sequence.length) {
-      document.body.classList.remove('no-interactive');
-      musicInputField.disabled = false;
-      playNotesButton.disabled = false;
-      playNotesButton.classList.remove('disabled');
-      document.addEventListener('keydown', handleKeydown);
+      enableInteraction();
       return;
     };
     const char = sequence[index].toUpperCase();
@@ -232,23 +224,11 @@ musicInputField.addEventListener('keydown', (event) => {
     }
   } else {
     isLocked = true;
-    musicInputField.disabled = true;
-    playNotesButton.disabled = true;
-    playNotesButton.classList.add('disabled');
-    document.body.classList.add('no-interactive');
     const originalText = inputHint.textContent;
-    inputHint.textContent = 'You are trying to enter an invalid character';
-    inputHint.classList.add('warning');
-    musicInputField.classList.add('warning');
+    disableInteraction('You are trying to enter an invalid character');
     setTimeout(() => {
       isLocked = false;
-      musicInputField.disabled = false;
-      playNotesButton.disabled = false;
-      playNotesButton.classList.remove('disabled');
-      document.body.classList.remove('no-interactive');
-      inputHint.textContent = originalText;
-      inputHint.classList.remove('warning');
-      musicInputField.classList.remove('warning');
+      enableInteraction(originalText);
       musicInputField.focus();
     }, 2000);
   }
@@ -259,21 +239,38 @@ function isInputAtMaxLength() {
   const currentLength = musicInputField.value.length;
   const originalText = inputHint.textContent;
   if (currentLength >= maxLength) {
-    inputHint.textContent = 'You have entered the maximum number of characters possible';
-    inputHint.classList.add('warning');
-    musicInputField.disabled = true;
-    playNotesButton.disabled = true;
-    playNotesButton.classList.add('disabled');
-    document.body.classList.add('no-interactive');
+    disableInteraction('You have entered the maximum number of characters possible');
     setTimeout(() => {
-      inputHint.textContent = originalText;
-      inputHint.classList.remove('warning');
-      musicInputField.disabled = false;
-      playNotesButton.disabled = false;
-      playNotesButton.classList.remove('disabled');
-      document.body.classList.remove('no-interactive');
+      enableInteraction(originalText);
     }, 2000);
     return true;
   }
   return false;
+};
+
+function disableInteraction(message = '') {
+  if(message) {
+    inputHint.textContent = message;
+    inputHint.classList.add('warning');
+    musicInputField.classList.add('warning');
+  }
+  musicInputField.disabled = true;
+  playNotesButton.disabled = true;
+  playNotesButton.classList.add('disabled');
+  document.body.classList.add('no-interactive');
+  document.removeEventListener('keydown', handleKeydown);
+};
+
+function enableInteraction(originalText = '') {
+  if(originalText) {
+    inputHint.textContent = originalText;
+    inputHint.classList.remove('warning');
+    musicInputField.classList.remove('warning');
+  }
+  musicInputField.disabled = false;
+  playNotesButton.disabled = false;
+  playNotesButton.classList.remove('disabled');
+  document.body.classList.remove('no-interactive');
+  document.addEventListener('keydown', handleKeydown);
+  musicInputField,focus();
 };
